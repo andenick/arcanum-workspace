@@ -7,6 +7,11 @@
 
 ---
 
+This overview describes the workspace method. The [public Anu distribution](https://github.com/andenick/anu-framework)
+has its own [version file](https://github.com/andenick/anu-framework/blob/main/VERSION).
+Check that file before relying on a feature described here. The December 12, 2026
+comparison found version 12.3 in the distribution and 12.4 in this overview.
+
 ## What problem does Anu solve?
 
 Empirical economics runs on data series — a rate of profit measured back to the

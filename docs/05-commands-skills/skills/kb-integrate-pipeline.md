@@ -5,7 +5,7 @@ when-to-use: "User wants to run full KB integration automation after completing 
 search-hints: "kb integrate pipeline hdarp hopper knowledge base catalog sync automated read_method"
 allowed-tools: Read, Write, Bash, Glob, Grep, Edit
 argument-hint: "[project] [--engine {hdarp|hopper}]"
-requires: hdarp-extract
+requires: "VERIFIED documents (HDARP wrapup or Hopper Line v2 S8 validation)"
 part-of: KB Integration Pipeline (KBIP) v1.0
 aliases: [hdarp-integrate-pipeline]
 ---
@@ -21,6 +21,14 @@ aliases: [hdarp-integrate-pipeline]
 > strictly additive (new columns/catalogs blank or `read_method=HDARP`), never a change to existing data.
 > Canonical standard: `KB_INTEGRATION_PIPELINE_BUILD_PLAN.md` *(workspace-internal, not shipped; readable
 overview: [`docs/frameworks/kbip.md`](../../frameworks/kbip.md))*.
+
+## Integration prerequisite
+
+Check each document for an HDARP wrapup or a Hopper Line v2 S8 validation
+record. The engine setting alone cannot tell you whether the document passed
+validation. Record the method, source and evidence of validation. Hold any
+document with missing evidence until you can verify it.
+See [how to document a run](../README.md#invocation-and-evidence-boundaries).
 
 ## Description
 

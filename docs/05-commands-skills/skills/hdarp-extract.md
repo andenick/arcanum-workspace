@@ -12,6 +12,11 @@ part-of: HDARP Framework v6.3 (cloud Claude Read-tool — distinct from /hopper 
 
 > **Scope**: this is the cloud Claude Read-tool HDARP pipeline. `/hopper` (Hopper Line v2, local GPU) produces the same 4-artifact KB shape OFFLINE without API calls. Never call them by each other's names.
 
+> This example describes the v6.2 workflow. See the [HDARP overview](../../frameworks/hdarp.md)
+> for the v6.4 method. The percentages below were targets for the earlier
+> protocol. Measure accuracy on the documents you process and record the
+> model and method you used. See [how to document a run](../README.md#invocation-and-evidence-boundaries).
+
 # HDARP Extract — Core Extraction Protocol v6.2
 
 Extract structured content from PDF chunks using the Hybrid Direct Agent Reading Protocol. Produces 4 content types per chunk with 98%+ accuracy for tables and 95-100% for body text via Sraffa 4.0 document-adaptive OCR.
