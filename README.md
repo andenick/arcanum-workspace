@@ -132,8 +132,7 @@ git clone https://github.com/andenick/arcanum-workspace.git
 
 - **For AI agents:** read the framework docs in [`docs/frameworks/`](docs/frameworks/), then the
   skill templates in [`docs/05-commands-skills/`](docs/05-commands-skills/).
-- **For researchers:** start with the methodology in [`docs/frameworks/`](docs/frameworks/), then
-  browse [`projects/`](projects/) to see it applied.
+- **For researchers:** start with the methodology in [`docs/frameworks/`](docs/frameworks/).
 - **Multi-LLM:** the protocols are platform-agnostic — Claude, Gemini, or any capable coding/vision agent.
 
 ## License
