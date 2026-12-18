@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "description": "Build small data apps and dashboards without single-page-app bloat: semantic HTML, Pico CSS, HTMX or FastHTML, Observable Framework loaders and Plot.",
+  "homepage": "https://github.com/andenick/minimal-data-apps",
+  "license": "MIT",
+  "name": "minimal-data-apps",
+  "repository": "https://github.com/andenick/minimal-data-apps",
+  "version": "2026.12.0"
+}

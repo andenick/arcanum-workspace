@@ -1,0 +1,11 @@
+# Hopper Line — assessor-station + orchestrator deps (CPU-side; GPU extract uses the existing engine).
+# Install into ..\..\.venv-gpu  (torch/cuda already present there).
+pymupdf            # PDF -> images, embedded text, born-digital detection (already used by engine/ingest)
+pillow
+numpy
+fast-langdetect    # fastText lid.176 wrapper (pure-wheel, CPU) — language ID
+lingua-language-detector   # mixed/short-text + Cyrillic-disambiguation tiebreak
+huggingface_hub    # pull layout-model weights
+doclayout-yolo     # layout backend A (AGPL weights) — fast, has Formula/Abandoned classes
+# PP-DocLayout (layout backend B, Apache) is via paddlepaddle+paddleocr — install separately/deferred:
+#   pip install paddlepaddle paddleocr    (Windows-finicky; deferred to a controlled step)

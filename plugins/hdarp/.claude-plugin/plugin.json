@@ -1,0 +1,20 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "dependencies": [
+    "kbip"
+  ],
+  "description": "HDARP: hybrid direct agent reading of PDFs into a four-part knowledge base (body text, tables, equations, figures) with chunking, validation, a verbatim OCR layer and cleanup commands.",
+  "homepage": "https://github.com/andenick/hdarp",
+  "keywords": [
+    "pdf",
+    "extraction",
+    "ocr",
+    "knowledge-base"
+  ],
+  "license": "MIT",
+  "name": "hdarp",
+  "repository": "https://github.com/andenick/hdarp",
+  "version": "2026.12.0"
+}

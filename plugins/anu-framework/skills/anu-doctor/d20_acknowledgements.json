@@ -1,0 +1,4 @@
+{
+  "_doc": "Dated acknowledgements for anu-doctor D20 (docs/ANU_PACKAGE_SCHEMA.md §7). Each entry downgrades ONE package's console severity to the legacy path (an aggregated WARN plus a named WARN carrying the gate) because its fix is gated outside the framework. Evaluation is unchanged: D20_ESTATE_REPORT.csv always carries strict verdicts, and --d20-strict ignores this file entirely. An acknowledgement is never a PASS and never silent. Remove an entry when its gate clears; an entry past its `expires` date should be renewed or removed. Entry shape: {package, reason, gate, acknowledged_at, acknowledged_by, expires, evidence} — package, gate and acknowledged_at are required, the rest are strongly recommended. This file ships EMPTY: acknowledgements are local operational records, not framework content.",
+  "acknowledgements": []
+}

@@ -1,0 +1,51 @@
+{
+  "family_id": "EXAMPLE_FAMILY",
+  "display_name": "Example family (template - replace every value)",
+  "plan": "Technical/docs/<PLAN>.md",
+  "item_row": "<state row id>",
+  "campaign_root": "Technical/SERIES_REBUILD/EXAMPLE_FAMILY",
+  "snapshot_prefix": "example_family",
+  "module_targets": ["<MODULE>"],
+  "series_cohort": {"S101": ["S101-A", "S101-EXT", "S101-COMBINED"]},
+  "protected_consumers": [
+    {"id": "S201-A", "kind": "arm", "path": "Technical/<MODULE>/chopped/S201.csv", "note": "accepted by a closed family"}
+  ],
+  "registry_id_pattern": "^CMP-EX-[0-9]{3}$",
+  "candidate_classes": [
+    {
+      "class_id": "SOURCE_FAITHFUL",
+      "year_set": [1948, 1989],
+      "year_set_is_range": true,
+      "definition": {"concept": "<concept>", "numerator": "<operand>", "denominator": "<operand>",
+                     "role": "primary", "era": "book", "unit": "ratio", "source_ids": "SRC1",
+                     "rights": "public agency data", "admissibility": "admitted", "reason": "source-of-record method"},
+      "candidates": [{"candidate_id": "EX-A"}]
+    }
+  ],
+  "definition_dimensions": ["concept", "numerator", "denominator"],
+  "diagnostic_years": [1948, 1989],
+  "era_boundaries": [{"era": "book", "first_year": 1948, "last_year": 1989}],
+  "seam_years": [1989],
+  "anchor_sources": [
+    {"anchor_set_id": "PRINTED_T1", "kind": "printed_table", "series_ids": ["S101"], "locator": "Table 1", "pages": [12]}
+  ],
+  "source_endpoints": [
+    {"source_id": "SRC1", "adapter": "fred_csv", "path": "sources/probes/SRC1.csv", "unit": "<unit>", "vintage": "<vintage>",
+     "rights": "public agency data", "keyless": true}
+  ],
+  "review_findings": [],
+  "divergences": [],
+  "doctor_baseline_ids": [],
+  "output_study_root": "Outputs/Studies/ExampleFamily",
+  "report_doc_names": ["EXAMPLE_FAMILY_DEVELOPMENTS_AND_METHODOLOGY", "ANSWERS_BRIEF"],
+  "cancellable": false,
+  "extension_ceiling_policy": "exact complete-source intersection; never a header span",
+  "harness": {
+    "operand_fields": ["numerator", "denominator"],
+    "stages": [{"stage": "components", "script": "build_components.py", "output": "data/COMPONENTS.csv", "spec_flag": "auto"}],
+    "code_modules": ["build_components.py"],
+    "accepted_outputs": ["data/COMPONENTS.csv"],
+    "undeclared_read_probe": "Technical/<a real file outside the declared closure>",
+    "provenance_columns": ["built_utc"]
+  }
+}

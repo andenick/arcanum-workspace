@@ -1,0 +1,411 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:anu:anu-build:family-cycle:FAMILY_SCHEMA",
+  "title": "Anu family-cycle FAMILY.json",
+  "description": "Parameter block above BUILD_CONFIG.json for one family cycle (docs/ANU_FAMILY_CYCLE_STANDARD.md). Every constant the engine scripts would otherwise hard-code lives here. Paths are project-relative (POSIX separators) unless a key says otherwise. Generalised from a closed six-family rebuild programme: book_loci/workbook_sheets became the optional anchor_sources[] (the two legacy keys are still accepted), module names and state-row ids are free strings.",
+  "type": "object",
+  "required": [
+    "family_id",
+    "display_name",
+    "item_row",
+    "campaign_root",
+    "snapshot_prefix",
+    "module_targets",
+    "series_cohort",
+    "protected_consumers",
+    "registry_id_pattern",
+    "candidate_classes",
+    "definition_dimensions",
+    "diagnostic_years",
+    "era_boundaries",
+    "seam_years",
+    "source_endpoints",
+    "review_findings",
+    "divergences",
+    "doctor_baseline_ids",
+    "output_study_root",
+    "report_doc_names",
+    "cancellable",
+    "extension_ceiling_policy"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "family_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]{1,31}$",
+      "description": "Stable upper-case family identifier; also the family directory name."
+    },
+    "display_name": {"type": "string", "minLength": 3},
+    "plan": {
+      "type": "string",
+      "description": "Optional. Project-relative path of the plan whose item this family executes; copied into CYCLE_STATE.json."
+    },
+    "item_row": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The state-file row this family's cycle flips (e.g. a megaexecute row id)."
+    },
+    "campaign_root": {
+      "type": "string",
+      "pattern": "^[^/\\\\:][^:]*$",
+      "description": "Project-relative family root (contains code/ spec/ data/ sources/ verification/ ...)."
+    },
+    "snapshot_prefix": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$",
+      "description": "Prefix for <snapshots>/<prefix>_baseline_<UTC>/ and <prefix>_cleanroom_<UTC>_<id>/."
+    },
+    "module_targets": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$"},
+      "description": "Anu modules (registry directory names) whose registries this family's targets live in. Different modules never share an interpreter process."
+    },
+    "series_cohort": {
+      "type": "object",
+      "description": "series_id -> list of arm ids in scope for this family.",
+      "minProperties": 1,
+      "propertyNames": {"pattern": "^[A-Za-z0-9_.:-]+$"},
+      "additionalProperties": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+    },
+    "protected_consumers": {
+      "type": "array",
+      "description": "Byte-preserved targets: accepted arms of already-closed families and their on-disk carriers. A hypothesis at C1; re-derived from DEPENDENCY_EDGES before C6.",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "kind": {"enum": ["series", "arm", "path", "registry_entry"]},
+          "path": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "registry_id_pattern": {
+      "type": "string",
+      "description": "Regex every comparative registry id of this family must match. Compiled and enforced by freeze_build_spec.py."
+    },
+    "candidate_classes": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Named hypothesis classes; each expands into one or more ARM_MATRIX rows. Class-level defaults are overridden per candidate.",
+      "items": {
+        "type": "object",
+        "required": ["class_id", "definition", "candidates"],
+        "additionalProperties": false,
+        "properties": {
+          "class_id": {"type": "string", "minLength": 1},
+          "year_set": {
+            "description": "Explicit year list, or [start,end] inclusive when year_set_is_range is true.",
+            "type": "array", "items": {"type": "integer"}
+          },
+          "year_set_is_range": {"type": "boolean", "default": false},
+          "definition": {
+            "type": "object",
+            "description": "Class-level values for the family's definition_dimensions plus its operand fields and ARM_MATRIX spine fields.",
+            "additionalProperties": {"type": ["string", "number", "boolean", "null"]}
+          },
+          "candidates": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["candidate_id"],
+              "additionalProperties": false,
+              "properties": {
+                "candidate_id": {"type": "string", "minLength": 1},
+                "year_set": {"type": "array", "items": {"type": "integer"}},
+                "year_set_is_range": {"type": "boolean"},
+                "definition": {
+                  "type": "object",
+                  "additionalProperties": {"type": ["string", "number", "boolean", "null"]}
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "definition_dimensions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+      "description": "Every dimension a candidate definition must specify in full. No candidate may leave one blank."
+    },
+    "diagnostic_years": {"type": "array", "items": {"type": "integer"}, "uniqueItems": true},
+    "era_boundaries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["era", "first_year", "last_year"],
+        "additionalProperties": false,
+        "properties": {
+          "era": {"type": "string"},
+          "first_year": {"type": "integer"},
+          "last_year": {"type": "integer"},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "seam_years": {
+      "type": "array", "uniqueItems": true, "items": {"type": "integer"},
+      "description": "Years at which a basis/vintage/method break is known. Diagnosed, never smoothed."
+    },
+    "anchor_sources": {
+      "type": "array",
+      "description": "Optional. Independent anchors the family validates against (C2): printed tables, author workbooks keyed by name, agency releases. Anchors never read candidate or chopped output; author workbooks are comparison-only unless C6 admits a cell as an anchor.",
+      "items": {
+        "type": "object",
+        "required": ["anchor_set_id", "kind"],
+        "additionalProperties": false,
+        "properties": {
+          "anchor_set_id": {"type": "string"},
+          "kind": {"enum": ["printed_table", "author_workbook", "agency_release", "other"]},
+          "series_ids": {"type": "array", "items": {"type": "string"}},
+          "locator": {"type": "string", "description": "Printed table id, or workbook!sheet (case-sensitive)."},
+          "pages": {"type": "array", "items": {"type": "integer"}},
+          "kb_csv": {"type": "array", "items": {"type": "string"}},
+          "sheet": {"type": "string"},
+          "key_columns": {"type": "array", "items": {"type": "string"}},
+          "rights": {"type": "string"},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "book_loci": {
+      "type": "object",
+      "description": "Legacy (still accepted): series id or anchor-set id -> printed locus. New families declare anchor_sources[] instead.",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["table"],
+        "additionalProperties": false,
+        "properties": {
+          "table": {"type": "string"},
+          "pages": {"type": "array", "items": {"type": "integer"}},
+          "kb_csv": {"type": "array", "items": {"type": "string"}},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "workbook_sheets": {
+      "type": "object",
+      "description": "Legacy (still accepted): series/candidate id -> author workbook sheet name. New families declare anchor_sources[] of kind author_workbook instead.",
+      "additionalProperties": {"type": "string"}
+    },
+    "source_endpoints": {
+      "type": "array",
+      "description": "Every source the family may read, with its adapter, locator, declared unit text and rights. No table/series id is ever hard-coded in a script.",
+      "items": {
+        "type": "object",
+        "required": ["source_id", "adapter", "rights"],
+        "additionalProperties": false,
+        "properties": {
+          "source_id": {"type": "string"},
+          "adapter": {
+            "enum": ["bea_xlsx", "bls_json", "frb_txt", "csv", "anchor_csv", "author_xlsx", "file_only",
+                     "fred_csv", "bls_flatfile_tsv", "bea_nipa_flatfile_csv", "declared_long_csv",
+                     "bea_api_long_csv", "sut_matrix_xlsx", "bea_hist_sut_xlsx", "bea_api_io_json"]
+          },
+          "path": {"type": "string"},
+          "url": {"type": "string"},
+          "unit": {"type": "string"},
+          "vintage": {"type": "string"},
+          "rights": {"type": "string", "minLength": 1},
+          "keyless": {"type": "boolean"},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "review_findings": {
+      "type": "array",
+      "description": "Review finding ids this family must answer (repair or refutation).",
+      "items": {
+        "type": "object",
+        "required": ["finding_id"],
+        "additionalProperties": false,
+        "properties": {
+          "finding_id": {"type": "string"},
+          "severity": {"enum": ["BLOCKER", "MAJOR", "MINOR", "NOTE"]},
+          "summary": {"type": "string"},
+          "disposition": {"type": "string"}
+        }
+      }
+    },
+    "divergences": {
+      "type": "array",
+      "description": "Divergence-register ids in scope (existing or to be minted).",
+      "items": {
+        "type": "object",
+        "required": ["divergence_id"],
+        "additionalProperties": false,
+        "properties": {
+          "divergence_id": {"type": "string"},
+          "register": {"type": "string", "description": "Module name, a shared register, or TO_MINT."},
+          "status": {"type": "string"},
+          "summary": {"type": "string"}
+        }
+      }
+    },
+    "doctor_baseline_ids": {
+      "type": "array",
+      "description": "anu-doctor check ids whose baseline failure identity this family inherits; C14/C20 may not add a new failure identity (compared against the doctor version recorded at C1).",
+      "items": {"type": "string"}
+    },
+    "output_study_root": {
+      "type": "string",
+      "pattern": "^[^/\\\\:][^:]*$",
+      "description": "Project-relative delivery root (e.g. Outputs/Studies/<Name>)."
+    },
+    "report_doc_names": {
+      "type": "array", "minItems": 1, "items": {"type": "string"},
+      "description": "Delivered PDF basenames without extension, report first."
+    },
+    "cancellable": {"type": "boolean"},
+    "extension_ceiling_policy": {
+      "type": "string", "minLength": 3,
+      "description": "How the last defensible extension year is decided (e.g. exact complete-source intersection; never a header span)."
+    },
+    "planted_faults": {
+      "type": "object",
+      "description": "Optional. stage -> list of planted fault names. freeze_build_spec.py writes these into VALIDATION_CONTRACT.json; run_fault_catalogue.py executes them. Defaulted when absent.",
+      "additionalProperties": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+    },
+    "decisions": {
+      "type": "array",
+      "description": "Optional. Frozen C6 decision rows written to DECISION_LOG.csv.",
+      "items": {
+        "type": "object",
+        "required": ["decision_id", "dimension", "decision", "evidence"],
+        "additionalProperties": false,
+        "properties": {
+          "decision_id": {"type": "string"},
+          "dimension": {"type": "string"},
+          "decision": {"type": "string"},
+          "evidence": {"type": "string"}
+        }
+      }
+    },
+    "matrix_rules": {
+      "type": "array",
+      "description": "Optional. Family-specific ARM_MATRIX prohibitions, e.g. an annual flow may not enter a stock denominator. May target spine fields (role, era, unit, source_ids, rights, admissibility, reason).",
+      "items": {
+        "type": "object",
+        "required": ["rule_id", "field", "forbid_substring"],
+        "additionalProperties": false,
+        "properties": {
+          "rule_id": {"type": "string"},
+          "candidate_id_prefix": {"type": "string"},
+          "field": {"type": "string"},
+          "forbid_substring": {"type": "string"},
+          "reason": {"type": "string"}
+        }
+      }
+    },
+    "contract_constants": {
+      "type": "object",
+      "description": "Optional. Extra VALIDATION_CONTRACT.json keys (tolerances, anchor counts, era year lists, unit constants).",
+      "additionalProperties": true
+    },
+    "harness": {
+      "type": "object",
+      "description": "Operational parameters the engine scripts need: which stage commands to write, what a clean room copies, which delivery components exist.",
+      "additionalProperties": false,
+      "properties": {
+        "python": {"type": "string", "description": "Interpreter written into BUILD_CONFIG.stage_commands argv (default: the interpreter running the freeze)."},
+        "workspace_root": {"type": "string", "description": "Absolute project root; campaign_root and output_study_root resolve against it (--root overrides)."},
+        "spec_revision": {"type": "string"},
+        "spec_dir": {"type": "string", "default": "spec"},
+        "verification_dir": {"type": "string", "default": "verification"},
+        "code_dir": {"type": "string", "default": "code"},
+        "operand_fields": {
+          "type": "array", "items": {"type": "string"},
+          "description": "Definition fields naming the arithmetic operands. Required non-empty on every candidate."
+        },
+        "code_modules": {"type": "array", "items": {"type": "string"}, "description": "Producer/checker module basenames copied into a clean room."},
+        "config_files": {"type": "array", "items": {"type": "string"}, "description": "Frozen spec files copied into a clean room."},
+        "rebase_config_files": {"type": "array", "items": {"type": "string"}},
+        "accepted_outputs": {"type": "array", "items": {"type": "string"}, "description": "Family-relative data files whose values a replay must reproduce."},
+        "provenance_columns": {"type": "array", "items": {"type": "string"}, "description": "Columns excluded from semantic comparison (physical provenance)."},
+        "identity_columns": {"type": "array", "items": {"type": "string"}},
+        "missing_value_columns": {"type": "array", "items": {"type": "string"}},
+        "component_refs_column": {"type": "string"},
+        "path_literal_substitutions": {
+          "type": "array",
+          "items": {
+            "type": "object", "required": ["module", "name"], "additionalProperties": false,
+            "properties": {"module": {"type": "string"}, "name": {"type": "string"}}
+          }
+        },
+        "undeclared_read_probe": {"type": "string", "description": "Project-relative real file OUTSIDE the declared closure that the clean room's negative control must fail to read."},
+        "closure_allow": {"type": "array", "items": {"type": "string"}, "description": "Project-relative spec inputs (e.g. module registries) a producer may read besides declared sources."},
+        "source_requests": {"type": "string"},
+        "source_requests_proposed": {"type": "string"},
+        "normalized_inputs": {"type": "string"},
+        "source_manifest": {"type": "string"},
+        "sector_map": {"type": "string"},
+        "vintage_policy": {"type": "string"},
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["stage", "script"],
+            "additionalProperties": false,
+            "properties": {
+              "stage": {"type": "string"},
+              "script": {"type": "string"},
+              "output": {"type": "string"},
+              "extra_args": {"type": "array", "items": {"type": "string"}},
+              "spec_flag": {
+                "type": ["string", "null"],
+                "description": "'auto' (default): emit --spec BUILD_CONFIG.json only when the producer's argparse declares it; a string: that flag; null: none. Never a flag the producer rejects."
+              }
+            }
+          }
+        },
+        "cleanroom_stage_order": {"type": "array", "items": {"type": "string"}},
+        "extra_stages": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object", "required": ["script", "args"], "additionalProperties": false,
+            "properties": {"script": {"type": "string"}, "args": {"type": "array", "items": {"type": "string"}}}
+          }
+        },
+        "delivery": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "package_marker": {"type": "string"},
+            "owner": {"type": "string"},
+            "public_rights_tokens": {"type": "array", "items": {"type": "string"}},
+            "forbidden_terms": {"type": "array", "items": {"type": "string"}},
+            "internal_path_markers": {"type": "array", "items": {"type": "string"}},
+            "components": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["component_id", "src", "dest", "kind", "section"],
+                "additionalProperties": false,
+                "properties": {
+                  "component_id": {"type": "string"},
+                  "src": {"type": "string"},
+                  "dest": {"type": "string"},
+                  "kind": {"enum": ["file", "tree"]},
+                  "section": {"enum": ["internal", "redistributable"]},
+                  "source_id": {"type": "string", "description": "SOURCE_ROSTER.csv source_id whose rights column decides redistributability."},
+                  "optional": {"type": "boolean"}
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

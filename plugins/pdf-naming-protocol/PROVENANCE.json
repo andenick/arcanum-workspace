@@ -1,0 +1,33 @@
+{
+  "claude_only_keys": false,
+  "files": [
+    {
+      "output_sha256": "bd8da4ef8a81292bd2d3a40aaaa8fc36c60e1fc0ee9f8bbd37a52aa70c7a0335",
+      "relpath": "skills/pdf-naming-protocol/DEPENDENCIES.md",
+      "rules_applied": [],
+      "source_sha256": "bd8da4ef8a81292bd2d3a40aaaa8fc36c60e1fc0ee9f8bbd37a52aa70c7a0335"
+    },
+    {
+      "output_sha256": "823bf572e679125fe2f495d8ff8be555a16a833121c45823d415503ed3664079",
+      "relpath": "skills/pdf-naming-protocol/README.md",
+      "rules_applied": [],
+      "source_sha256": "823bf572e679125fe2f495d8ff8be555a16a833121c45823d415503ed3664079"
+    },
+    {
+      "output_sha256": "41f21fa045fe9960484ec722f5065b652a16924488f815f4fc5dbbc1f897f36d",
+      "relpath": "skills/pdf-naming-protocol/RIGHTS.md",
+      "rules_applied": [],
+      "source_sha256": "c1e0b91388462228e13095989195940c52fc96ac62321641ba386755719b285c"
+    },
+    {
+      "output_sha256": "06385b95d0f77337d0bbcd510a2b6c75e7fe62f611139e1ac62a82808ab19c76",
+      "relpath": "skills/pdf-naming-protocol/SKILL.md",
+      "rules_applied": [],
+      "source_sha256": "de70ca8f95559ed1c034c021b45dee23ba7ed8a1458f687da7cf42574edec3a3"
+    }
+  ],
+  "framework_version": "1.0",
+  "plugin": "pdf-naming-protocol",
+  "source_digest": "2680b045579af1e196bb7c277baee6ee71d9e7cde86926d1414b41f483505290",
+  "version": "2026.12.0"
+}

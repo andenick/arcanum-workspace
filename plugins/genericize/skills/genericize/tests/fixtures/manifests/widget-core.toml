@@ -1,0 +1,29 @@
+[plugin]
+name = "widget-core"
+description = "Core widget tools for the acme example."
+version = "2026.12.0"
+license = "MIT"
+homepage = "https://github.com/OWNER/widgets"
+repository = "https://github.com/OWNER/widgets"
+author = "Acme Example"
+framework_version = "1.0"
+claude_only_keys = false
+
+[[include]]
+src = "skills-src/**"
+dest = "skills/"
+
+[exclude]
+globs = ["**/__pycache__/**", "**/*.bak*", "**/.pytest_cache/**"]
+
+[[rewrite]]
+pattern = "ACMEROOT/"
+replace = "./"
+
+[[rewrite]]
+pattern = "\\bacme-internal\\b"
+replace = "acme"
+
+[[rewrite]]
+pattern = "never-present-text"
+replace = "x"

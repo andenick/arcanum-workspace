@@ -1,0 +1,50 @@
+{
+  "claude_only_keys": false,
+  "files": [
+    {
+      "output_sha256": "69051f869871800736b4d5709ed97d5dea560686a9ea6747c211316c0c533194",
+      "relpath": "skills/kb-integrate-pipeline/SKILL.md",
+      "rules_applied": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        15,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "source_sha256": "2adbb5b5a4703958c853ae480e87d01c2fa9e443fc0a9781e2c50bbab389da41"
+    }
+  ],
+  "framework_version": "1.0",
+  "plugin": "kbip",
+  "source_digest": "b9e4f10aa010888d3a9bb96fdc680167e4a4c6746166d0182d78859dd4c8fa4d",
+  "version": "2026.12.0"
+}

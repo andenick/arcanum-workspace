@@ -1,0 +1,105 @@
+{
+  "schema_version": "anu-build-v12.0",
+  "project": "",
+  "last_updated": "",
+  "current_stage": 0,
+  "current_cohort": null,
+  "last_handoff_at": null,
+  "cascade_pointers": {
+    "step_log": "Technical/Build/STEP_LOG.jsonl",
+    "build_narrative": "Technical/Build/BUILD_NARRATIVE.md",
+    "build_manifest": "Technical/Build/ANU_BUILD_MANIFEST.json",
+    "subseries_plan": "Technical/Build/SUBSERIES_PLAN.json"
+  },
+  "stages": {
+    "stage_0": {
+      "status": "not_started",
+      "label": "INVENTORY",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    },
+    "stage_1": {
+      "status": "not_started",
+      "label": "RESEARCH",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    },
+    "stage_2": {
+      "status": "not_started",
+      "label": "ADEQUACY",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    },
+    "stage_3": {
+      "status": "not_started",
+      "label": "INGESTION",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    },
+    "stage_4": {
+      "status": "not_started",
+      "label": "EXTENSION",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    },
+    "stage_5": {
+      "status": "not_started",
+      "label": "REPLICATION",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    },
+    "stage_6": {
+      "status": "not_started",
+      "label": "OUTPUT",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    },
+    "stage_7": {
+      "status": "not_started",
+      "label": "VISUALIZATION",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    },
+    "stage_8": {
+      "status": "not_started",
+      "label": "DISTRIBUTION",
+      "started_at": null,
+      "completed_at": null,
+      "series_complete": 0,
+      "series_total": 0,
+      "gate_passed": false
+    }
+  },
+  "framework_audit": {
+    "anu_doctor_last_run": null,
+    "anu_doctor_status": null,
+    "anu_framework_version": "v12.4",
+    "skill_count": 19,
+    "failures": 0,
+    "warnings": 0
+  }
+}

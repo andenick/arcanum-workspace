@@ -1,0 +1,3 @@
+Extract this page as structured JSON. Return ONLY valid JSON with this schema:
+{"page_type":"text|table|form|cover|mixed","headings":[".."],"paragraphs":[".."],"tables":[{"caption":"..","header":[["cell",..]],"rows":[["cell",..]]}],"equations":["latex",..],"figures":[{"caption":".."}]}
+Transcribe digits and separators exactly. Do not invent content. No commentary, no markdown fences.

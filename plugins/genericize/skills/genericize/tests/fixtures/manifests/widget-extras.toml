@@ -1,0 +1,24 @@
+[plugin]
+name = "widget-extras"
+description = "Extra widget recipes for the acme example."
+version = "2026.12.0"
+license = "MIT"
+homepage = "https://github.com/OWNER/widgets"
+repository = "https://github.com/OWNER/widgets"
+author = "Acme Example"
+framework_version = "2.1"
+dependencies = [{ name = "widget-core", version = ">=2026.12.0" }]
+
+[[include]]
+src = "extras-src/**"
+dest = "skills/"
+
+[readme]
+text = """# widget-extras
+
+Extra widget recipes that build on the core widget tools. The package adds one skill with
+a recipe book, and it needs the widget-core plugin, which the plugin manager installs for
+you because it is declared as a dependency in the manifest of this package.
+
+Install with `/plugin install widget-extras@<marketplace>` after adding the marketplace.
+"""

@@ -1,0 +1,2419 @@
+{
+  "claude_only_keys": false,
+  "files": [
+    {
+      "output_sha256": "6fa28c3574f1faa478f0517248976345e1a5a5831963d9f3379f8d83cc35fd6c",
+      "relpath": "docs/ANU_BUILD_PROTOCOL.md",
+      "rules_applied": [
+        9,
+        172
+      ],
+      "source_sha256": "cf4270120de388ac1436f83919f4c92c53fc775116119532c08a649a60f3bc02"
+    },
+    {
+      "output_sha256": "6337d077df530224639e8f29d4755df92c56c3e7d9a2074b870c43a832ddd5ab",
+      "relpath": "docs/ANU_EXTENBOOK_STANDARD.md",
+      "rules_applied": [
+        5,
+        45,
+        111,
+        116,
+        149,
+        153,
+        157,
+        168,
+        169,
+        188
+      ],
+      "source_sha256": "809d03fdbdf4403149ebc01f327d17c753ae5bd4c51d7aba1826763e536b740a"
+    },
+    {
+      "output_sha256": "093189fa6648e0ebd9753b7f9c60d9fae7886a89eb90dfb35d37f72eef07bd7e",
+      "relpath": "docs/ANU_EXTENSION_STANDARD.md",
+      "rules_applied": [
+        5
+      ],
+      "source_sha256": "044b5b55639ce3039b39e6a02b75eb7893b123f2c6a41be3e4c4925da3e56f4f"
+    },
+    {
+      "output_sha256": "5d56f699b2bd6b3b15092bbd82729f3249ffd86dfb84a75370f584bc830ee843",
+      "relpath": "docs/ANU_FAMILY_CYCLE_STANDARD.md",
+      "rules_applied": [
+        5,
+        108,
+        125,
+        248,
+        253,
+        268,
+        381
+      ],
+      "source_sha256": "c028778d63f4d69297afc11ac38944a55e15e2ebca1970266f0d56094f755e66"
+    },
+    {
+      "output_sha256": "18a8a860e696aa601ed675ba4cf458272d27c830f8c68428e75eadb75feedeb4",
+      "relpath": "docs/ANU_FRAMEWORK_CHANGELOG.md",
+      "rules_applied": [],
+      "source_sha256": "18a8a860e696aa601ed675ba4cf458272d27c830f8c68428e75eadb75feedeb4"
+    },
+    {
+      "output_sha256": "b0251a3cfe48b98139130cf6fc310958f801c8a321a0c499036c5b05ce83cb1c",
+      "relpath": "docs/ANU_FRAMEWORK_COMPARISON.md",
+      "rules_applied": [
+        53,
+        156
+      ],
+      "source_sha256": "6ce94201af094fad0ab290e8606b9e34717c4e491098fb9859cdf75929372fa1"
+    },
+    {
+      "output_sha256": "b5bc609536989dd3b2df0c8f84a4aaa13cd9bc00ea4653fe4bb515474e13bb37",
+      "relpath": "docs/ANU_FRAMEWORK_GLOSSARY.md",
+      "rules_applied": [
+        0,
+        8,
+        42,
+        43,
+        51,
+        90,
+        91,
+        92,
+        94,
+        102,
+        139,
+        147,
+        148,
+        152,
+        156,
+        157,
+        338,
+        381
+      ],
+      "source_sha256": "821e1166fbb0013abe828ab1cf0d53faed2fd27ac95bba3c7c646a2240719bb9"
+    },
+    {
+      "output_sha256": "10fd87945865218cc1127647d068b3f787cd89c74fde2abff8ec0ba7b377d314",
+      "relpath": "docs/ANU_FRAMEWORK_OPEN_SOURCE_SPEC.md",
+      "rules_applied": [
+        44,
+        93,
+        138,
+        151,
+        156,
+        157,
+        318,
+        369
+      ],
+      "source_sha256": "d871c0c9dcb7c8143f50e6250decb442b9b5dd118679393ec27a92e597e94596"
+    },
+    {
+      "output_sha256": "e9cac755abbf5251c6990efd4781b30dff82ff72fe2d506e73df60471c186b8f",
+      "relpath": "docs/ANU_FRAMEWORK_OVERVIEW.md",
+      "rules_applied": [
+        5,
+        9,
+        19,
+        26,
+        46,
+        59,
+        107,
+        108,
+        113,
+        116,
+        118,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        132,
+        133,
+        134,
+        135,
+        138,
+        144,
+        150,
+        151,
+        152,
+        153,
+        154,
+        156,
+        157,
+        165,
+        170,
+        172,
+        176,
+        181,
+        183,
+        184,
+        185,
+        187,
+        194,
+        210,
+        224,
+        227,
+        228,
+        233,
+        236,
+        237,
+        240,
+        241,
+        242,
+        252,
+        253,
+        259,
+        268,
+        269,
+        270,
+        272,
+        280,
+        283,
+        285,
+        286,
+        288,
+        289,
+        290,
+        291,
+        293,
+        294,
+        300,
+        307,
+        309,
+        314,
+        315,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        381,
+        389,
+        396
+      ],
+      "source_sha256": "e4e5850c8301633447149c4ab52b06c07b27960173bb01a08e60f2522ddbf3a7"
+    },
+    {
+      "output_sha256": "7aae17d6b646bcbf6216ae9f61c920e9d4078d32c6119fa32047073b5ab61730",
+      "relpath": "docs/ANU_PACKAGE_SCHEMA.md",
+      "rules_applied": [
+        5,
+        107,
+        108,
+        114,
+        116,
+        145,
+        155,
+        158,
+        162,
+        163,
+        164,
+        171,
+        173,
+        224,
+        310,
+        311,
+        312,
+        313,
+        402
+      ],
+      "source_sha256": "c922a2523bb755ff37518fe1e14d088dbea4f8e40ac9f1b3d1f0ec670b8b7677"
+    },
+    {
+      "output_sha256": "2bf0592367f6e269f622c2bc3363b42a947f8f706a3c5eba343a8352c093e7c2",
+      "relpath": "docs/ANU_REVIEW_REFERENCE.md",
+      "rules_applied": [
+        5,
+        17,
+        157,
+        370
+      ],
+      "source_sha256": "b8f47dd093d8cc75f1f4863f4ea674d04dae9a7cf9113bc31cb2d36f88a41048"
+    },
+    {
+      "output_sha256": "2a0f74ec4835517139eb694a2df7958003286cd4763d706336c5a1704d49dc30",
+      "relpath": "docs/ANU_VALIDATION_ANCHORS_PATTERN.md",
+      "rules_applied": [
+        54,
+        112,
+        125,
+        152,
+        153,
+        157,
+        298,
+        381,
+        392,
+        393,
+        395,
+        397,
+        398
+      ],
+      "source_sha256": "2b4e66ac4a5a6c74849973e2c5e7c614309c7c5aae89c9172d5b90783d996c51"
+    },
+    {
+      "output_sha256": "7fba49c139e8e4e295fcb4e4064cb9c14fee90248453cc7af1170f7eac68ea96",
+      "relpath": "docs/DATA_PROVENANCE_STANDARDS.md",
+      "rules_applied": [
+        9,
+        130,
+        142,
+        156,
+        157,
+        189,
+        371
+      ],
+      "source_sha256": "b96967e23f3eb86abe21de8fbf4bd8c78d0f26ad3d0a40c07c42b841a734e11a"
+    },
+    {
+      "output_sha256": "0d5a058341d27c1cc09ddbb4437f6c3b5f92554dce857e8ae4fb70fa02dd4869",
+      "relpath": "docs/GATE_DESIGN.md",
+      "rules_applied": [],
+      "source_sha256": "0d5a058341d27c1cc09ddbb4437f6c3b5f92554dce857e8ae4fb70fa02dd4869"
+    },
+    {
+      "output_sha256": "6e99d134d82f577a85a74af88f1f0629b5493bd95c87f42556d1e45e283dacb3",
+      "relpath": "docs/GETTING_STARTED.md",
+      "rules_applied": [
+        48,
+        101,
+        102,
+        116,
+        151,
+        156,
+        368
+      ],
+      "source_sha256": "46ef86d0331e98ac6276898c6e8f15051c1959651ca1cf15cdf54199e84babf1"
+    },
+    {
+      "output_sha256": "4c334447f9087d1a07669dac15e992007bb88c884801034e885b5f629f07772b",
+      "relpath": "docs/RECERTIFICATION.md",
+      "rules_applied": [],
+      "source_sha256": "4c334447f9087d1a07669dac15e992007bb88c884801034e885b5f629f07772b"
+    },
+    {
+      "output_sha256": "7646cc419ceba6e099558a48a04c2fa9234b20ddde0d9c780f64c5f6a32c544d",
+      "relpath": "docs/SERIES_ID_SPECIFICATION.md",
+      "rules_applied": [
+        157
+      ],
+      "source_sha256": "261e9cc65a2c440f2969a6782c918694a96b75583137715dcc761dbe2a9da96c"
+    },
+    {
+      "output_sha256": "9bc0cbb88158b561e63c59bbb0157ea5ceb83a74390a5b016baecb54f0bcb146",
+      "relpath": "docs/SERIES_REGISTRY_SCHEMA.md",
+      "rules_applied": [
+        4,
+        47,
+        51,
+        59,
+        98,
+        107,
+        109,
+        110,
+        116,
+        118,
+        125,
+        153,
+        156,
+        172,
+        187,
+        251,
+        270,
+        361,
+        381,
+        400,
+        404
+      ],
+      "source_sha256": "954f0e2bb23fe1f9256b73ca0bec9537e8d00bef78d27cbb2c9a9c01ec17f5ce"
+    },
+    {
+      "output_sha256": "be0d7c7a68d6847d0cf4c7e2ea27f2214e24bca258390e5fe9a4bc54fcc08901",
+      "relpath": "docs/SKILL_DEPENDENCY_GRAPH.md",
+      "rules_applied": [
+        62
+      ],
+      "source_sha256": "eeaf7c2b1429169f8cdc37a133ea4efc2dcb833cd5d69a2243b8408f847983db"
+    },
+    {
+      "output_sha256": "5878378aa08e92d32dabc9ddb649838fe5ad3999d6db41f1b57bdc330e275391",
+      "relpath": "docs/SKILL_VERSION_MATRIX.md",
+      "rules_applied": [
+        5,
+        6,
+        9,
+        59,
+        107,
+        108,
+        116,
+        124,
+        125,
+        153,
+        154,
+        170,
+        184,
+        185,
+        187,
+        194,
+        222,
+        223,
+        224,
+        235,
+        239,
+        246,
+        252,
+        256,
+        257,
+        270,
+        290,
+        294,
+        295,
+        306,
+        308,
+        332,
+        390,
+        396
+      ],
+      "source_sha256": "7b19eabd979e56d3e3bfe70c629a22940a4fe5af6b77857705c8102990e5b83a"
+    },
+    {
+      "output_sha256": "ac9a9730d132e71f4f94ccc1eaee6bbb50b19a6b99b450ad182c7a00acb09700",
+      "relpath": "docs/protocols/PAPER_TARGET_LEDGER_PROTOCOL.md",
+      "rules_applied": [],
+      "source_sha256": "ac9a9730d132e71f4f94ccc1eaee6bbb50b19a6b99b450ad182c7a00acb09700"
+    },
+    {
+      "output_sha256": "1820c894212447b0f1356e0a9778529a360afdb474f2503d6aacca9caa454883",
+      "relpath": "docs/schemas/anu_build_manifest.schema.json",
+      "rules_applied": [
+        316
+      ],
+      "source_sha256": "08166bee8afb225c3c9b4b16debce7f18557ad840845f3696810a4ae9545d17c"
+    },
+    {
+      "output_sha256": "5af14aba8059838d086cfcf97757a2accd1d3dba507324d98ec6b8994aeb9b2b",
+      "relpath": "docs/schemas/ledger_v12.schema.json",
+      "rules_applied": [],
+      "source_sha256": "5af14aba8059838d086cfcf97757a2accd1d3dba507324d98ec6b8994aeb9b2b"
+    },
+    {
+      "output_sha256": "09c28628e79d7c8974f138a4d501adf935e88fbc61a1040964c7499b1cadaef9",
+      "relpath": "docs/schemas/pipeline_state_v12.schema.json",
+      "rules_applied": [],
+      "source_sha256": "09c28628e79d7c8974f138a4d501adf935e88fbc61a1040964c7499b1cadaef9"
+    },
+    {
+      "output_sha256": "4abafff14b92155b064b0e684b87fda01933bcb5917b06d1db68fca286ef97dc",
+      "relpath": "docs/schemas/skill_graph.json",
+      "rules_applied": [],
+      "source_sha256": "7bbdd4c40252f98f3829cb2544af4347f5a0115b0e7f904173fe29d4b94f6f40"
+    },
+    {
+      "output_sha256": "7ad6a4a2a5b69ba2a69fc34cb47c1e33c9b65e0d97a495e715180bbe4b2cb7b7",
+      "relpath": "docs/schemas/subseries_plan.schema.json",
+      "rules_applied": [],
+      "source_sha256": "7ad6a4a2a5b69ba2a69fc34cb47c1e33c9b65e0d97a495e715180bbe4b2cb7b7"
+    },
+    {
+      "output_sha256": "d27b385739a5ae2cccec70c07befa1d7f4e2389459a65298d407036578503f88",
+      "relpath": "schemas/series_registry.schema.json",
+      "rules_applied": [
+        57,
+        156,
+        253,
+        270,
+        317
+      ],
+      "source_sha256": "f8b8f195ac967460aae9467a0be579fc9749d699c46f0076c7375749bed57d63"
+    },
+    {
+      "output_sha256": "a1cb897312f8214ca071cb1c2f6c8162eb830c68325b2ff7d243a5c717856627",
+      "relpath": "skills/_shared/__init__.py",
+      "rules_applied": [],
+      "source_sha256": "a1cb897312f8214ca071cb1c2f6c8162eb830c68325b2ff7d243a5c717856627"
+    },
+    {
+      "output_sha256": "7278faad823df36a43dc022d5b41b493016cf85005af5b1fadbf20cb337747b7",
+      "relpath": "skills/_shared/divergences.py",
+      "rules_applied": [
+        112,
+        114,
+        364
+      ],
+      "source_sha256": "e251fb9894c9edd2d7c478c90b83378a79d7399465974c0d317742b8ca749095"
+    },
+    {
+      "output_sha256": "5a6bb2d8459c4962ec745ca60bdacc9f5948ae5b6c752b875ef6f3694f6054aa",
+      "relpath": "skills/anu-adequacy/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        108,
+        113,
+        126,
+        128,
+        133,
+        138,
+        139,
+        156,
+        212,
+        213,
+        227,
+        251,
+        252,
+        253,
+        374
+      ],
+      "source_sha256": "97832fa640fbc7c9bdf9ba2910ceb2c23ee903eda51d80f5ce9cc686b4ec1c28"
+    },
+    {
+      "output_sha256": "ebd108bda9f9a9ec4c0f9cf9fb3c5c933d3cf77cf29fcad412093ddcaeb2d2b7",
+      "relpath": "skills/anu-architecture/SKILL.md",
+      "rules_applied": [
+        9,
+        10,
+        16,
+        17,
+        18,
+        95,
+        99,
+        113,
+        126,
+        128,
+        129,
+        134,
+        136,
+        138,
+        151,
+        154,
+        212,
+        213,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        372,
+        388
+      ],
+      "source_sha256": "82d7d9ecc1e0c52347388e76876f96d488a2f86dbca18e89912047c9a634414a"
+    },
+    {
+      "output_sha256": "740736634b8221cd146e7fa6eb1fb6a5cc9b0b06686adc99a90d520139553a0f",
+      "relpath": "skills/anu-archive/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        30,
+        94,
+        107,
+        108,
+        126,
+        129,
+        138,
+        139,
+        156,
+        212,
+        213,
+        227,
+        251,
+        252
+      ],
+      "source_sha256": "f40d3c4b074422bebdc092c3d4a809d8d3fd752cb1f43f3b09a2f1d64c19acbd"
+    },
+    {
+      "output_sha256": "93cd72e153dab09a1b2239533c80d0c15e13607d109098232d9d4454bf9560ff",
+      "relpath": "skills/anu-archive/generate_archive_package.py",
+      "rules_applied": [],
+      "source_sha256": "93cd72e153dab09a1b2239533c80d0c15e13607d109098232d9d4454bf9560ff"
+    },
+    {
+      "output_sha256": "3079f5de64802275939363096e0673f097e48d3ea77decae327dec6837ed68f6",
+      "relpath": "skills/anu-build/SKILL.md",
+      "rules_applied": [
+        5,
+        9,
+        16,
+        17,
+        18,
+        107,
+        108,
+        126,
+        129,
+        138,
+        143,
+        144,
+        152,
+        172,
+        212,
+        213,
+        224,
+        227,
+        249,
+        251,
+        263,
+        266,
+        285,
+        297,
+        373
+      ],
+      "source_sha256": "3021f0bc8102abc2a0a21e31d69c6f40780dcd7349d6556e628da33dadbbc7be"
+    },
+    {
+      "output_sha256": "ce15f78cb4737ecdd761034ac93518391cc8d40954d4f2d506866390a3e62d27",
+      "relpath": "skills/anu-build/build.py",
+      "rules_applied": [
+        9,
+        107,
+        251,
+        297
+      ],
+      "source_sha256": "7feac645d9701b0783337cf8b623b02562b59c6606eacba2c6264bbbd4974bf4"
+    },
+    {
+      "output_sha256": "5ae11fb93de9b02c09d60151ca7feb108eb399d4f773f0e1f8d620d9f697e979",
+      "relpath": "skills/anu-build/family_cycle/FAMILY_SCHEMA.json",
+      "rules_applied": [
+        9
+      ],
+      "source_sha256": "bdb117d37322c8eec2dfe6cb57dd17e4db238fa0a4a76e4747d50bd76aaa1847"
+    },
+    {
+      "output_sha256": "3f3d16cc9f2f25f14d8dfb82441f8d411be7833305855cbfa53feca49ddb67d8",
+      "relpath": "skills/anu-build/family_cycle/FAMILY_TEMPLATE.json",
+      "rules_applied": [],
+      "source_sha256": "3f3d16cc9f2f25f14d8dfb82441f8d411be7833305855cbfa53feca49ddb67d8"
+    },
+    {
+      "output_sha256": "14da6f87f1fd20ceab7ac86bda646b79c0a9be1077254059b348ffb5b4371bcd",
+      "relpath": "skills/anu-build/family_cycle/audit_read_closure.py",
+      "rules_applied": [],
+      "source_sha256": "14da6f87f1fd20ceab7ac86bda646b79c0a9be1077254059b348ffb5b4371bcd"
+    },
+    {
+      "output_sha256": "9058816f7c2c8c1df296f01abecfc296448a42bfa208a0dbd08b010f500ba5f2",
+      "relpath": "skills/anu-build/family_cycle/check_preservation.py",
+      "rules_applied": [],
+      "source_sha256": "9058816f7c2c8c1df296f01abecfc296448a42bfa208a0dbd08b010f500ba5f2"
+    },
+    {
+      "output_sha256": "54df92e2936ff9f9afbd469439cf437ba70176414d5b9e8eb1785f583ac0dbbf",
+      "relpath": "skills/anu-build/family_cycle/cycle_state.py",
+      "rules_applied": [
+        9
+      ],
+      "source_sha256": "47d81bc689cf6aa3a767e4995ace325f22f8db7fb20804437e5de0e29eaf416a"
+    },
+    {
+      "output_sha256": "a5bf2995f69d6e1e945c8559a479a27549e67614fb36a898503068241ac1e044",
+      "relpath": "skills/anu-build/family_cycle/fc_common.py",
+      "rules_applied": [],
+      "source_sha256": "a5bf2995f69d6e1e945c8559a479a27549e67614fb36a898503068241ac1e044"
+    },
+    {
+      "output_sha256": "8dbc590ae14e35b1392750ef2dfdd7d090540dbddf5dd5f75303f58925992a2d",
+      "relpath": "skills/anu-build/family_cycle/freeze_build_spec.py",
+      "rules_applied": [
+        271
+      ],
+      "source_sha256": "23f6bcd3252a9e86f195a31032a347a674e93cf2d564b5aed72607cabd80abd8"
+    },
+    {
+      "output_sha256": "de4efacf7d6ff81c1646659c8bb4fb4db4957d0b15051ea2a6d74af313c662be",
+      "relpath": "skills/anu-build/family_cycle/gate_tables_bib.py",
+      "rules_applied": [
+        298
+      ],
+      "source_sha256": "9d44d7c0f2d808bc2e7ec20fc1b2c2f049f5451b769f039e421295fb4accca3a"
+    },
+    {
+      "output_sha256": "46af40b89dcf0a136ad7db0840d0418f8c7a715781dd2fe01858b566948262d7",
+      "relpath": "skills/anu-build/family_cycle/gen_decision_tables.py",
+      "rules_applied": [
+        9,
+        37
+      ],
+      "source_sha256": "212b448863ff4db2970781c5620a8d63358bdc127395876e7565be84d2a25a0e"
+    },
+    {
+      "output_sha256": "2a391de2a91ddb89a9d18a7bc2e5619068a5aa4835c4657d654fe296436b5378",
+      "relpath": "skills/anu-build/family_cycle/gen_numbers_pack.py",
+      "rules_applied": [
+        9
+      ],
+      "source_sha256": "9b059f58bd25982e57b0e0b875d8606b0109517eca929da63d769e7383a93143"
+    },
+    {
+      "output_sha256": "8236616ff14a2071bf767eb0a2d3d35937776cf4037c2ceaebd90e9d97affc57",
+      "relpath": "skills/anu-build/family_cycle/load_sources.py",
+      "rules_applied": [],
+      "source_sha256": "8236616ff14a2071bf767eb0a2d3d35937776cf4037c2ceaebd90e9d97affc57"
+    },
+    {
+      "output_sha256": "ad79b38c1ccff4300ea0e1549f6de6292bf639fb2b0d89bbb7b9e490def054a0",
+      "relpath": "skills/anu-build/family_cycle/make_replay_spec.py",
+      "rules_applied": [],
+      "source_sha256": "ad79b38c1ccff4300ea0e1549f6de6292bf639fb2b0d89bbb7b9e490def054a0"
+    },
+    {
+      "output_sha256": "b18565ad0876f877d4cb2055e95f4bbaaf87cdcd90740dbc385834512111f297",
+      "relpath": "skills/anu-build/family_cycle/restamp_dir_hashes.py",
+      "rules_applied": [],
+      "source_sha256": "b18565ad0876f877d4cb2055e95f4bbaaf87cdcd90740dbc385834512111f297"
+    },
+    {
+      "output_sha256": "aeaba4791ca3975fafcd37552d37d19f51e168009eda8d3b6b0988d0fe354a5c",
+      "relpath": "skills/anu-build/family_cycle/run_fault_catalogue.py",
+      "rules_applied": [],
+      "source_sha256": "aeaba4791ca3975fafcd37552d37d19f51e168009eda8d3b6b0988d0fe354a5c"
+    },
+    {
+      "output_sha256": "58f4dd083f2f43bf93efed9df3348baa91581ac0ddc237ef1f3eb6a5f5206baf",
+      "relpath": "skills/anu-build/family_cycle/scaffold_family.py",
+      "rules_applied": [],
+      "source_sha256": "58f4dd083f2f43bf93efed9df3348baa91581ac0ddc237ef1f3eb6a5f5206baf"
+    },
+    {
+      "output_sha256": "3800321f533fdcf450a040cd6896034b10fd8259b9854f5f671448d4e2508aac",
+      "relpath": "skills/anu-build/family_cycle/source_adapters.py",
+      "rules_applied": [],
+      "source_sha256": "3800321f533fdcf450a040cd6896034b10fd8259b9854f5f671448d4e2508aac"
+    },
+    {
+      "output_sha256": "57098ce5127d0825247442c83f0f68c18651ff2a3612cfadf09f01be096cbbe8",
+      "relpath": "skills/anu-build/family_cycle/trace_dependencies.py",
+      "rules_applied": [],
+      "source_sha256": "57098ce5127d0825247442c83f0f68c18651ff2a3612cfadf09f01be096cbbe8"
+    },
+    {
+      "output_sha256": "4bc6904dabb9085514568a0c7e04452f884478c2d64c171d5ace83f117187533",
+      "relpath": "skills/anu-build/family_cycle/wire_component_arms.py",
+      "rules_applied": [],
+      "source_sha256": "4bc6904dabb9085514568a0c7e04452f884478c2d64c171d5ace83f117187533"
+    },
+    {
+      "output_sha256": "4099202642ada2f810a0f06e55152c330aaf94d0677095af61ede36d051143a8",
+      "relpath": "skills/anu-build/lib/__init__.py",
+      "rules_applied": [],
+      "source_sha256": "4099202642ada2f810a0f06e55152c330aaf94d0677095af61ede36d051143a8"
+    },
+    {
+      "output_sha256": "3be27cae6f70ec8acb7b11f327942457a17c660525a784fb55c4e2bcc033925d",
+      "relpath": "skills/anu-build/lib/cascade.py",
+      "rules_applied": [],
+      "source_sha256": "3be27cae6f70ec8acb7b11f327942457a17c660525a784fb55c4e2bcc033925d"
+    },
+    {
+      "output_sha256": "bc69c25c7129711cfe4edf005bd4dc8f64dfe1812e52e7b69792acb77ad79e39",
+      "relpath": "skills/anu-build/lib/construction_graph.py",
+      "rules_applied": [],
+      "source_sha256": "c5edb42610460f380ddcea44f97badd370831b49a1287acd2140d339a21e38b4"
+    },
+    {
+      "output_sha256": "5ed12ffce560b32cc049352f5869ddabd57a69b196affca2e22d57801f61b807",
+      "relpath": "skills/anu-build/lib/stage_runner.py",
+      "rules_applied": [],
+      "source_sha256": "e777ed585b59e93f4aa5661e8b3268a8bfa711a62533beffa51abdf5740fbd3f"
+    },
+    {
+      "output_sha256": "4ef14a5e24af7e26bf65277dca0851603f31a6a413ccf336b641412963c55ab7",
+      "relpath": "skills/anu-build/templates/BUILD_NARRATIVE_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "4ef14a5e24af7e26bf65277dca0851603f31a6a413ccf336b641412963c55ab7"
+    },
+    {
+      "output_sha256": "9890378f7a67d2e395fb244096c7194e75d1a0f056472b8875522b669bb27c75",
+      "relpath": "skills/anu-build/templates/LEDGER_v12_TEMPLATE.json",
+      "rules_applied": [],
+      "source_sha256": "9890378f7a67d2e395fb244096c7194e75d1a0f056472b8875522b669bb27c75"
+    },
+    {
+      "output_sha256": "5bfc6ac5a24fea9158f85c88b406900aa78fbf66dc485db832676c780297a611",
+      "relpath": "skills/anu-build/templates/MANIFEST_TEMPLATE.json",
+      "rules_applied": [],
+      "source_sha256": "5bfc6ac5a24fea9158f85c88b406900aa78fbf66dc485db832676c780297a611"
+    },
+    {
+      "output_sha256": "564f531c7e6ba7f2603232848614d837c84ca0016cc7491df1d6901a813fbac8",
+      "relpath": "skills/anu-build/templates/PIPELINE_STATE_v12_TEMPLATE.json",
+      "rules_applied": [],
+      "source_sha256": "564f531c7e6ba7f2603232848614d837c84ca0016cc7491df1d6901a813fbac8"
+    },
+    {
+      "output_sha256": "408fb0ee9092d5dcaa6f2efcadb92dbbf426a1d710cf39ed4e1d52bd766f6bd9",
+      "relpath": "skills/anu-build/templates/STEP_LOG_HEADER.jsonl",
+      "rules_applied": [],
+      "source_sha256": "408fb0ee9092d5dcaa6f2efcadb92dbbf426a1d710cf39ed4e1d52bd766f6bd9"
+    },
+    {
+      "output_sha256": "ccdd33ee5f956d1be0b3fade518429a2070bcf22348e06c3ebfba26cdd4b3238",
+      "relpath": "skills/anu-build/templates/SUBSERIES_PLAN_TEMPLATE.json",
+      "rules_applied": [],
+      "source_sha256": "ccdd33ee5f956d1be0b3fade518429a2070bcf22348e06c3ebfba26cdd4b3238"
+    },
+    {
+      "output_sha256": "c41d5cc006437693b64fffc2b35e2c3982d0b854e8e340eb33367fe883ed2d34",
+      "relpath": "skills/anu-chopped/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        113,
+        126,
+        133,
+        138,
+        152,
+        153,
+        212,
+        213,
+        251,
+        253,
+        265,
+        297
+      ],
+      "source_sha256": "ff1efc12fe7037bfbd38b29caedf0c77f8a8c29fa0dc720ef25572284e0abade"
+    },
+    {
+      "output_sha256": "dde3c697e46ba9a408b84c5dd944141a357c4def4b0876fa75a9be1c7af24382",
+      "relpath": "skills/anu-chopped/scripts/validate_chopped.py",
+      "rules_applied": [],
+      "source_sha256": "85ff4c27e8dd2fdc3ec6051c6dc1ac9de9f981c3518ff8986ae8e8e83c279992"
+    },
+    {
+      "output_sha256": "b8e63d2af30b0cb4b3d16581bda52d1d4c65141ff9d39d35210124b69aa36822",
+      "relpath": "skills/anu-chopped/templates/ANU_CHOPPED_CATALOG_TEMPLATE.json",
+      "rules_applied": [],
+      "source_sha256": "b73ee2fc0faa628d9ea441174d20fd3403606d7c4fea2156929f096a52f79376"
+    },
+    {
+      "output_sha256": "2f114a0d94158a46a6359a6d091ff185008de5e9aa4ecb2d9fc7f6e4b99d40dc",
+      "relpath": "skills/anu-docs/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        91,
+        108,
+        111,
+        126,
+        129,
+        133,
+        134,
+        138,
+        139,
+        148,
+        151,
+        163,
+        212,
+        213,
+        253,
+        265
+      ],
+      "source_sha256": "cf72aaf0c5ac6b8da12642a5ef36b39729fd80099632e1f5f2bcaf080bc097e2"
+    },
+    {
+      "output_sha256": "d753022b1ba35bd9aa380bcfacf7739bfe77f2a11f7705315fb855d88e08cb3d",
+      "relpath": "skills/anu-docs/scripts/check_quotes.py",
+      "rules_applied": [
+        251
+      ],
+      "source_sha256": "5a79d0a7ddaefca54ae3fb4728a1e94f2eb6b62acc5502828f6e611b22fc1494"
+    },
+    {
+      "output_sha256": "6e8aaf3019023b3414e03dc22c8bd86e989a2599d67b9b6a60cba679839c49d2",
+      "relpath": "skills/anu-docs/scripts/report_gate.py",
+      "rules_applied": [
+        251,
+        253
+      ],
+      "source_sha256": "8c7dcfc9cdbca007964a584cbe2349d833a6d85f71ad3fb063a42a85fb589e6d"
+    },
+    {
+      "output_sha256": "80b6e8579200d159007355c382efaed40a55f0589b8329c15dc628b9a0f108bc",
+      "relpath": "skills/anu-doctor/SKILL.md",
+      "rules_applied": [
+        5,
+        9,
+        16,
+        17,
+        18,
+        26,
+        59,
+        107,
+        108,
+        113,
+        114,
+        116,
+        124,
+        125,
+        126,
+        128,
+        129,
+        138,
+        152,
+        153,
+        154,
+        156,
+        160,
+        161,
+        170,
+        173,
+        174,
+        183,
+        184,
+        185,
+        187,
+        194,
+        195,
+        210,
+        212,
+        213,
+        215,
+        217,
+        218,
+        220,
+        221,
+        228,
+        229,
+        230,
+        234,
+        238,
+        244,
+        251,
+        253,
+        254,
+        255,
+        261,
+        262,
+        283,
+        284,
+        285,
+        293,
+        331,
+        348,
+        353
+      ],
+      "source_sha256": "64e74299c014a7fa7134e4ca5d5adf76e30f2bb3b2711012d54a74066008b335"
+    },
+    {
+      "output_sha256": "228ef63dc1e7d616280930bc2320f316726c3c29ea6f7a113c5d4f6695bfa26f",
+      "relpath": "skills/anu-doctor/check_framework.py",
+      "rules_applied": [],
+      "source_sha256": "228ef63dc1e7d616280930bc2320f316726c3c29ea6f7a113c5d4f6695bfa26f"
+    },
+    {
+      "output_sha256": "922679fdbc1e497e5817b5ea2f212587a8ff16f536561a2fc5d48b858147a89d",
+      "relpath": "skills/anu-doctor/check_project.py",
+      "rules_applied": [
+        5,
+        6,
+        9,
+        26,
+        58,
+        75,
+        76,
+        78,
+        79,
+        80,
+        81,
+        83,
+        108,
+        113,
+        119,
+        121,
+        124,
+        125,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        138,
+        152,
+        153,
+        154,
+        155,
+        159,
+        163,
+        172,
+        179,
+        184,
+        185,
+        186,
+        189,
+        190,
+        210,
+        216,
+        247,
+        251,
+        252,
+        253,
+        265,
+        272,
+        273,
+        280,
+        285,
+        292,
+        293,
+        294,
+        297,
+        298,
+        299,
+        327,
+        328,
+        329,
+        330,
+        333,
+        336,
+        337,
+        348,
+        363,
+        382,
+        383,
+        384,
+        385,
+        391
+      ],
+      "source_sha256": "8582e883514c9fd8b161fa0ea31defe195858be8730ff08eb0875623191d17ac"
+    },
+    {
+      "output_sha256": "40769d5d0bcded1ff0a33969f71ed99ad88b96bc81c0dccb4356612db768c0f1",
+      "relpath": "skills/anu-doctor/d20_acknowledgements.json",
+      "rules_applied": [],
+      "source_sha256": "ed7ccf61d0d8953dc76c0effcc9851c238f6addb9cef4166b4ffc53f760ac441"
+    },
+    {
+      "output_sha256": "555252bed6d4fdf2f922480148df53b5102b107aaec466f2e85474fdcbbd7101",
+      "relpath": "skills/anu-drive/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        30,
+        107,
+        111,
+        126,
+        138,
+        151,
+        152,
+        157,
+        163,
+        212,
+        213,
+        253,
+        372
+      ],
+      "source_sha256": "54e7949632a9f28ab4f3564aa76c5f405f9086c3417763ac8082bee7a0174df2"
+    },
+    {
+      "output_sha256": "cdeba1cc490b8ed0ae0d518cbe71f39777006da9e27e6bf1f4d357e705e98ac8",
+      "relpath": "skills/anu-drive/generate_drive_package.py",
+      "rules_applied": [
+        107
+      ],
+      "source_sha256": "312efc2feb573e507a4b6f98ca39252e54bf8ade882f725236974535c56b7e45"
+    },
+    {
+      "output_sha256": "8865e411eea181ab1a4b282c62964c6f4ea7a61d6daef9e1dc44e27770cfd928",
+      "relpath": "skills/anu-drive/templates/DRIVE_CITATION_TEMPLATE.txt",
+      "rules_applied": [],
+      "source_sha256": "8865e411eea181ab1a4b282c62964c6f4ea7a61d6daef9e1dc44e27770cfd928"
+    },
+    {
+      "output_sha256": "0742d49b23c9cadc1d34e192e65c8a46199a591e829c90c16fcf790e2eec7253",
+      "relpath": "skills/anu-drive/templates/DRIVE_METHODOLOGY_TEMPLATE.tex",
+      "rules_applied": [],
+      "source_sha256": "0742d49b23c9cadc1d34e192e65c8a46199a591e829c90c16fcf790e2eec7253"
+    },
+    {
+      "output_sha256": "8ca81f70bcffe186251274f5b98a78c69e526c5a2cf38613e343e1057ecd07ab",
+      "relpath": "skills/anu-drive/templates/DRIVE_README_TEMPLATE.txt",
+      "rules_applied": [],
+      "source_sha256": "8ca81f70bcffe186251274f5b98a78c69e526c5a2cf38613e343e1057ecd07ab"
+    },
+    {
+      "output_sha256": "57b9255ea55f5aa281d5c20a2ef5a28c315d72c89bf35dde0502a09c1498b206",
+      "relpath": "skills/anu-drive/templates/DRIVE_SERIES_SECTION_TEMPLATE.tex",
+      "rules_applied": [],
+      "source_sha256": "57b9255ea55f5aa281d5c20a2ef5a28c315d72c89bf35dde0502a09c1498b206"
+    },
+    {
+      "output_sha256": "fdaaf3a55bd0a3f18e3d14f90a238ac36ec6566f1e764218f34e7e436f6f924d",
+      "relpath": "skills/anu-extenbook/SKILL.md",
+      "rules_applied": [
+        5,
+        9,
+        16,
+        17,
+        18,
+        126,
+        133,
+        137,
+        138,
+        212,
+        213
+      ],
+      "source_sha256": "f03358527746e32e402ad69adf3044fa0b2a731c6cea2544c63d6ec6aada91a7"
+    },
+    {
+      "output_sha256": "300c19a242a4a8a4e8202becc00f4f8b1816700ae2d1c531dd56b616948f0951",
+      "relpath": "skills/anu-extenbook/templates/EXTENBOOK_DATA_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "7a0cc0417e297deb06eb2f960a278d799e916bd1b7baf8d0b4bbd687fd6db979"
+    },
+    {
+      "output_sha256": "5757330aa522cb9d45d7f087e2063525186ae9de22e22d0c31a56525432f80de",
+      "relpath": "skills/anu-extenbook/templates/EXTENBOOK_PROVENANCE_TEMPLATE.md",
+      "rules_applied": [
+        157,
+        169
+      ],
+      "source_sha256": "6fc491240c055f614d690bbd0eb56612c4c4a89ce126928a3554cbbef5901a7f"
+    },
+    {
+      "output_sha256": "f98246f2ac6086ca7faf18012c8456e838392be84512bf8d4dbc95bcb94d29e6",
+      "relpath": "skills/anu-extension/SKILL.md",
+      "rules_applied": [
+        4,
+        9,
+        16,
+        17,
+        18,
+        59,
+        107,
+        112,
+        113,
+        116,
+        118,
+        125,
+        126,
+        128,
+        129,
+        133,
+        134,
+        137,
+        138,
+        139,
+        153,
+        184,
+        187,
+        192,
+        212,
+        213,
+        251,
+        253,
+        264,
+        265,
+        267,
+        269,
+        280,
+        287,
+        340,
+        341,
+        342,
+        343,
+        344,
+        362,
+        395,
+        398,
+        403,
+        404,
+        407
+      ],
+      "source_sha256": "e73c5c02050c296720cb9f0039fe07a103f0074a6b309fe531da57740196932b"
+    },
+    {
+      "output_sha256": "843b13cb669efe7613a0bf4a795a0cbfd66be32e6022122efec86c057da6ba80",
+      "relpath": "skills/anu-extension/generate_divergence_register.py",
+      "rules_applied": [
+        40,
+        51,
+        115,
+        185,
+        251,
+        351
+      ],
+      "source_sha256": "40c1955b9b15d8db84dda4b37a45b2c355b02521915d885a0097063a4e232e5b"
+    },
+    {
+      "output_sha256": "1689c3655f9c8b8ce8e5cf1d914504c013561c85e0dad6fc2c175ca666351722",
+      "relpath": "skills/anu-extension/scripts/census_arms.py",
+      "rules_applied": [
+        298
+      ],
+      "source_sha256": "fa6b75d7d47691b9cd891e70ba5e61e1d59077691d8d73d6f24513bbda2e405a"
+    },
+    {
+      "output_sha256": "864561773bae66501274416b08ee662a6f907381e7ff5fc5416f156e7a25b383",
+      "relpath": "skills/anu-extension/scripts/validate_extension.py",
+      "rules_applied": [],
+      "source_sha256": "be433f23714de012ce4576cee11a4861b2ec45e24b6e331c07ac5a283ad75e3a"
+    },
+    {
+      "output_sha256": "6b80363d112bb8bd84dc98be767c4c2fddffc329a5696fc0cf63bd6be6413259",
+      "relpath": "skills/anu-extension/templates/ADR_TEMPLATE.md",
+      "rules_applied": [
+        20,
+        157
+      ],
+      "source_sha256": "b8477f6e7955411c040ebe3b491ed589f07f1c58de1a3d255864bb8c6b6c77b0"
+    },
+    {
+      "output_sha256": "b2162d4494bb723a2f16f05b5a34d0a4e003318b2189079d644e0c3292c6f1df",
+      "relpath": "skills/anu-extension/templates/EPR_TEMPLATE.md",
+      "rules_applied": [
+        157,
+        167,
+        169
+      ],
+      "source_sha256": "ddfe358e90052a9975a11f85af673bb004381f5df6c4bbabea010c79b7cad4ce"
+    },
+    {
+      "output_sha256": "a6102fbf6f58a9559b0cb0771063dfe60ea1d6ebc3470512f84b7032443c2b9d",
+      "relpath": "skills/anu-extension/templates/EXTENSION_CERTIFICATION_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "93815f04f1ef031a3394f21d6e160773d0efe2f0e6b526eafe9f9a8d8c424664"
+    },
+    {
+      "output_sha256": "7fce81c8e00f379f2d14379e0ba743675d95af8badd66d63d2702330a5afe4da",
+      "relpath": "skills/anu-extension/templates/EXTENSION_SCRIPT_TEMPLATE.py",
+      "rules_applied": [
+        157,
+        166,
+        169
+      ],
+      "source_sha256": "0d48e9fbe5868b705d993a7a28e0bfbb57c7f320bca7f3775aa7ba91c27e42be"
+    },
+    {
+      "output_sha256": "55350e96eb7b75628c9a6966b15880e92b4f3e19bf9c3bd3ef0b073e3f534ac7",
+      "relpath": "skills/anu-extension/templates/METHODOLOGY_COMPARISON_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "a3b7a0cd6387f28a25ec7eecadc703d1936ec03ddea0258a23b34b5236ec88d6"
+    },
+    {
+      "output_sha256": "1d6b44fc80c45581cce480b8a8e7b0d984e2d59f4f0ba11737764d7b12f6732b",
+      "relpath": "skills/anu-extension/templates/TRANSITION_ANALYSIS_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "492ff1d302232396517f035132a5129b82c2f658d18141f1354b692e68d986b4"
+    },
+    {
+      "output_sha256": "44c05c003847dd17631706aa8b6e3e8fd7a69a59afb1a5c6e282a72582d987ca",
+      "relpath": "skills/anu-ingestion/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        97,
+        113,
+        125,
+        126,
+        128,
+        129,
+        132,
+        133,
+        138,
+        139,
+        141,
+        142,
+        152,
+        153,
+        154,
+        157,
+        184,
+        185,
+        212,
+        213,
+        243,
+        251,
+        275,
+        276,
+        277,
+        381,
+        399
+      ],
+      "source_sha256": "7ed33e4169a999e4e7f2cba6b24cc6abd25afb415de66f6f235b13ba97388d46"
+    },
+    {
+      "output_sha256": "b883328818ead5604a161534f0f15ec6a3c6cc0cf71e56dfc03b4e4f72c7b6dd",
+      "relpath": "skills/anu-ingestion/templates/ABSORPTION_REPORT_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "c0335acbab9bea8a5b7b5732010059bf4ca711f44ed1cb851f52d8b31fce82bc"
+    },
+    {
+      "output_sha256": "4a2c8a76c4f78a3c9d50aa4594a73ccfdc366447638ed8ed0336b5b7e42d5306",
+      "relpath": "skills/anu-ingestion/templates/DECOMPOSITION_TEMPLATE.md",
+      "rules_applied": [
+        21
+      ],
+      "source_sha256": "99d03618e1c3c60df603de8ab525a016d0da698aaa497207987e6d27fdd2872d"
+    },
+    {
+      "output_sha256": "5447a1a9b55ad730bf97cc6636a45e185870073a73b5140bf0c24802e21ea102",
+      "relpath": "skills/anu-ingestion/templates/DPR_TEMPLATE.md",
+      "rules_applied": [
+        157,
+        169
+      ],
+      "source_sha256": "c495225fdd1d2228dd49e25ad2e3127c33192855f94d15ea98d7e6ff194f5490"
+    },
+    {
+      "output_sha256": "be565b9231603930695800b3cd96cdf4ccd7379d6e63c04870f906b0ca3ca874",
+      "relpath": "skills/anu-ingestion/templates/FPR_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "6a6b6c1e38f7aa930f6a81967fc904e8c4cbb5789de52a1f458c17955b9b6e40"
+    },
+    {
+      "output_sha256": "53821c19c990999ce7e300140bf7123d7c8cb1b807f1e35710b772bcfef4f319",
+      "relpath": "skills/anu-ingestion/templates/KB_MANIFEST_TEMPLATE.json",
+      "rules_applied": [
+        141
+      ],
+      "source_sha256": "6c4fb8d9ecb93379f0aedbee0bce7581b5e2b34850720162eddaa6eda82312fd"
+    },
+    {
+      "output_sha256": "be70a21feff4818cdd69b87de947a2c0569e5522304381db1c95baad677961d1",
+      "relpath": "skills/anu-ingestion/templates/SERIES_DECOMPOSITION_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "271f15e52ff629863b013fc6f8ee55cef4de4072e0e6743159113fb43587430b"
+    },
+    {
+      "output_sha256": "358286daec5c85f58f4d5728b77db0c9e0509bf8eab1fb4d0e28f96b4be09dc6",
+      "relpath": "skills/anu-ledger/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        123,
+        126,
+        129,
+        133,
+        156,
+        212,
+        213
+      ],
+      "source_sha256": "23df2b96fbee03ec0661bba694ca61741e0b37b67cc1ca75d052141e49733ad1"
+    },
+    {
+      "output_sha256": "1cad20850a583e78993d7a9fc7c0a626fcd64605e3826d65c5acdb01b43ac09b",
+      "relpath": "skills/anu-publish/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        24,
+        25,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32,
+        58,
+        59,
+        107,
+        108,
+        126,
+        132,
+        137,
+        138,
+        143,
+        144,
+        148,
+        151,
+        152,
+        153,
+        155,
+        159,
+        163,
+        175,
+        180,
+        212,
+        213,
+        219,
+        251,
+        252,
+        253,
+        285,
+        291,
+        292,
+        294
+      ],
+      "source_sha256": "c1e65d70fbfa5fd79c8f1631099929146efbe03da478cef7ba285fcbfdf09a32"
+    },
+    {
+      "output_sha256": "60a8f9698cff17ab583d26d0c1b327d69c74164dd8ad1387f26ba1d5deb5ed3e",
+      "relpath": "skills/anu-publish/audit.py",
+      "rules_applied": [],
+      "source_sha256": "60a8f9698cff17ab583d26d0c1b327d69c74164dd8ad1387f26ba1d5deb5ed3e"
+    },
+    {
+      "output_sha256": "3b7b971182b79cedb1b7acb9e211298f47848550436aa1afda309c59057dcc96",
+      "relpath": "skills/anu-publish/generate_package_registry.py",
+      "rules_applied": [
+        33,
+        34,
+        107,
+        177,
+        184
+      ],
+      "source_sha256": "07d1fe11223531d5f557831ae4417e37a7f5e23efae462f83066401836459a64"
+    },
+    {
+      "output_sha256": "d69f668a70c465f6afdae98a4145395224b4d1836fb571e9824fba67f66eb816",
+      "relpath": "skills/anu-publish/generate_publish_package.py",
+      "rules_applied": [
+        22,
+        35,
+        36,
+        60,
+        94,
+        107,
+        146,
+        151,
+        153,
+        251,
+        253,
+        365
+      ],
+      "source_sha256": "f07aec858d2e6fadb393507b46c19b82c065fb532a83e2156b07c62c3f8257c0"
+    },
+    {
+      "output_sha256": "081785424e22773e86bd45bc925ef1797e89a465dbe0f6f7c8cb53a0b2e888ca",
+      "relpath": "skills/anu-publish/layout_exemptions.json",
+      "rules_applied": [],
+      "source_sha256": "081785424e22773e86bd45bc925ef1797e89a465dbe0f6f7c8cb53a0b2e888ca"
+    },
+    {
+      "output_sha256": "d660b36a79d6483a9c1270e3c3b32b71056332b64d99107f86dc4211c4d12994",
+      "relpath": "skills/anu-publish/scrub_dprs.py",
+      "rules_applied": [],
+      "source_sha256": "5e2635f57e600d5990043f93be47d69e2f51b1af567f2f28b3fa5c64df920e48"
+    },
+    {
+      "output_sha256": "86ba3ef9327e38a330dcb76f41952121f0319e2f7f1364021fbfa9e811da914e",
+      "relpath": "skills/anu-publish/scrub_patterns.json",
+      "rules_applied": [],
+      "source_sha256": "86ba3ef9327e38a330dcb76f41952121f0319e2f7f1364021fbfa9e811da914e"
+    },
+    {
+      "output_sha256": "9868716cc3ff12a75068b9018cfeee5bb6904dd5ce723997ebf81fc3923aeaf3",
+      "relpath": "skills/anu-publish/templates/CITATION.cff.template",
+      "rules_applied": [],
+      "source_sha256": "9868716cc3ff12a75068b9018cfeee5bb6904dd5ce723997ebf81fc3923aeaf3"
+    },
+    {
+      "output_sha256": "7f23c299aa3268ec71df7448d3c873193b2659c3db6ae88487a4fade17963473",
+      "relpath": "skills/anu-publish/templates/CODEBOOK.template",
+      "rules_applied": [],
+      "source_sha256": "7f23c299aa3268ec71df7448d3c873193b2659c3db6ae88487a4fade17963473"
+    },
+    {
+      "output_sha256": "43537d0cab0dc85f95a6933781169e927421306159705d2a1517957bbdf5dd38",
+      "relpath": "skills/anu-publish/templates/DATA_AVAILABILITY_STATEMENT.template",
+      "rules_applied": [],
+      "source_sha256": "43537d0cab0dc85f95a6933781169e927421306159705d2a1517957bbdf5dd38"
+    },
+    {
+      "output_sha256": "4511006e230fc6bf9dd16281c2a30ed773d42d4140dfabbafbe28eb832c6869b",
+      "relpath": "skills/anu-publish/templates/Dockerfile.template",
+      "rules_applied": [],
+      "source_sha256": "4511006e230fc6bf9dd16281c2a30ed773d42d4140dfabbafbe28eb832c6869b"
+    },
+    {
+      "output_sha256": "de3f414910ca884795281390fb20155879d93fb1dbbba2ad31f65136c86fd568",
+      "relpath": "skills/anu-publish/templates/LICENSE.template",
+      "rules_applied": [],
+      "source_sha256": "de3f414910ca884795281390fb20155879d93fb1dbbba2ad31f65136c86fd568"
+    },
+    {
+      "output_sha256": "127ea52bef91e03fb1532c003662474a51099330e72d30f74377816dcd10db83",
+      "relpath": "skills/anu-replicator/SKILL.md",
+      "rules_applied": [
+        9,
+        10,
+        16,
+        17,
+        18,
+        49,
+        59,
+        107,
+        108,
+        112,
+        113,
+        116,
+        125,
+        126,
+        128,
+        129,
+        130,
+        131,
+        132,
+        135,
+        138,
+        152,
+        153,
+        184,
+        185,
+        187,
+        193,
+        212,
+        213,
+        227,
+        251,
+        252,
+        253,
+        256,
+        257,
+        258,
+        265,
+        297,
+        326,
+        386,
+        387,
+        405,
+        407
+      ],
+      "source_sha256": "8e3acf99b5b41605c6d688e66804a62cbcf194cc7155dfeaaf712e965c766dec"
+    },
+    {
+      "output_sha256": "503d1b94b3f5fb334bbef6cdfc099d133c6418dd75f2978f6469b4ed32d6cbd9",
+      "relpath": "skills/anu-replicator/cleanroom_replay.py",
+      "rules_applied": [
+        251,
+        405,
+        406
+      ],
+      "source_sha256": "abd4f6e05f8b6c140bd20c499583b0f38f8f0b7ee216f82a5cb23f1fa6f63f3c"
+    },
+    {
+      "output_sha256": "2370912cfc8c3ab6251aca689cdddfd4332632beb9428c36edf4b7d761a6e1e7",
+      "relpath": "skills/anu-replicator/mutation_check.py",
+      "rules_applied": [
+        9,
+        112,
+        115,
+        120,
+        122,
+        153,
+        350,
+        377
+      ],
+      "source_sha256": "6db9bc4908473bd3d8a65c334b30c8c441b66e0d47a482fda8a2270fa86f9cd4"
+    },
+    {
+      "output_sha256": "5ea4025ea2861bcf4329fa9e1996ad37f67cb691265ee382e9ff1260fc68b26f",
+      "relpath": "skills/anu-replicator/templates/L_SCRIPT_TEMPLATE.py",
+      "rules_applied": [],
+      "source_sha256": "2ac6b1bd53759d28cc9be5a250f6b8bda1eca5ec42136fb372841b4b3aaeb547"
+    },
+    {
+      "output_sha256": "90a8c622fcb9ad2c08b284354489e6ca2abdb2d06e91bd4f5c44087e2dc3e2e4",
+      "relpath": "skills/anu-replicator/templates/P_SCRIPT_TEMPLATE.py",
+      "rules_applied": [],
+      "source_sha256": "4613eb2b371736f8ebb55a698d58be539b22af6a6266e122e4b494f24ebbad48"
+    },
+    {
+      "output_sha256": "9afcd759b2fc4c0e84f8497e5bf448ecf7dee084f72ccd5a3818956a962f0bfd",
+      "relpath": "skills/anu-research/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        108,
+        113,
+        126,
+        128,
+        133,
+        138,
+        139,
+        150,
+        156,
+        157,
+        212,
+        213,
+        227,
+        251,
+        252,
+        253,
+        352,
+        374
+      ],
+      "source_sha256": "bf17d0222ae0fd87d44475e568c66310d88141d6dcf24eeab359b0e755b695cf"
+    },
+    {
+      "output_sha256": "df0f560278b24810c52eb0691d6add8147cec3d9efef2e6e0e8aaf69cbf24370",
+      "relpath": "skills/anu-research/scripts/validate_research_quotes.py",
+      "rules_applied": [
+        251
+      ],
+      "source_sha256": "f3d9797bbf92fec435ca501768dd100269d8a91a9ab78fd17480b555dd4eed1d"
+    },
+    {
+      "output_sha256": "8adf5cf4c906d1d1c04d12dabd5442ab38e8930438fda270ea0902e1ed14abf5",
+      "relpath": "skills/anu-research/scripts/workbook_anchor.py",
+      "rules_applied": [
+        251
+      ],
+      "source_sha256": "8e486bbc5cc3e5250e46c9d1f2f842325ec36fecd6af3b6f919fd9c4bdcff6a9"
+    },
+    {
+      "output_sha256": "36ea7d3c64e8a754b143343e30f6462e934dc7f7760e753f11a10fb0eeba5852",
+      "relpath": "skills/anu-research/templates/RESEARCH_TEMPLATE.json",
+      "rules_applied": [],
+      "source_sha256": "93118cf6c5bb7234bf1a19352fc08c3d464ba6ffa142968846ffe69d68efff5f"
+    },
+    {
+      "output_sha256": "8459ca171d77c06b7c3d5cf72c98c10f3bb960a2df1e5e8451b66cb21b5ea01b",
+      "relpath": "skills/anu-review/SKILL.md",
+      "rules_applied": [
+        9,
+        10,
+        16,
+        17,
+        18,
+        19,
+        108,
+        125,
+        126,
+        129,
+        138,
+        139,
+        153,
+        156,
+        157,
+        212,
+        213,
+        214,
+        226,
+        227,
+        251,
+        274,
+        278,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        373,
+        381
+      ],
+      "source_sha256": "d903b4a2bea1a4d45a3878d141c4698a5bbed6e3d2b241d7a7c6866b9f9d7a2c"
+    },
+    {
+      "output_sha256": "e9e1dfdc8a7464140a59e66c780e51aa8350947c4cc10ca3c8b63cc3e98566a8",
+      "relpath": "skills/anu-review/scripts/generate_report.py",
+      "rules_applied": [
+        157
+      ],
+      "source_sha256": "3b2794e96c4ae8a4d80076ebb7aea7ea92f000f908cf0a1f7448fbd0f54b9721"
+    },
+    {
+      "output_sha256": "fb9befd42dc3991a6309bdc17d1a19a9f8d94195607da36fb7d33cc2414c58ab",
+      "relpath": "skills/anu-review/scripts/run_review.py",
+      "rules_applied": [],
+      "source_sha256": "fb9befd42dc3991a6309bdc17d1a19a9f8d94195607da36fb7d33cc2414c58ab"
+    },
+    {
+      "output_sha256": "01e6ac0a832d21779afa754f9ea2f02fd7a8167c75824d5317664a90730ae212",
+      "relpath": "skills/anu-review/scripts/validate_dpr.py",
+      "rules_applied": [
+        157
+      ],
+      "source_sha256": "2778803c672fdfd1867a637afe73ebd920859d08c1c93412a0ffd70315d1981b"
+    },
+    {
+      "output_sha256": "377912112409ffb511194d5533dd8a8ba5cb6dc2a7551bef6a32f655300fab44",
+      "relpath": "skills/anu-review/scripts/validate_epr.py",
+      "rules_applied": [
+        157,
+        302
+      ],
+      "source_sha256": "7d37c5ecd823746c9f42c6dccd295a6e91a04d34ff98edb3555a35d2cc64394a"
+    },
+    {
+      "output_sha256": "a4ee4d2bef269f27063388c41b27e30a5d6894cabac2c4a78c01a469f114ad48",
+      "relpath": "skills/anu-review/templates/CHECKLIST_TEMPLATE.md",
+      "rules_applied": [
+        157
+      ],
+      "source_sha256": "d2b68c15f0f1bc5d4244d29c4815d8231dddc2cbd297acc87870a703f63204f1"
+    },
+    {
+      "output_sha256": "9e070b8245530c2dbac81eb7cd387cb6a4317a22800d4f663f337f851371e70d",
+      "relpath": "skills/anu-review/templates/COLD_READER_BRIEF.md",
+      "rules_applied": [
+        8,
+        214,
+        251
+      ],
+      "source_sha256": "cc76f2b7fc1a549f2949ee3acf35c0f984c688d007b3a3fd7403d292cc459008"
+    },
+    {
+      "output_sha256": "787f33fed626bce8a9dabf0e89544dbec44055e75bb6bc8897df36693f8fd99d",
+      "relpath": "skills/anu-review/templates/GAP_ANALYSIS_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "840661f607468c1034795125d9973a68c18e81f9fa6d88cb1453de5deae4b665"
+    },
+    {
+      "output_sha256": "2d4674150f134dc760e2bf94ddb74ff255c27b43683329ed006579fefa48ecab",
+      "relpath": "skills/anu-review/templates/REVIEW_REPORT_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "a8d42ddd89bc7d5410959ac4a05512ca0384b4560f1aa68fbace3856e37680cd"
+    },
+    {
+      "output_sha256": "cca788ddcc2aa2d496c1842314521ea8c943bcc7ee28d4596d85b1eb7b590597",
+      "relpath": "skills/anu-scaffold/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        108,
+        126,
+        132,
+        138,
+        152,
+        212,
+        213,
+        227,
+        251,
+        297,
+        345,
+        374,
+        375,
+        376
+      ],
+      "source_sha256": "9707867f59c1dd8273572c4d346608f7d78452a6ffe243d0db82deb8d3cd9559"
+    },
+    {
+      "output_sha256": "78bcb49b30266f79019f46057ea154a9848ecee165b2ad9dfdc8712a1d29e84d",
+      "relpath": "skills/anu-scaffold/generate.py",
+      "rules_applied": [
+        107,
+        345
+      ],
+      "source_sha256": "16c8ea95dca80f0ccbe587c2ea8d6fae4cc3bd43ded7c97635669f4230f1370d"
+    },
+    {
+      "output_sha256": "1662efdb7b58a380d41cecbf6552e348991fd37693c53950a0503dcdaf3a79e5",
+      "relpath": "skills/anu-scaffold/templates/L01_direct_column.py.j2",
+      "rules_applied": [],
+      "source_sha256": "1662efdb7b58a380d41cecbf6552e348991fd37693c53950a0503dcdaf3a79e5"
+    },
+    {
+      "output_sha256": "9c8c344576e8258d9f4e48b72f86c39c86c2c5be817da05add1ee791c5682a01",
+      "relpath": "skills/anu-scaffold/templates/L01_matrix_summary.py.j2",
+      "rules_applied": [],
+      "source_sha256": "9c8c344576e8258d9f4e48b72f86c39c86c2c5be817da05add1ee791c5682a01"
+    },
+    {
+      "output_sha256": "a71f3e9b7ba8557b47b9bacfbb2bb8dcd49c3cf5730c3ba273dc93449c2d7911",
+      "relpath": "skills/anu-scaffold/templates/P02_derived.py.j2",
+      "rules_applied": [],
+      "source_sha256": "a71f3e9b7ba8557b47b9bacfbb2bb8dcd49c3cf5730c3ba273dc93449c2d7911"
+    },
+    {
+      "output_sha256": "5c9e6108eab3de96441578516a52b931cda54e4ed9aa5f82dc0cee96e7b7d81f",
+      "relpath": "skills/anu-scaffold/templates/P02_direct_column.py.j2",
+      "rules_applied": [],
+      "source_sha256": "5c9e6108eab3de96441578516a52b931cda54e4ed9aa5f82dc0cee96e7b7d81f"
+    },
+    {
+      "output_sha256": "6910350746d490887483fcb9ddebe3f743084feef39199eea040a449ba339047",
+      "relpath": "skills/anu-scaffold/templates/P02_matrix_summary.py.j2",
+      "rules_applied": [],
+      "source_sha256": "6910350746d490887483fcb9ddebe3f743084feef39199eea040a449ba339047"
+    },
+    {
+      "output_sha256": "3fc1c428c4b8856549225327654a9bb41a533d1f27b69f212bca5765d1b5d0b6",
+      "relpath": "skills/anu-scaffold/templates/V03_derived.py.j2",
+      "rules_applied": [],
+      "source_sha256": "3fc1c428c4b8856549225327654a9bb41a533d1f27b69f212bca5765d1b5d0b6"
+    },
+    {
+      "output_sha256": "f791f1b1194809f602c3998265e439fe641371594c728b165f6a05706765ef1e",
+      "relpath": "skills/anu-scaffold/templates/V03_direct_column.py.j2",
+      "rules_applied": [],
+      "source_sha256": "f791f1b1194809f602c3998265e439fe641371594c728b165f6a05706765ef1e"
+    },
+    {
+      "output_sha256": "d5c6b41792397153f2146abd40ba8f5fe680c8b1569a0c3366c27e39c370754f",
+      "relpath": "skills/anu-scaffold/templates/V03_matrix_summary.py.j2",
+      "rules_applied": [],
+      "source_sha256": "d5c6b41792397153f2146abd40ba8f5fe680c8b1569a0c3366c27e39c370754f"
+    },
+    {
+      "output_sha256": "a5c162ff61d5c1102d925801646e6a4f50ea30206aaeba4884de51aedf63b278",
+      "relpath": "skills/anu-variant/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        126,
+        133,
+        138,
+        139,
+        157,
+        212,
+        213,
+        338,
+        339
+      ],
+      "source_sha256": "65f47045aaf16c35bbd8de634ba840eca062162dae6255bc3f896cc8cd446a70"
+    },
+    {
+      "output_sha256": "db1fab1ad4d580cc1265cce4b7673c8e760c48192f1b305f2f3ebaebbdd48e00",
+      "relpath": "skills/anu-variant/scripts/generate_comparison.py",
+      "rules_applied": [],
+      "source_sha256": "286a9f2341fcdd9fbac6367e19a3176af05e05ccede9281aaf48660384b40687"
+    },
+    {
+      "output_sha256": "4dba7e5e1ccca214bf7f7c78fc936286cae3c72030d571a0e19455b7c6444002",
+      "relpath": "skills/anu-variant/scripts/validate_variant.py",
+      "rules_applied": [
+        338
+      ],
+      "source_sha256": "8d11a05cd376beb493c5f04381b1af87f6329c9ee9c9e620395fb8b559e842fc"
+    },
+    {
+      "output_sha256": "f0147715e1d3596163ecd5000628567018a1c27443de02354f9c899805166ad8",
+      "relpath": "skills/anu-variant/scripts/variant_registry.py",
+      "rules_applied": [
+        338
+      ],
+      "source_sha256": "f5beb53ff437e88fcd2ed56a88dca6246f96098ff2ba2d3d516d784b5ddc068d"
+    },
+    {
+      "output_sha256": "af7682dbbb2a5e5e382bf5ea8fc00bbcb25c39900598df3eb3ca5b2ac9d39f0b",
+      "relpath": "skills/anu-variant/scripts/vintage_downloader.py",
+      "rules_applied": [
+        51,
+        188
+      ],
+      "source_sha256": "0de1d3c69471eeb47053ea0f00eda2bf2fab1d23a904cd5b92214e3d9c77cbe8"
+    },
+    {
+      "output_sha256": "46dfe5a3203bbb3ab35f63666e7231cdf0c6dff5b4acd36fad2ea6ff43d32435",
+      "relpath": "skills/anu-variant/templates/VARIANT_COMPARISON_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "deb638e854606713383c53e6f1aa8db1b902ed17795d0da5548c33e385fd50dc"
+    },
+    {
+      "output_sha256": "3792ee6c8041c77955827ffcd8b1bb611316a5b68660cdb76aeac3cba573223e",
+      "relpath": "skills/anu-variant/templates/VINTAGE_REPORT_TEMPLATE.md",
+      "rules_applied": [],
+      "source_sha256": "6ccd32cb09630c7474a477b88a3a5ac3d4f394f05ef9537c43932a3589c6ec13"
+    },
+    {
+      "output_sha256": "d64203cdbe7e5da2c7860d88cbb4a148006838acd5fa9334086e7ef3b676723f",
+      "relpath": "skills/anu-variant/templates/VPR_TEMPLATE.md",
+      "rules_applied": [
+        339
+      ],
+      "source_sha256": "881b85d89aead79b1776065e832b9828f54f79e6b8dff735721d278963a02320"
+    },
+    {
+      "output_sha256": "a4eb59fa382fb297c310140d6c9864b79eee17965dd1f2f3bc567dc8f199e786",
+      "relpath": "skills/anu-visualize/SKILL.md",
+      "rules_applied": [
+        9,
+        16,
+        17,
+        18,
+        109,
+        126,
+        134,
+        137,
+        156,
+        168,
+        211,
+        212,
+        213
+      ],
+      "source_sha256": "15b8407084a5ff14a8c077fe9174006807a927f3327f6622da25b82f258d1286"
+    },
+    {
+      "output_sha256": "ea718aae214866f485b0473d96b53bcf0fac148ac62ac657f1f1f59a2870b5b9",
+      "relpath": "tests/_fixtures_v27/garbage_registry/series_registry.json",
+      "rules_applied": [],
+      "source_sha256": "ea718aae214866f485b0473d96b53bcf0fac148ac62ac657f1f1f59a2870b5b9"
+    },
+    {
+      "output_sha256": "41e3b8dd378921367d0202311143a262caba07782816751826ad872fe2aa0c7d",
+      "relpath": "tests/fixtures/v12_4/af4/af4_fixtures.py",
+      "rules_applied": [
+        297
+      ],
+      "source_sha256": "b944a48071d9ab7309da4851ff781a6d0bd95c81b1b6b77912e89339b81763b0"
+    },
+    {
+      "output_sha256": "c54cc1eacb527a5a3eb8fe9f1c8054d0d14282c41d5adde9422f064814d61285",
+      "relpath": "tests/fixtures/v12_4/af5/publish_project/SOURCE_ROSTER.csv",
+      "rules_applied": [],
+      "source_sha256": "c54cc1eacb527a5a3eb8fe9f1c8054d0d14282c41d5adde9422f064814d61285"
+    },
+    {
+      "output_sha256": "9ffe7b9ef2c6297db80ff9141d149dddcf6cfe53c449b4f0109b70e31014f059",
+      "relpath": "tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S001.csv",
+      "rules_applied": [],
+      "source_sha256": "9ffe7b9ef2c6297db80ff9141d149dddcf6cfe53c449b4f0109b70e31014f059"
+    },
+    {
+      "output_sha256": "a86d382a34a9bf1dae4bbbca223f490ebdc43d36beba44d93a24afa2a9e14f80",
+      "relpath": "tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S002.csv",
+      "rules_applied": [],
+      "source_sha256": "a86d382a34a9bf1dae4bbbca223f490ebdc43d36beba44d93a24afa2a9e14f80"
+    },
+    {
+      "output_sha256": "8b9f25db98aee113052b20ae069f0f7fdbadae8c837860e99420f616b129104f",
+      "relpath": "tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S003.csv",
+      "rules_applied": [],
+      "source_sha256": "8b9f25db98aee113052b20ae069f0f7fdbadae8c837860e99420f616b129104f"
+    },
+    {
+      "output_sha256": "95d192bb9f8ec16db89167b259a05dbb66af3c63373e318e8edb5ec0e925222c",
+      "relpath": "tests/fixtures/v12_4/af5/publish_project/Technical/series_registry.json",
+      "rules_applied": [],
+      "source_sha256": "95d192bb9f8ec16db89167b259a05dbb66af3c63373e318e8edb5ec0e925222c"
+    },
+    {
+      "output_sha256": "13670a5dca013e7dcc2cb6e09551fa19340896c8677b61cf010ad6261f6785ac",
+      "relpath": "tests/fixtures/v12_4/af5/publish_project/tools/build_export.py",
+      "rules_applied": [
+        259
+      ],
+      "source_sha256": "4657b7eddccbbcae101e40543c6037dff80299ec177e2994dbb3a06d04f69ee7"
+    },
+    {
+      "output_sha256": "95e7771bb7dd4ce22a36453dc6f5ad65d35128c8b9b7a3260d2b5b993e8ebc9f",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/code/build.py",
+      "rules_applied": [
+        259
+      ],
+      "source_sha256": "45a7f1238a0451c6141a95ecc5ed7e4d311ef962a6c710cc10d4754eab3f27cb"
+    },
+    {
+      "output_sha256": "0fcc8d6e454602688714cb8cc2bc9737ab5091121b7c63f0227b1a4650d529b0",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/code/build_absolute.py",
+      "rules_applied": [
+        259
+      ],
+      "source_sha256": "43b58e8b12be7d0ed31813c8358531bbea8bd8f0b65277775b9fb3650bc1e4cb"
+    },
+    {
+      "output_sha256": "9b9144d2580258060e70390afb80733fa841bcb8be45bcf6b635d298866bb206",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/code/build_hidden_read.py",
+      "rules_applied": [
+        259
+      ],
+      "source_sha256": "5666a2ab83c8832002c5ee7c45196fd557ecbc3a4bc8e7061bc9c4caabd8c31d"
+    },
+    {
+      "output_sha256": "c0bc0a7be285a5db5c4102f44a9c856806a8bf9bb54bafa3655d4083af4c66c6",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/out/result.csv",
+      "rules_applied": [],
+      "source_sha256": "c0bc0a7be285a5db5c4102f44a9c856806a8bf9bb54bafa3655d4083af4c66c6"
+    },
+    {
+      "output_sha256": "b8126125400e3aff4febdd7e4f88612421ae0193708ad6afadb98335ca48694b",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/sources/input.csv",
+      "rules_applied": [],
+      "source_sha256": "b8126125400e3aff4febdd7e4f88612421ae0193708ad6afadb98335ca48694b"
+    },
+    {
+      "output_sha256": "68ad4f90fd5eedf03d989cd614b1a1da92ccb7965662d6eaf2524c85dbb8325b",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/spec/BUILD.json",
+      "rules_applied": [],
+      "source_sha256": "68ad4f90fd5eedf03d989cd614b1a1da92ccb7965662d6eaf2524c85dbb8325b"
+    },
+    {
+      "output_sha256": "31d88dc93167b387946ab24134bd66c85ed622f6b626b51482eff17f88e57d03",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/spec/NOTES_UNDECLARED.txt",
+      "rules_applied": [],
+      "source_sha256": "31d88dc93167b387946ab24134bd66c85ed622f6b626b51482eff17f88e57d03"
+    },
+    {
+      "output_sha256": "1b58e301922fa0b8d439d0b4fc7492e90c72704f3f96b45f1896ebc5f6654600",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/spec/PROBE_NOT_DECLARED.txt",
+      "rules_applied": [],
+      "source_sha256": "1b58e301922fa0b8d439d0b4fc7492e90c72704f3f96b45f1896ebc5f6654600"
+    },
+    {
+      "output_sha256": "1dc628a968c86f38621ba4c9cdf5e3b840292a750165fcf414d8df62fdfd5a0d",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/spec/REPLAY_SPEC.json",
+      "rules_applied": [],
+      "source_sha256": "1dc628a968c86f38621ba4c9cdf5e3b840292a750165fcf414d8df62fdfd5a0d"
+    },
+    {
+      "output_sha256": "c456eb415b7de5c2ad2b81c92b3bdb4f01acf62de4e5a56ee8c2c2391bda4750",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/spec/REPLAY_SPEC_HIDDEN_READ.json",
+      "rules_applied": [],
+      "source_sha256": "c456eb415b7de5c2ad2b81c92b3bdb4f01acf62de4e5a56ee8c2c2391bda4750"
+    },
+    {
+      "output_sha256": "78ff5db1ccd6d99e801f810952e564b60f008c07f5b9a86c00a424642a62031f",
+      "relpath": "tests/fixtures/v12_4/af5/replay_project/spec/SOURCE_REQUESTS.json",
+      "rules_applied": [],
+      "source_sha256": "78ff5db1ccd6d99e801f810952e564b60f008c07f5b9a86c00a424642a62031f"
+    },
+    {
+      "output_sha256": "8da2f244ae052db7703fc581f7e75015afb1a19587cf2e69c13854108b0b8502",
+      "relpath": "tests/fixtures/v12_4/af6/af6_fixtures.py",
+      "rules_applied": [
+        11,
+        297
+      ],
+      "source_sha256": "8b5b3c9e876075bc080b827f4d40a97e476a4070a301dcf4619533e95ff6cbed"
+    },
+    {
+      "output_sha256": "428e565cc6c94d1ac9cfa7dd9b2fd01bcad0c4a1bd344761bbd6131166e69c33",
+      "relpath": "tests/fixtures/v12_4/fixtures_v12_4.py",
+      "rules_applied": [
+        272,
+        297
+      ],
+      "source_sha256": "85d5dddac267dca11c83782fb42e5a37554661e5f99fbf5717674f3ae76363ca"
+    },
+    {
+      "output_sha256": "e67cc6f3a883db1a3d98f6b8076b43c2bd31ce09e3a580072ff074ca6770d14f",
+      "relpath": "tests/test_af4_family_cycle.py",
+      "rules_applied": [
+        12,
+        72,
+        250
+      ],
+      "source_sha256": "8f76743edbd8ab7b4c199014519c472233d699910c6712129182b69c2eb9abde"
+    },
+    {
+      "output_sha256": "bb3a2f84aa2c79991e7b8a897286a54b647435bfac89f0326dad3ea444cb10bd",
+      "relpath": "tests/test_af4_skill_text.py",
+      "rules_applied": [
+        12,
+        59,
+        64,
+        65,
+        73,
+        200,
+        250,
+        251,
+        252,
+        253,
+        297,
+        378
+      ],
+      "source_sha256": "ea3ef84402ce433b04dd695c5a67a65221b61cbcff3114c300a5cdcd74899479"
+    },
+    {
+      "output_sha256": "d8f4cd277550a3758adf0f1159374d5cd4bf5f8eb1c72088971fd5c7d18297bc",
+      "relpath": "tests/test_af4_step_log.py",
+      "rules_applied": [
+        12,
+        73,
+        250
+      ],
+      "source_sha256": "b1da5c3f70e840dd37594541d0898578a0deed71b42a3b89523c199e28990dff"
+    },
+    {
+      "output_sha256": "ff53da4019656db6e614a527eca31e9e3d730f6c2adb25ecad6bb711582c5f13",
+      "relpath": "tests/test_af5_archive_receipt.py",
+      "rules_applied": [
+        11,
+        72,
+        94,
+        250
+      ],
+      "source_sha256": "ab170934d0120b4c26f84a2078819f1755ccc5527ea5c865e67c9727f6ed03e8"
+    },
+    {
+      "output_sha256": "5ea8957bbda253f347c3aaf5c8b905e4ab3c1d965c3eb25cbf57b095ba67ba95",
+      "relpath": "tests/test_af5_cleanroom_replay.py",
+      "rules_applied": [
+        11,
+        72,
+        125,
+        250
+      ],
+      "source_sha256": "f61fb23bc44c4c97dd7625dc774de8bf166feadb7b715ce6f6a249e7910fbe36"
+    },
+    {
+      "output_sha256": "dea28c1ee8cb141e331bc5cf31fc0d33e78b3eda65e52ff4116c28c9c47d3072",
+      "relpath": "tests/test_af5_publish_rights.py",
+      "rules_applied": [
+        11,
+        69,
+        70,
+        72,
+        125,
+        250
+      ],
+      "source_sha256": "fff2069b2a53232289159206fabf8581283f6d57693588df8c70452df4ae2b6a"
+    },
+    {
+      "output_sha256": "3db7da9cc3e299dc7e14ad687f67741764155390bf069606bc1e5ce10d58104d",
+      "relpath": "tests/test_af6_check_quotes.py",
+      "rules_applied": [
+        11,
+        72,
+        125,
+        250
+      ],
+      "source_sha256": "fd58f96fb69362cf12b4573952dbd290d8532775bb5df2cf211da4fa454719da"
+    },
+    {
+      "output_sha256": "b17842b810a64e32a72a50555f1372271c66798344a2d9b82b4eb924050f8a99",
+      "relpath": "tests/test_af6_report_gate.py",
+      "rules_applied": [
+        11,
+        72,
+        125,
+        250
+      ],
+      "source_sha256": "7c7e76e9a82fc818228767075269f7e5769a2366db0cbff559b39335410e3f49"
+    },
+    {
+      "output_sha256": "fb1b4c773a051d452f80da4380b0fb5893684ed9f75c152fcac41c8f8a14f8dc",
+      "relpath": "tests/test_af6_research_anchors.py",
+      "rules_applied": [
+        11,
+        72,
+        125,
+        250
+      ],
+      "source_sha256": "4f3bff8104b970d6bd6ced7f21649df45729f765b3f5ffb8c427c2f0dad998e6"
+    },
+    {
+      "output_sha256": "7275c7e02d0b7fd2ec88f2388cd1cb1d220d0bcad8a72b1d73c161059cf01d33",
+      "relpath": "tests/test_af6_skill_text.py",
+      "rules_applied": [
+        12,
+        59,
+        72,
+        116,
+        125,
+        178,
+        250,
+        251,
+        297,
+        305,
+        367
+      ],
+      "source_sha256": "205797ff84300a8ba184f9059977fae617261d74a816c76cb03ddbef0b8b68d1"
+    },
+    {
+      "output_sha256": "7b2c3d43feb8f655ad4face5f110e865a789292c998f648784949e1ce492e78a",
+      "relpath": "tests/test_af7_change_requests.py",
+      "rules_applied": [
+        12,
+        68,
+        71,
+        72,
+        107,
+        125,
+        185,
+        196,
+        197,
+        198,
+        209,
+        297,
+        298,
+        299,
+        347,
+        378,
+        379,
+        380
+      ],
+      "source_sha256": "c55881b8713720308af8305f08fbb6d9be8a7906a2fab72be01fac742e2ce415"
+    },
+    {
+      "output_sha256": "21869955169cbafa0d0cabed0acb67d581b694c8e09ba2cb541ba8c2555cd209",
+      "relpath": "tests/test_anu_review_contract.py",
+      "rules_applied": [],
+      "source_sha256": "887fc637492ce73ba860c005f5b010975721a1bf285089d02b1c371e6ea025e6"
+    },
+    {
+      "output_sha256": "6d7dc223a78362abcfc172871432a17ecb655cde49c8ef6208e96e0900fc3c99",
+      "relpath": "tests/test_cr_c20_01_closure_audit.py",
+      "rules_applied": [
+        11,
+        59,
+        72,
+        116,
+        125,
+        185,
+        187,
+        193,
+        405
+      ],
+      "source_sha256": "635b8f8ae4a08f2bb7e4de81b469572ed717df69188bb9a7bddf99a8ea0d45eb"
+    },
+    {
+      "output_sha256": "9857830754d15b7ae3341e83c314c8b16b8001a8a1235f5f56f6707897fcab6e",
+      "relpath": "tests/test_doctor_v12_4_new.py",
+      "rules_applied": [
+        11,
+        59,
+        72,
+        116,
+        170,
+        187,
+        253,
+        272,
+        297
+      ],
+      "source_sha256": "8554e491fea9984360e2080f0ba1ba785bd0d8d5348257e6ebf230ca458e65de"
+    },
+    {
+      "output_sha256": "311f1ed501cad1645dff396bd498f3915f373f4a3ff3d7d7e4728aabdeade647",
+      "relpath": "tests/test_doctor_v12_4_scope.py",
+      "rules_applied": [
+        11,
+        59,
+        66,
+        72,
+        116,
+        170,
+        187,
+        265,
+        297
+      ],
+      "source_sha256": "f869c86aa5b061e3e1662218984cf9efe09bfb394d055c082d0068c462999696"
+    },
+    {
+      "output_sha256": "7ff441dbf7558a7ba6670f371d0b0cb62b4b8c0397b2aba09378862ce430c801",
+      "relpath": "tests/test_framework_d20.py",
+      "rules_applied": [
+        9,
+        11,
+        63,
+        74,
+        107,
+        116,
+        117,
+        145,
+        201,
+        202,
+        203
+      ],
+      "source_sha256": "4926411d2be83d46ce5654f93f64b979eccc213f2ca573c7bac4a948101db248"
+    },
+    {
+      "output_sha256": "9f8e247de42974812de9d386ca9880e8d7a8a77a646285088c1db31e20119e8d",
+      "relpath": "tests/test_framework_d23.py",
+      "rules_applied": [],
+      "source_sha256": "9f8e247de42974812de9d386ca9880e8d7a8a77a646285088c1db31e20119e8d"
+    },
+    {
+      "output_sha256": "6d274d31a83942aefc22f5218ce416ec7e3169d2a528107e0337f0584e4f25db",
+      "relpath": "tests/test_generators.py",
+      "rules_applied": [
+        199,
+        252,
+        253
+      ],
+      "source_sha256": "e78aab1a535fed7770811f581dbbdb741917bc822d02e5388dc4c50edf45e8da"
+    },
+    {
+      "output_sha256": "a6e5a529d943a3158d16aa4f4b3e6b10c5544c91388d625ce1afdc9da7655bd1",
+      "relpath": "tests/test_project_checks_v25.py",
+      "rules_applied": [
+        11,
+        74,
+        153,
+        210,
+        284,
+        285,
+        300,
+        348,
+        349
+      ],
+      "source_sha256": "6df954935cbdf1cab5f47a4eb92f63aa2832b0560fcfbc0d592328373f5ddf87"
+    },
+    {
+      "output_sha256": "d38cb6345115d0ee4769d9d9ac1863b10b25312679f008d413b0f0dae9cae572",
+      "relpath": "tests/test_project_checks_v27.py",
+      "rules_applied": [
+        11,
+        14,
+        74,
+        107,
+        111,
+        198,
+        253
+      ],
+      "source_sha256": "71a21d7730987862c06c9229db2415acc576360e0a75d5e31dc010537ef707f1"
+    },
+    {
+      "output_sha256": "1ced00286df738d2635bddff2203462dc4b94bf7756f01fa8394b9ae54d6fd86",
+      "relpath": "tests/test_project_checks_v28_anchors.py",
+      "rules_applied": [
+        11,
+        74,
+        111,
+        366
+      ],
+      "source_sha256": "8cf51184706b75318f1ab7dc8c26e6e1fc1e7cb6074d97eebff0acceb4d680b2"
+    },
+    {
+      "output_sha256": "e374ace5e18bef0eac2388b77d7b7a9929c3723b8ad8a1b3369efe0f24c204cf",
+      "relpath": "tests/test_project_checks_v28_publish.py",
+      "rules_applied": [
+        11,
+        74,
+        111,
+        125
+      ],
+      "source_sha256": "05e72353f02d679a7275cb87df9e0b2b8ea8f2d3bb2d6ddf6b23399d510924e6"
+    },
+    {
+      "output_sha256": "d32dda87ce8fbbcbdef9b71f8754350600d4031f9464a43327d83cea11c2e7a3",
+      "relpath": "tests/test_project_checks_v28_registry.py",
+      "rules_applied": [
+        11,
+        58,
+        74,
+        111,
+        124,
+        125,
+        154,
+        159,
+        185,
+        334,
+        335
+      ],
+      "source_sha256": "d4525853e507cd1bd1e22900b5d2db3f1bf9682c8fafe0abaec6c9cafa5a54c5"
+    },
+    {
+      "output_sha256": "5a4c50f41ddbcd81a0f72affadfb15fffcc412ea8c3b5c8bb0a4048501a801b4",
+      "relpath": "tests/test_project_checks_v28_static.py",
+      "rules_applied": [
+        11,
+        51,
+        67,
+        68,
+        74,
+        111,
+        116,
+        125,
+        152,
+        156,
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      "source_sha256": "9e2362844fc5ae62db6f15ece3ae7a997f6a844da6923dbd2baf6aa910743b8a"
+    },
+    {
+      "output_sha256": "36c5b560ef1cd2b9fb36f98e062739a0241239eb28223e98e43a3e1d6af99cc5",
+      "relpath": "tests/test_publish_scrub.py",
+      "rules_applied": [],
+      "source_sha256": "73bde6d1264a842a6e092e83a1102a42ba813783bf78ca7e373539ab1c3ee53e"
+    },
+    {
+      "output_sha256": "81fd6a74515851cde43bfce5d46a0a565bdd4a50a9c5ea964d4f01d78b4f344d",
+      "relpath": "tests/test_r97_outside_room_reads.py",
+      "rules_applied": [
+        11,
+        51,
+        59,
+        72,
+        116,
+        125,
+        184,
+        187,
+        193,
+        405,
+        406
+      ],
+      "source_sha256": "abbee0db69d87081312e68496fc242669162dcd0fd3e69eb0e2eeb00d8e32c95"
+    },
+    {
+      "output_sha256": "673e56471fe37b1dbfbaf7067f95691544b4d9e3e392ca60eeb936e50a594088",
+      "relpath": "tests/test_research_quotes.py",
+      "rules_applied": [],
+      "source_sha256": "f1bfd81246c35973a13a056aeba84bedc1fa1b717942e7188bea384302d172fe"
+    },
+    {
+      "output_sha256": "922d17d59222e65b745305915c5eb7e35664c525c5861c37c162fdfa31dd9a65",
+      "relpath": "tests/test_safe_archive.py",
+      "rules_applied": [],
+      "source_sha256": "dedca26714008e45eafc601dd027dea5f5cb6bf7ae9e52e76b60bcabbab57ca0"
+    },
+    {
+      "output_sha256": "01ebe7f62f643f78a34061b5d4b3bc984d3506ea491113501498f994e6e9ef11",
+      "relpath": "tools/VERSION.txt",
+      "rules_applied": [
+        17
+      ],
+      "source_sha256": "a75589d4d026e5438cf4da92d644f5059fa5270e820b48b2150761d5ad6d1b47"
+    },
+    {
+      "output_sha256": "e3de2b9c7ae46a24c6bf6a7614f1382f6e44682cc5cc5708e50a21ab247fa909",
+      "relpath": "tools/anu_build.py",
+      "rules_applied": [
+        5,
+        12,
+        61,
+        107,
+        152,
+        298
+      ],
+      "source_sha256": "a47ebf1ba762bcb12528e5e4b72121374102e73bb44006f858ad06d4368cdf50"
+    },
+    {
+      "output_sha256": "0d5eef291a94c6bd67dd489920d0af8b6bc6f5bda243de12db389fa4661bf3d7",
+      "relpath": "tools/audit_publish.py",
+      "rules_applied": [],
+      "source_sha256": "93331283261509d7632fd9689016e98a9bd1cf27040f17ace32ca44b42b9dd5f"
+    },
+    {
+      "output_sha256": "67dde05fde29be984bba74ec046aba53a504c88a8048053516aff9072e607c0f",
+      "relpath": "tools/check_framework.py",
+      "rules_applied": [
+        4,
+        5,
+        12,
+        107
+      ],
+      "source_sha256": "87190269bb9dd62a717cb1431d52487cef491cc0dbbb205f38f75472f207f186"
+    },
+    {
+      "output_sha256": "582dbd7a36714ed96b215e6ebc009ef416a8dbc707fbec2a5fda83c08b785575",
+      "relpath": "tools/check_project.py",
+      "rules_applied": [
+        4,
+        5,
+        12,
+        107,
+        251
+      ],
+      "source_sha256": "8c39354b5b927bca4e07518e53c361b00b24d13953886b678f84afd62e20b4c1"
+    },
+    {
+      "output_sha256": "9c034d5517f55a9021235ecf7ae888f30e938f1c9fc6391a67f7f73d16f1cc67",
+      "relpath": "tools/generate_skill_graph.py",
+      "rules_applied": [],
+      "source_sha256": "9c034d5517f55a9021235ecf7ae888f30e938f1c9fc6391a67f7f73d16f1cc67"
+    }
+  ],
+  "framework_version": "12.4",
+  "plugin": "anu-framework",
+  "source_digest": "13f090ccc03874a51546adc6fff3fc8bf4417643b170fbd58ea5e477f3fb1aba",
+  "version": "2026.12.0"
+}

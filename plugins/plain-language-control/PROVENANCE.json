@@ -1,0 +1,39 @@
+{
+  "claude_only_keys": false,
+  "files": [
+    {
+      "output_sha256": "fc751076875d9c7637035362a9eafef4b6f4cc22e8dd01fa6c64001e3460217e",
+      "relpath": "skills/plain-language-control/DEPENDENCIES.md",
+      "rules_applied": [],
+      "source_sha256": "fc751076875d9c7637035362a9eafef4b6f4cc22e8dd01fa6c64001e3460217e"
+    },
+    {
+      "output_sha256": "d1cb7ca18b2ae89910262488d90e3c0ae0fed9f774e972a869b28eca473075d6",
+      "relpath": "skills/plain-language-control/README.md",
+      "rules_applied": [],
+      "source_sha256": "d1cb7ca18b2ae89910262488d90e3c0ae0fed9f774e972a869b28eca473075d6"
+    },
+    {
+      "output_sha256": "6e4226a613c5872514a3ab42259c852a31b840ec485d91284cef40d80ea4d4b5",
+      "relpath": "skills/plain-language-control/RIGHTS.md",
+      "rules_applied": [],
+      "source_sha256": "6e4226a613c5872514a3ab42259c852a31b840ec485d91284cef40d80ea4d4b5"
+    },
+    {
+      "output_sha256": "017fdd3a729832597288ca6acd049d6734b21f954d938aff9a3407e2e6d2b6b5",
+      "relpath": "skills/plain-language-control/SKILL.md",
+      "rules_applied": [],
+      "source_sha256": "4dc247fcccc4331066b996d61f4276d47bfb276b3af5bfae645fb86960ee19ff"
+    },
+    {
+      "output_sha256": "5a58f4a48c41d878c72c56c31707991e419ac94f63dd0b88b4e22e2c4d9a0998",
+      "relpath": "skills/plain-language-control/references/SOURCE_RESEARCH.md",
+      "rules_applied": [],
+      "source_sha256": "5a58f4a48c41d878c72c56c31707991e419ac94f63dd0b88b4e22e2c4d9a0998"
+    }
+  ],
+  "framework_version": "1.0",
+  "plugin": "plain-language-control",
+  "source_digest": "71b9221a416e30e66d25328f3ef20b35c796e020560ea1f16ebfc6b2f3dffde8",
+  "version": "2026.12.0"
+}

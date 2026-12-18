@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "SYN-SRC-1",
+      "path": "sources/input.csv",
+      "sha256": "b8126125400e3aff4febdd7e4f88612421ae0193708ad6afadb98335ca48694b",
+      "rights": "public synthetic test data"
+    }
+  ]
+}

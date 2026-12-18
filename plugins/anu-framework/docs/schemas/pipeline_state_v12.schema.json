@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pipeline-state-v12.0",
+  "title": "Pipeline State v12.0",
+  "description": "Top-level orchestration state. Extended from v11 with cascade_pointers, current_stage, current_cohort, last_handoff_at.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project",
+    "last_updated",
+    "current_stage",
+    "stages",
+    "framework_audit"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "anu-build-v12.0"
+    },
+    "project": {
+      "type": "string"
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "current_stage": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 8
+    },
+    "current_cohort": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Cohort ID currently being processed, or null if between cohorts"
+    },
+    "last_handoff_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "cascade_pointers": {
+      "type": "object",
+      "description": "Paths to the four cascade files, relative to project root",
+      "properties": {
+        "step_log": {
+          "type": "string"
+        },
+        "build_narrative": {
+          "type": "string"
+        },
+        "build_manifest": {
+          "type": "string"
+        },
+        "subseries_plan": {
+          "type": "string"
+        }
+      }
+    },
+    "stages": {
+      "type": "object",
+      "patternProperties": {
+        "^stage_[0-8]": {
+          "type": "object",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "not_started",
+                "in_progress",
+                "complete",
+                "blocked"
+              ]
+            },
+            "label": {
+              "type": "string"
+            },
+            "started_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "completed_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "series_complete": {
+              "type": "integer"
+            },
+            "series_total": {
+              "type": "integer"
+            },
+            "gate_passed": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "framework_audit": {
+      "type": "object",
+      "properties": {
+        "anu_doctor_last_run": {
+          "type": "string"
+        },
+        "anu_doctor_status": {
+          "type": "string"
+        },
+        "anu_framework_version": {
+          "type": "string"
+        },
+        "skill_count": {
+          "type": "integer"
+        },
+        "failures": {
+          "type": "integer"
+        },
+        "warnings": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

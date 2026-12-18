@@ -1,0 +1,28 @@
+suite_version = "2026.12.0"
+marketplace = "widgets"
+owner = "Acme Example"
+
+[umbrella]
+repo = "widgets-all"
+url = "https://github.com/OWNER/widgets-all"
+description = "Every widget package in one marketplace."
+
+[[family]]
+repo = "widget-extras-repo"
+url = "https://github.com/OWNER/widget-extras-repo"
+plugins = ["widget-extras"]
+description = "Widget extras with the core they need."
+
+[[family]]
+repo = "widget-core-repo"
+url = "https://github.com/OWNER/widget-core-repo"
+plugins = ["widget-core"]
+description = "Widget core on its own."
+
+[[plugin]]
+name = "widget-core"
+framework_version = "1.0"
+
+[[plugin]]
+name = "widget-extras"
+framework_version = "2.1"

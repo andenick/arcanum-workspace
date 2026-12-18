@@ -1,0 +1,59 @@
+{
+  "description": "Arcanum suite: every package in one catalogue, released in lockstep.",
+  "name": "arcanum",
+  "owner": {
+    "name": "Arcanum suite maintainers"
+  },
+  "plugins": [
+    {
+      "description": "Anu Framework: agent skills for reproducible data construction, from research and ingestion through extension, review, replication packages and publication.",
+      "name": "anu-framework",
+      "source": "./plugins/anu-framework"
+    },
+    {
+      "description": "Turn private skills, commands and scripts into clean, shareable plugin packages and keep a family of generated repositories on one version with privacy, lockstep and currency checks.",
+      "name": "genericize",
+      "source": "./plugins/genericize"
+    },
+    {
+      "description": "HDARP: hybrid direct agent reading of PDFs into a four-part knowledge base (body text, tables, equations, figures) with chunking, validation, a verbatim OCR layer and cleanup commands.",
+      "name": "hdarp",
+      "source": "./plugins/hdarp"
+    },
+    {
+      "description": "Hopper Line v2: offline, local-GPU PDF extraction into body text, tables, equations and figures, with the skills that run, index and integrate it.",
+      "name": "hopper",
+      "source": "./plugins/hopper"
+    },
+    {
+      "description": "Write, refactor and review code so a reader can follow, run and edit it: function boundaries, comments, data decisions, repository documentation and commit wording.",
+      "name": "human-code",
+      "source": "./plugins/human-code"
+    },
+    {
+      "description": "KBIP: method-agnostic knowledge-base integration pipeline that catalogs, tags, ledgers and packages extracted PDF knowledge bases, whatever engine read them.",
+      "name": "kbip",
+      "source": "./plugins/kbip"
+    },
+    {
+      "description": "Build small data apps and dashboards without single-page-app bloat: semantic HTML, Pico CSS, HTMX or FastHTML, Observable Framework loaders and Plot.",
+      "name": "minimal-data-apps",
+      "source": "./plugins/minimal-data-apps"
+    },
+    {
+      "description": "Normalize bulk PDF library filenames with a naming grammar, a confidence gate, a dry-run default and an append-only audit log.",
+      "name": "pdf-naming-protocol",
+      "source": "./plugins/pdf-naming-protocol"
+    },
+    {
+      "description": "Make agent output plain and direct: output styles, Simplified Technical English verb maps, ISO 24495 plain language, lint pipelines and rubrics.",
+      "name": "plain-language-control",
+      "source": "./plugins/plain-language-control"
+    },
+    {
+      "description": "Robert DB: turn an extracted PDF knowledge base into a research-grade SQLite database with per-field provenance, a two-axis quality model, taxonomy and publishable data packages.",
+      "name": "robert-db",
+      "source": "./plugins/robert-db"
+    }
+  ]
+}

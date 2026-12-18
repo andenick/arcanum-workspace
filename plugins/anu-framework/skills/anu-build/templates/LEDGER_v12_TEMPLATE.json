@@ -1,0 +1,27 @@
+{
+  "schema_version": "anu-ledger-v12.0",
+  "generated_at": "",
+  "registry_version": "",
+  "series_count": 0,
+  "coverage_counts": {
+    "research": 0,
+    "dpr": 0,
+    "epr": 0,
+    "loader": 0,
+    "processor": 0,
+    "validator": 0,
+    "chopped": 0,
+    "extenbook": 0
+  },
+  "coverage_pct": {
+    "research": 0.0,
+    "dpr": 0.0,
+    "epr": 0.0,
+    "loader": 0.0,
+    "processor": 0.0,
+    "validator": 0.0,
+    "chopped": 0.0,
+    "extenbook": 0.0
+  },
+  "artifacts": {}
+}

@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "anu-build-manifest-v1.0",
+  "title": "Anu Build Manifest",
+  "description": "Master execution plan generated at Stage 0. Lists cohorts, per-cohort series construction order, gate definitions, and expected durations. Written once, never mutated.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project",
+    "generated_at",
+    "mode",
+    "framework_version",
+    "series_count",
+    "subseries_count",
+    "cohorts",
+    "gates"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "anu-build-manifest-v1.0"
+    },
+    "project": {
+      "type": "string",
+      "description": "Project short code (e.g. 'project-a')"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "fresh",
+        "rebuild",
+        "resume"
+      ]
+    },
+    "framework_version": {
+      "type": "string",
+      "pattern": "^v[0-9]+\\.[0-9]+$"
+    },
+    "series_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "subseries_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "prefix_scheme": {
+      "type": "object",
+      "properties": {
+        "primary": {
+          "type": "string"
+        },
+        "additional": {
+          "type": "string"
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "primary"
+      ]
+    },
+    "cohorts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "cohort_id",
+          "label",
+          "series_ids",
+          "topo_order",
+          "estimated_hours"
+        ],
+        "properties": {
+          "cohort_id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "series_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "topo_order": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Series IDs in topological build order within this cohort"
+          },
+          "dependencies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Cohort IDs that must complete before this one"
+          },
+          "estimated_hours": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "gates": {
+      "type": "object",
+      "description": "Per-stage gate definitions",
+      "patternProperties": {
+        "^stage_[0-8]$": {
+          "type": "object",
+          "properties": {
+            "stage_label": {
+              "type": "string"
+            },
+            "required_artifacts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "doctor_checks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "review_minimum": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    },
+    "total_estimated_hours": {
+      "type": "number"
+    }
+  }
+}

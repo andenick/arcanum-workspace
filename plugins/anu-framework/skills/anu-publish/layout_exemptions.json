@@ -1,0 +1,455 @@
+{
+  "note": "Reviewed exemptions per docs/GATE_DESIGN.md 6(a). An entry lapses after review_by; its findings then return.",
+  "exemptions": [
+    {
+      "path": "docs/ANU_EXTENBOOK_STANDARD.md",
+      "tokens": [
+        "Inputs/<chopped-tables-dir>/Appendix#_*.xlsx",
+        "Outputs/Anu_Extenbooks/",
+        "Technical/scripts/create_anu_extenbooks.py"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "docs/ANU_FRAMEWORK_GLOSSARY.md",
+      "tokens": [
+        "Inputs/KB/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "docs/ANU_FRAMEWORK_OVERVIEW.md",
+      "tokens": [
+        "Inputs/",
+        "Technical/",
+        "Technical/docs/decisions/",
+        "Technical/{chopped,extenbooks,replicator}"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "docs/ANU_PACKAGE_SCHEMA.md",
+      "tokens": [
+        "Outputs/<P>_Web_vX.Y.Z/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "docs/SERIES_REGISTRY_SCHEMA.md",
+      "tokens": [
+        "Inputs/**",
+        "Inputs/Book/Tables/Table2.1.xlsx",
+        "Technical/MIGRATION/{predecessor}_to_{current}_crosswalk.csv",
+        "Technical/VALIDATION_REPORT.json"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "docs/protocols/PAPER_TARGET_LEDGER_PROTOCOL.md",
+      "tokens": [
+        "Inputs/.../<source-log>.txt"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-adequacy/SKILL.md",
+      "tokens": [
+        "Inputs/KB/",
+        "Inputs/Outputs"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-architecture/SKILL.md",
+      "tokens": [
+        "Technical/AnuArchitecture"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-archive/SKILL.md",
+      "tokens": [
+        "Inputs/KB/*",
+        "Inputs/Outputs",
+        "Technical/ANU_REPLICATOR/docs/ASSUMPTIONS.md"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-build/SKILL.md",
+      "tokens": [
+        "Technical/Handoffs/ANU_REVIEW_*.md",
+        "Technical/build.py"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-build/build.py",
+      "tokens": [
+        "Technical/Build/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-build/family_cycle/FAMILY_SCHEMA.json",
+      "tokens": [
+        "Outputs/Studies/<Name>"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-build/family_cycle/FAMILY_TEMPLATE.json",
+      "tokens": [
+        "Outputs/Studies/ExampleFamily",
+        "Technical/<MODULE>/chopped/S201.csv",
+        "Technical/<a",
+        "Technical/docs/<PLAN>.md"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-build/lib/stage_runner.py",
+      "tokens": [
+        "Outputs/Archive/",
+        "Outputs/{channel}/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-chopped/SKILL.md",
+      "tokens": [
+        "Inputs/Outputs"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-docs/SKILL.md",
+      "tokens": [
+        "Inputs/KB/ch##_*.md"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-doctor/SKILL.md",
+      "tokens": [
+        "Outputs/*_Web_v*/data/",
+        "Technical/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-doctor/check_project.py",
+      "tokens": [
+        "Outputs/",
+        "Technical/",
+        "Technical/../Inputs",
+        "Technical/AnuData/",
+        "Technical/Build/ANU_BUILD_MANIFEST.json",
+        "Technical/module-A",
+        "Technical/module-B",
+        "Technical/docs/…",
+        "Technical/research",
+        "Technical/studies/study_01_"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-drive/SKILL.md",
+      "tokens": [
+        "Inputs/Outputs",
+        "Outputs/{ProjectName}_Drive_v{VERSION}/Series/",
+        "Technical/*_Methodology_*.pdf"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-extenbook/SKILL.md",
+      "tokens": [
+        "Inputs/Outputs"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-extenbook/templates/EXTENBOOK_PROVENANCE_TEMPLATE.md",
+      "tokens": [
+        "Inputs/<chopped-tables-dir>/Appendix#_[Name",
+        "Outputs/Data/##_CHAPTER_NAME/S###_extended.csv"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-extension/SKILL.md",
+      "tokens": [
+        "Inputs/KB/",
+        "Inputs/KB/appendix_methodology_summary.json",
+        "Inputs/KB/ch##_topic.md",
+        "Inputs/KB/ch18_appendices.md",
+        "Inputs/Outputs",
+        "Technical/scripts/tools/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-extension/generate_divergence_register.py",
+      "tokens": [
+        "Technical/<module>",
+        "Technical/module-A",
+        "Technical/docs/DIVERGENCE_REGISTER.json"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-extension/templates/EPR_TEMPLATE.md",
+      "tokens": [
+        "Inputs/<chopped-tables-dir>/",
+        "Technical/scripts/series_extensions/extend_[S###",
+        "Technical/scripts/tools/bea_fetcher.py",
+        "Technical/scripts/tools/fred_fetcher.py",
+        "Technical/scripts/tools/unified_fetcher.py"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-ingestion/SKILL.md",
+      "tokens": [
+        "Inputs/KB/appendix_methodology_summary.json",
+        "Inputs/KB/ch##_topic.md",
+        "Inputs/Outputs",
+        "Inputs/Technical/Outputs",
+        "Inputs/data-repository/[SOURCE",
+        "Inputs/kb-store/",
+        "Technical/KB_Synthesis/",
+        "Technical/KB_Synthesis/appendix_methodology_summary.json",
+        "Technical/KB_Synthesis/ch##_topic.md",
+        "Technical/Outputs",
+        "Technical/audit/PURGED_SERIES_LEDGER.csv",
+        "Technical/docs/series/Fig#.#_FPR.md"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-ingestion/templates/DPR_TEMPLATE.md",
+      "tokens": [
+        "Inputs/<chopped-tables-dir>/",
+        "Technical/scripts/series_extensions/extend_[ID"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-ingestion/templates/KB_MANIFEST_TEMPLATE.json",
+      "tokens": [
+        "Inputs/kb-store/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-publish/SKILL.md",
+      "tokens": [
+        "Inputs/Outputs",
+        "Inputs/…",
+        "Technical/ANU_REPLICATOR/…",
+        "Technical/{chopped,extenbooks,replicator}",
+        "Technical/…"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-publish/generate_package_registry.py",
+      "tokens": [
+        "Technical/code",
+        "Technical/scripts",
+        "Technical/src/pipeline",
+        "Technical/src/pipeline/L_load",
+        "Technical/src/pipeline/P_process",
+        "Technical/src/pipeline/V_validate"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-publish/generate_publish_package.py",
+      "tokens": [
+        "Technical/ANU_REPLICATOR/",
+        "Technical/ANU_REPLICATOR/data/final-data/",
+        "Technical/{chopped,extenbooks,replicator}"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-replicator/SKILL.md",
+      "tokens": [
+        "Inputs/Outputs",
+        "Technical/code",
+        "Technical/data/processed"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-replicator/mutation_check.py",
+      "tokens": [
+        "Technical/<module>",
+        "Technical/code",
+        "Technical/data/processed",
+        "Technical/series_registry.json",
+        "Technical/tools/mutation_exemptions.json"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-research/SKILL.md",
+      "tokens": [
+        "Inputs/KB/appendix_methodology_summary.json",
+        "Inputs/KB/ch##_topic.md",
+        "Inputs/KB/ch18_appendices.md",
+        "Inputs/Outputs",
+        "Technical/research/ANCHOR_BLOCKS.json"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-review/SKILL.md",
+      "tokens": [
+        "Inputs/KB/",
+        "Inputs/KB/ch##_*.md",
+        "Inputs/KB/ch##_topic.md",
+        "Technical/docs/CHECKLIST_ch##.md",
+        "Technical/docs/GAP_ANALYSIS_ch##.md",
+        "Technical/docs/REVIEW_REPORT_ch##.md"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-scaffold/SKILL.md",
+      "tokens": [
+        "Inputs/Outputs"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-variant/SKILL.md",
+      "tokens": [
+        "Inputs/KB/",
+        "Technical/ShinyApp/data/",
+        "Technical/catalogs/",
+        "Technical/docs/variants/V-{ID}_VPR.md"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-variant/scripts/validate_variant.py",
+      "tokens": [
+        "Technical/catalogs/VARIANT_REGISTRY.json"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-variant/scripts/vintage_downloader.py",
+      "tokens": [
+        "Technical/scripts/alfred_vintages/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "skills/anu-visualize/SKILL.md",
+      "tokens": [
+        "Inputs/Outputs"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "tools/anu_build.py",
+      "tokens": [
+        "Technical/"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    },
+    {
+      "path": "tools/check_project.py",
+      "tokens": [
+        "Technical/Handoffs/ANU_DOCTOR_RUN_<UTC>.json"
+      ],
+      "reason": "The file's own instructions, templates or examples spell documented framework project-layout names (Technical/, Inputs/, Outputs/ children) that the closed grammar in audit.py does not list; none names a private project, person or tool.",
+      "owner": "framework maintainers",
+      "review_by": "2027-06-30"
+    }
+  ]
+}

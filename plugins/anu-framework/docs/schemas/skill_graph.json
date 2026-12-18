@@ -1,0 +1,363 @@
+{
+  "schema": "anu_skill_graph/1.0",
+  "framework": "Anu Framework v12.4",
+  "generated_by": "tools/generate_skill_graph.py",
+  "source": "the `requires:` frontmatter of each skills/anu-*/SKILL.md",
+  "note": "Derived artifact — do not hand-edit. Re-run the generator after any frontmatter change. An edge from A to B means B declares `requires: A`, i.e. A must be satisfied before B runs.",
+  "skill_count": 19,
+  "edge_count": 44,
+  "dangling_requires": [],
+  "skills": {
+    "anu-adequacy": {
+      "version": "2.1",
+      "stage": "Stage 2",
+      "requires": [
+        "anu-research"
+      ],
+      "status": "current"
+    },
+    "anu-architecture": {
+      "version": "3.0",
+      "stage": "Infrastructure",
+      "requires": [
+        "anu-ingestion",
+        "anu-replicator"
+      ],
+      "status": "current"
+    },
+    "anu-archive": {
+      "version": "2.1",
+      "stage": "Stage 8",
+      "requires": [
+        "anu-replicator",
+        "anu-publish",
+        "anu-drive"
+      ],
+      "status": "current"
+    },
+    "anu-build": {
+      "version": "1.4",
+      "stage": "Orchestrator",
+      "requires": [
+        "anu-research",
+        "anu-adequacy",
+        "anu-ingestion",
+        "anu-extension",
+        "anu-replicator",
+        "anu-chopped",
+        "anu-extenbook",
+        "anu-visualize",
+        "anu-review",
+        "anu-docs",
+        "anu-variant",
+        "anu-ledger",
+        "anu-architecture",
+        "anu-publish",
+        "anu-drive",
+        "anu-archive",
+        "anu-doctor",
+        "anu-scaffold"
+      ],
+      "status": "current"
+    },
+    "anu-chopped": {
+      "version": "3.1",
+      "stage": "Stage 6",
+      "requires": [
+        "anu-replicator"
+      ],
+      "status": "current"
+    },
+    "anu-docs": {
+      "version": "3.1",
+      "stage": "Floating",
+      "requires": [
+        "anu-research",
+        "anu-ingestion"
+      ],
+      "status": "current"
+    },
+    "anu-doctor": {
+      "version": "2.13",
+      "stage": "Infrastructure",
+      "requires": [],
+      "status": "current"
+    },
+    "anu-drive": {
+      "version": "2.1",
+      "stage": "Stage 8",
+      "requires": [
+        "anu-replicator",
+        "anu-chopped",
+        "anu-extenbook"
+      ],
+      "status": "current"
+    },
+    "anu-extenbook": {
+      "version": "4.0",
+      "stage": "Stage 6",
+      "requires": [
+        "anu-ingestion",
+        "anu-research"
+      ],
+      "status": "current"
+    },
+    "anu-extension": {
+      "version": "4.4",
+      "stage": "Stage 4",
+      "requires": [
+        "anu-ingestion",
+        "anu-research"
+      ],
+      "status": "current"
+    },
+    "anu-ingestion": {
+      "version": "5.6",
+      "stage": "Stage 3",
+      "requires": [
+        "anu-research"
+      ],
+      "status": "current"
+    },
+    "anu-ledger": {
+      "version": "3.0",
+      "stage": "Infrastructure",
+      "requires": [
+        "anu-ingestion"
+      ],
+      "status": "current"
+    },
+    "anu-publish": {
+      "version": "2.4",
+      "stage": "Stage 8",
+      "requires": [
+        "anu-replicator",
+        "anu-chopped"
+      ],
+      "status": "current"
+    },
+    "anu-replicator": {
+      "version": "4.3",
+      "stage": "Stage 5",
+      "requires": [
+        "anu-ingestion",
+        "anu-research",
+        "anu-extension"
+      ],
+      "status": "current"
+    },
+    "anu-research": {
+      "version": "3.1",
+      "stage": "Stage 1",
+      "requires": [],
+      "status": "current"
+    },
+    "anu-review": {
+      "version": "5.4",
+      "stage": "Floating",
+      "requires": [],
+      "status": "current"
+    },
+    "anu-scaffold": {
+      "version": "2.2",
+      "stage": "Stage 5",
+      "requires": [
+        "anu-ingestion"
+      ],
+      "status": "current"
+    },
+    "anu-variant": {
+      "version": "2.0",
+      "stage": "Floating",
+      "requires": [],
+      "status": "current"
+    },
+    "anu-visualize": {
+      "version": "6.1",
+      "stage": "Stage 7",
+      "requires": [
+        "anu-chopped",
+        "anu-replicator"
+      ],
+      "status": "current"
+    }
+  },
+  "edges": [
+    {
+      "from": "anu-research",
+      "to": "anu-adequacy"
+    },
+    {
+      "from": "anu-ingestion",
+      "to": "anu-architecture"
+    },
+    {
+      "from": "anu-replicator",
+      "to": "anu-architecture"
+    },
+    {
+      "from": "anu-drive",
+      "to": "anu-archive"
+    },
+    {
+      "from": "anu-publish",
+      "to": "anu-archive"
+    },
+    {
+      "from": "anu-replicator",
+      "to": "anu-archive"
+    },
+    {
+      "from": "anu-adequacy",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-architecture",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-archive",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-chopped",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-docs",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-doctor",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-drive",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-extenbook",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-extension",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-ingestion",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-ledger",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-publish",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-replicator",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-research",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-review",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-scaffold",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-variant",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-visualize",
+      "to": "anu-build"
+    },
+    {
+      "from": "anu-replicator",
+      "to": "anu-chopped"
+    },
+    {
+      "from": "anu-ingestion",
+      "to": "anu-docs"
+    },
+    {
+      "from": "anu-research",
+      "to": "anu-docs"
+    },
+    {
+      "from": "anu-chopped",
+      "to": "anu-drive"
+    },
+    {
+      "from": "anu-extenbook",
+      "to": "anu-drive"
+    },
+    {
+      "from": "anu-replicator",
+      "to": "anu-drive"
+    },
+    {
+      "from": "anu-ingestion",
+      "to": "anu-extenbook"
+    },
+    {
+      "from": "anu-research",
+      "to": "anu-extenbook"
+    },
+    {
+      "from": "anu-ingestion",
+      "to": "anu-extension"
+    },
+    {
+      "from": "anu-research",
+      "to": "anu-extension"
+    },
+    {
+      "from": "anu-research",
+      "to": "anu-ingestion"
+    },
+    {
+      "from": "anu-ingestion",
+      "to": "anu-ledger"
+    },
+    {
+      "from": "anu-chopped",
+      "to": "anu-publish"
+    },
+    {
+      "from": "anu-replicator",
+      "to": "anu-publish"
+    },
+    {
+      "from": "anu-extension",
+      "to": "anu-replicator"
+    },
+    {
+      "from": "anu-ingestion",
+      "to": "anu-replicator"
+    },
+    {
+      "from": "anu-research",
+      "to": "anu-replicator"
+    },
+    {
+      "from": "anu-ingestion",
+      "to": "anu-scaffold"
+    },
+    {
+      "from": "anu-chopped",
+      "to": "anu-visualize"
+    },
+    {
+      "from": "anu-replicator",
+      "to": "anu-visualize"
+    }
+  ]
+}

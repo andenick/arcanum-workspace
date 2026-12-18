@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "description": "Write, refactor and review code so a reader can follow, run and edit it: function boundaries, comments, data decisions, repository documentation and commit wording.",
+  "homepage": "https://github.com/andenick/human-code",
+  "license": "MIT",
+  "name": "human-code",
+  "repository": "https://github.com/andenick/human-code",
+  "version": "2026.12.0"
+}

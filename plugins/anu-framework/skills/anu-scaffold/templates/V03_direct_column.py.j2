@@ -1,0 +1,48 @@
+"""V03_{{sid}} — Validate {{name}} against published benchmarks."""
+from __future__ import annotations
+
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from utils.paths import DATA_FINAL             # noqa: E402
+from utils.series import BenchmarkValidator    # noqa: E402  from anu-replicator lib/ template
+
+# Scoped evidence (Anu v12.4): every run writes <module>/validation/{{sid}}.json with
+# generated_at + verdict, which anu-doctor P43 accepts as fresh per-series evidence.
+EVIDENCE = Path(__file__).resolve().parents[2] / "validation" / "{{sid}}.json"
+
+
+def write_evidence(result: dict) -> None:
+    EVIDENCE.parent.mkdir(parents=True, exist_ok=True)
+    doc = {"series_id": "{{sid}}", "verdict": result["status"],
+           "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+           **{k: result.get(k) for k in ("n_pass", "n_fail", "n_missing")}}
+    EVIDENCE.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+VALIDATOR = BenchmarkValidator(
+    series_id        = "{{sid}}",
+    tolerance_class  = "{{tolerance_class}}",
+    benchmarks       = {{benchmarks_dict}},
+    subseries_filter = "{{first_subseries}}",
+)
+
+
+def run():
+    result = VALIDATOR.run(DATA_FINAL / "{{sid}}.csv")
+    n_total = result['n_pass'] + result['n_fail'] + result['n_missing']
+    if result["status"] == "PASS" and (result["n_pass"] == 0 or result["n_missing"] > 0):
+        # A PASS that exercised no benchmark, or skipped some, is not a PASS (anu-doctor P53).
+        result["status"] = "FAIL"
+    write_evidence(result)
+    print(f"    [V03_{{sid}}] status={result['status']} bench_pass={result['n_pass']}/{n_total}")
+    return result
+
+
+if __name__ == "__main__":
+    result = run()
+    sys.exit(0 if result["status"] == "PASS" else 1)

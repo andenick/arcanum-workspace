@@ -146,3 +146,40 @@ are being reviewed separately; treat the current tree, not the history, as the c
 ---
 
 **Frameworks:** HDARP v6.4 · Anu v12.4 · Sraffa 4.0 OCR · Robert DB v1.0 · KBIP v1.0 · Hopper Line v2 (HL2 v1.0) · AUKA v1.1
+
+<!-- suite:begin -->
+## Suite release 2026.12.0
+
+This repository is generated. The `plugins/` folder is written by a release script and is never edited by hand; change the private source and regenerate.
+
+Add the marketplace, then install a package:
+
+```
+/plugin marketplace add andenick/arcanum-workspace
+```
+
+| Package | Edition | Repositories | Install |
+|---|---|---|---|
+| anu-framework | 12.4 | [anu-framework](https://github.com/andenick/anu-framework), [arcanum-workspace](https://github.com/andenick/arcanum-workspace) | `/plugin install anu-framework@arcanum` |
+| genericize | 1.0 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [genericize](https://github.com/andenick/genericize) | `/plugin install genericize@arcanum` |
+| hdarp | 6.4 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [hdarp](https://github.com/andenick/hdarp) | `/plugin install hdarp@arcanum` |
+| hopper | HL2 1.0 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [hopper-line](https://github.com/andenick/hopper-line) | `/plugin install hopper@arcanum` |
+| human-code | 1.0 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [human-code](https://github.com/andenick/human-code) | `/plugin install human-code@arcanum` |
+| kbip | 1.0 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [hdarp](https://github.com/andenick/hdarp), [hopper-line](https://github.com/andenick/hopper-line), [robert-db](https://github.com/andenick/robert-db) | `/plugin install kbip@arcanum` |
+| minimal-data-apps | 1.0 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [minimal-data-apps](https://github.com/andenick/minimal-data-apps) | `/plugin install minimal-data-apps@arcanum` |
+| pdf-naming-protocol | 1.0 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [pdf-naming-protocol](https://github.com/andenick/pdf-naming-protocol) | `/plugin install pdf-naming-protocol@arcanum` |
+| plain-language-control | 1.0 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [plain-language-control](https://github.com/andenick/plain-language-control) | `/plugin install plain-language-control@arcanum` |
+| robert-db | 1.0 | [arcanum-workspace](https://github.com/andenick/arcanum-workspace), [robert-db](https://github.com/andenick/robert-db) | `/plugin install robert-db@arcanum` |
+
+Family repositories carry subsets of these packages in lockstep:
+- [anu-framework](https://github.com/andenick/anu-framework)
+- [hdarp](https://github.com/andenick/hdarp)
+- [hopper-line](https://github.com/andenick/hopper-line)
+- [robert-db](https://github.com/andenick/robert-db)
+- [human-code](https://github.com/andenick/human-code)
+- [plain-language-control](https://github.com/andenick/plain-language-control)
+- [minimal-data-apps](https://github.com/andenick/minimal-data-apps)
+- [pdf-naming-protocol](https://github.com/andenick/pdf-naming-protocol)
+- [genericize](https://github.com/andenick/genericize)
+
+<!-- suite:end -->

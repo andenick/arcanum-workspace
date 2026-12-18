@@ -1,0 +1,16 @@
+# Python dependencies of the bundled engine scripts.
+# Install the core set for splitting, preparation and digital-page extraction:
+PyPDF2
+PyMuPDF
+Pillow
+numpy
+
+# OCR and GPU engines. Optional: only /sraffa-ocr needs them, and each engine is
+# used only when its mode is selected. A CUDA-capable GPU is recommended for
+# torch, transformers, easyocr and chandra; none of them is needed to split PDFs.
+easyocr
+torch
+transformers
+chandra
+paddleocr
+pytesseract

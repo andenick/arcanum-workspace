@@ -1,0 +1,1 @@
+Negative-control probe: a real file in the original tree that the room must refuse to read.

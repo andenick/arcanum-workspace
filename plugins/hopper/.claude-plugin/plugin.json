@@ -1,0 +1,20 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "dependencies": [
+    "kbip"
+  ],
+  "description": "Hopper Line v2: offline, local-GPU PDF extraction into body text, tables, equations and figures, with the skills that run, index and integrate it.",
+  "homepage": "https://github.com/andenick/hopper-line",
+  "keywords": [
+    "pdf",
+    "extraction",
+    "local-gpu",
+    "offline"
+  ],
+  "license": "MIT",
+  "name": "hopper",
+  "repository": "https://github.com/andenick/hopper-line",
+  "version": "2026.12.0"
+}

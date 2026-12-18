@@ -1,55 +1,67 @@
-# Commands & Skills — Operational Templates
+# Commands and skills
 
-The documents in this folder are **operational runbook templates** exported from the owner's private
-research workspace. They document *how each command and skill is invoked and gated* — they are not
-runnable out of this repository.
+This page is generated from the release manifest. The commands and skills now ship as Claude Code
+plugins in [`plugins/`](../../plugins/), released together as suite 2026.12.0.
 
-## Where to start
+Add the marketplace with `/plugin marketplace add andenick/arcanum-workspace`, then install a
+plugin with `/plugin install <plugin>@arcanum`.
 
-| If you want to understand how to… | Start here | Follow the result |
-|---|---|---|
-| Read a document offline | [Hopper](skills/hopper/SKILL.md) | [Hopper integration](skills/hopper-integrate/SKILL.md) explains how to keep the extraction method attached to each document. |
-| Review a cloud extraction | [HDARP stages](skills/hdarp-pipeline.md) | [Manifest validation](skills/hdarp-manifest-validator.md) shows what to check before accepting a batch. |
-| Organize a collection of readings | [Knowledge base integration](skills/kb-integrate-pipeline.md) | [Robert](skills/robert-db/SKILL.md) traces each database entry back to the reading it came from. |
-| Reconstruct an economic series | [Anu overview](../frameworks/anu.md) | The [public Anu package](https://github.com/andenick/anu-framework) lists the components in its own release. |
+| Plugin | Edition | Skills | Commands | Agents |
+|---|---|---|---|---|
+| [anu-framework](../../plugins/anu-framework/) | 12.4 | [_shared](../../plugins/anu-framework/skills/_shared), [anu-adequacy](../../plugins/anu-framework/skills/anu-adequacy), [anu-architecture](../../plugins/anu-framework/skills/anu-architecture), [anu-archive](../../plugins/anu-framework/skills/anu-archive), [anu-build](../../plugins/anu-framework/skills/anu-build), [anu-chopped](../../plugins/anu-framework/skills/anu-chopped), [anu-docs](../../plugins/anu-framework/skills/anu-docs), [anu-doctor](../../plugins/anu-framework/skills/anu-doctor), [anu-drive](../../plugins/anu-framework/skills/anu-drive), [anu-extenbook](../../plugins/anu-framework/skills/anu-extenbook), [anu-extension](../../plugins/anu-framework/skills/anu-extension), [anu-ingestion](../../plugins/anu-framework/skills/anu-ingestion), [anu-ledger](../../plugins/anu-framework/skills/anu-ledger), [anu-publish](../../plugins/anu-framework/skills/anu-publish), [anu-replicator](../../plugins/anu-framework/skills/anu-replicator), [anu-research](../../plugins/anu-framework/skills/anu-research), [anu-review](../../plugins/anu-framework/skills/anu-review), [anu-scaffold](../../plugins/anu-framework/skills/anu-scaffold), [anu-variant](../../plugins/anu-framework/skills/anu-variant), [anu-visualize](../../plugins/anu-framework/skills/anu-visualize) | — | — |
+| [genericize](../../plugins/genericize/) | 1.0 | [genericize](../../plugins/genericize/skills/genericize) | — | — |
+| [hdarp](../../plugins/hdarp/) | 6.4 | [hdarp-cleanup-execute](../../plugins/hdarp/skills/hdarp-cleanup-execute) | [enrichhdarp](../../plugins/hdarp/commands/enrichhdarp.md), [hdarp-cleanup](../../plugins/hdarp/commands/hdarp-cleanup.md), [hdarp-wrapup](../../plugins/hdarp/commands/hdarp-wrapup.md), [pdarp](../../plugins/hdarp/commands/pdarp.md), [phdarp](../../plugins/hdarp/commands/phdarp.md), [preparehdarp](../../plugins/hdarp/commands/preparehdarp.md), [spdarp](../../plugins/hdarp/commands/spdarp.md), [sphdarp](../../plugins/hdarp/commands/sphdarp.md), [sraffa-ocr](../../plugins/hdarp/commands/sraffa-ocr.md) | [sphdarp-extract](../../plugins/hdarp/agents/sphdarp-extract.md) |
+| [hopper](../../plugins/hopper/) | HL2 1.0 | [hopper](../../plugins/hopper/skills/hopper), [hopper-index](../../plugins/hopper/skills/hopper-index), [hopper-integrate](../../plugins/hopper/skills/hopper-integrate) | — | — |
+| [human-code](../../plugins/human-code/) | 1.0 | [human-readable-code](../../plugins/human-code/skills/human-readable-code) | — | — |
+| [kbip](../../plugins/kbip/) | 1.0 | [kb-integrate-pipeline](../../plugins/kbip/skills/kb-integrate-pipeline) | — | — |
+| [minimal-data-apps](../../plugins/minimal-data-apps/) | 1.0 | [minimal-data-apps](../../plugins/minimal-data-apps/skills/minimal-data-apps) | — | — |
+| [pdf-naming-protocol](../../plugins/pdf-naming-protocol/) | 1.0 | [pdf-naming-protocol](../../plugins/pdf-naming-protocol/skills/pdf-naming-protocol) | — | — |
+| [plain-language-control](../../plugins/plain-language-control/) | 1.0 | [plain-language-control](../../plugins/plain-language-control/skills/plain-language-control) | — | — |
+| [robert-db](../../plugins/robert-db/) | 1.0 | [robert-db](../../plugins/robert-db/skills/robert-db), [robert-db-audit](../../plugins/robert-db/skills/robert-db-audit), [robert-db-build](../../plugins/robert-db/skills/robert-db-build), [robert-db-enrich](../../plugins/robert-db/skills/robert-db-enrich), [robert-db-harvest](../../plugins/robert-db/skills/robert-db-harvest), [robert-db-init](../../plugins/robert-db/skills/robert-db-init), [robert-db-organize](../../plugins/robert-db/skills/robert-db-organize), [robert-db-publish](../../plugins/robert-db/skills/robert-db-publish) | — | — |
 
-For example, suppose you have two readings of the same report. Check which pages
-each reading covers and how each was produced before combining them. The
-integration record should let the next reader trace a number back to the page
-and the reading that supplied it.
+## Moved or retired pages
 
-## Invocation and evidence boundaries
+Earlier versions of this folder held copies of these pages. Each line says where the content is now.
 
-The examples below describe the original Claude workflow. If you use another
-client, check which tools it actually provides. Importing a Markdown file
-doesn't install the software that runs the workflow.
-
-Keep the original inputs read-only. Record the model and method you actually
-used, and retain failed attempts alongside the corrected results. Ask a
-second reader to check the source and identify the exact files they reviewed
-by hash. Repeat the affected checks when those files change.
-
-Before you publish a package or send it to anyone, get the owner's permission
-for that destination. You can run the local checks without sending anything.
-
-## What the templates include
-
-- **Engine scripts are not shipped.** The runbooks reference engine implementations
-  (`preparehdarp_v6_engine.py`, `sraffa40_processor.py`, the `hopperline` package, `rdb_*.py`,
-  `scripts/render.py`, and similar) that live in the private workspace. They are named so the method
-  is reproducible in principle, not downloadable here.
-- **Internal standards are not shipped.** Files cited as "canonical standard" or "definitive spec"
-  (for example `HOPPER_LINE_V2_PROTOCOL.md`, `KB_INTEGRATION_PIPELINE_BUILD_PLAN.md`,
-  `A4_TRIAGE_HANDOFF.md`, `GPU_NAMING_PIPELINE_PLAN.md`) are workspace-internal. Where a readable
-  equivalent exists in this export, the runbook says so and links it.
-- **Readable overviews live one level up.** [`docs/frameworks/`](../frameworks/) carries the
-  framework-level documentation (HDARP, Hopper Line v2, KBIP, Robert DB, Anu, AUKA) written for
-  readers outside the workspace.
-- **Runnable public code lives in the project repositories.** The curated entries under
-  [`projects/`](../../projects/) link the public repos and sites where the methods are applied and
-  can actually be cloned and run.
-
-Version note: these templates were exported at HDARP v6.4 / Anu v12.4 (2026-10-02, with 2026-10-04
-audit annotations).
-
-This guide was updated in December 2026. Each runbook identifies the version it describes.
+| Earlier page | Now |
+|---|---|
+| `commands/enrichhdarp.md` | [plugins/hdarp/commands/enrichhdarp.md](../../plugins/hdarp/commands/enrichhdarp.md) |
+| `commands/fullread.md` | retired: not part of this release |
+| `commands/hdarp-cleanup.md` | [plugins/hdarp/commands/hdarp-cleanup.md](../../plugins/hdarp/commands/hdarp-cleanup.md) |
+| `commands/hdarp-wrapup.md` | [plugins/hdarp/commands/hdarp-wrapup.md](../../plugins/hdarp/commands/hdarp-wrapup.md) |
+| `commands/manim.md` | retired: not part of this release |
+| `commands/pdarp.md` | [plugins/hdarp/commands/pdarp.md](../../plugins/hdarp/commands/pdarp.md) |
+| `commands/phdarp.md` | [plugins/hdarp/commands/phdarp.md](../../plugins/hdarp/commands/phdarp.md) |
+| `commands/preparehdarp.md` | [plugins/hdarp/commands/preparehdarp.md](../../plugins/hdarp/commands/preparehdarp.md) |
+| `commands/spdarp.md` | [plugins/hdarp/commands/spdarp.md](../../plugins/hdarp/commands/spdarp.md) |
+| `commands/sphdarp-asp.md` | retired: not part of this release (collection-specific variant) |
+| `commands/sphdarp.md` | [plugins/hdarp/commands/sphdarp.md](../../plugins/hdarp/commands/sphdarp.md) |
+| `commands/sraffa-ocr.md` | [plugins/hdarp/commands/sraffa-ocr.md](../../plugins/hdarp/commands/sraffa-ocr.md) |
+| `skills/hdarp-auto.md` | retired: retired before this release; HDARP commands replace it |
+| `skills/hdarp-campaign.md` | retired: retired before this release; HDARP commands replace it |
+| `skills/hdarp-chunker.md` | retired: retired; chunking is in the hdarp plugin's preparehdarp command and splitter script |
+| `skills/hdarp-extract.md` | retired: retired; extraction is the hdarp plugin's sphdarp command and sphdarp-extract agent |
+| `skills/hdarp-integrate.md` | retired: retired; integration is the kbip plugin |
+| `skills/hdarp-manifest-validator.md` | retired: retired; validation is in the hdarp plugin's hdarp-wrapup command |
+| `skills/hdarp-pipeline.md` | retired: retired; the stages are the hdarp plugin's commands |
+| `skills/hdarp-sraffa-ocr.md` | retired: retired; OCR is the hdarp plugin's sraffa-ocr command |
+| `skills/hopper-index.md` | [plugins/hopper/skills/hopper-index](../../plugins/hopper/skills/hopper-index) |
+| `skills/hopper-integrate/SKILL.md` | [plugins/hopper/skills/hopper-integrate/SKILL.md](../../plugins/hopper/skills/hopper-integrate/SKILL.md) |
+| `skills/hopper/SKILL.md` | [plugins/hopper/skills/hopper/SKILL.md](../../plugins/hopper/skills/hopper/SKILL.md) |
+| `skills/kb-integrate-pipeline.md` | [plugins/kbip/skills/kb-integrate-pipeline](../../plugins/kbip/skills/kb-integrate-pipeline) |
+| `skills/manim-animate/KNOWLEDGE/manim_ce_0190_api.md` | retired: not part of this release |
+| `skills/manim-animate/LOOP.md` | retired: not part of this release |
+| `skills/manim-animate/SKILL.md` | retired: not part of this release |
+| `skills/pdf-naming-protocol.md` | [plugins/pdf-naming-protocol/skills/pdf-naming-protocol](../../plugins/pdf-naming-protocol/skills/pdf-naming-protocol) |
+| `skills/robert-db-audit/SKILL.md` | [plugins/robert-db/skills/robert-db-audit/SKILL.md](../../plugins/robert-db/skills/robert-db-audit/SKILL.md) |
+| `skills/robert-db-build/SKILL.md` | [plugins/robert-db/skills/robert-db-build/SKILL.md](../../plugins/robert-db/skills/robert-db-build/SKILL.md) |
+| `skills/robert-db-enrich/SKILL.md` | [plugins/robert-db/skills/robert-db-enrich/SKILL.md](../../plugins/robert-db/skills/robert-db-enrich/SKILL.md) |
+| `skills/robert-db-harvest/SKILL.md` | [plugins/robert-db/skills/robert-db-harvest/SKILL.md](../../plugins/robert-db/skills/robert-db-harvest/SKILL.md) |
+| `skills/robert-db-init/SKILL.md` | [plugins/robert-db/skills/robert-db-init/SKILL.md](../../plugins/robert-db/skills/robert-db-init/SKILL.md) |
+| `skills/robert-db-organize/SKILL.md` | [plugins/robert-db/skills/robert-db-organize/SKILL.md](../../plugins/robert-db/skills/robert-db-organize/SKILL.md) |
+| `skills/robert-db-publish/SKILL.md` | [plugins/robert-db/skills/robert-db-publish/SKILL.md](../../plugins/robert-db/skills/robert-db-publish/SKILL.md) |
+| `skills/robert-db/SKILL.md` | [plugins/robert-db/skills/robert-db/SKILL.md](../../plugins/robert-db/skills/robert-db/SKILL.md) |
+| `skills/robert-db/docs/CONFIG_SPEC.md` | [plugins/robert-db/skills/robert-db/docs/CONFIG_SPEC.md](../../plugins/robert-db/skills/robert-db/docs/CONFIG_SPEC.md) |
+| `skills/robert-db/docs/ENRICH_AGENT_BRIEF.md` | [plugins/robert-db/skills/robert-db/docs/ENRICH_AGENT_BRIEF.md](../../plugins/robert-db/skills/robert-db/docs/ENRICH_AGENT_BRIEF.md) |
+| `skills/robert-db/docs/NATIVE_ENRICHMENT_CONTRACT.md` | [plugins/robert-db/skills/robert-db/docs/NATIVE_ENRICHMENT_CONTRACT.md](../../plugins/robert-db/skills/robert-db/docs/NATIVE_ENRICHMENT_CONTRACT.md) |
+| `skills/robert-db/docs/PATCH_CONTRACT.md` | [plugins/robert-db/skills/robert-db/docs/PATCH_CONTRACT.md](../../plugins/robert-db/skills/robert-db/docs/PATCH_CONTRACT.md) |

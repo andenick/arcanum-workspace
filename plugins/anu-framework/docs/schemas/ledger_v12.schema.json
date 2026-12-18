@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "anu-ledger-v12.0",
+  "title": "Anu Ledger v12.0",
+  "description": "Per-series artifact inventory and state tracking. Extended from v11 to include stage, status_enum, last_action_at, last_action_step_id, and artifact_paths.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "series_count",
+    "coverage_counts",
+    "coverage_pct",
+    "artifacts"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "anu-ledger-v12.0"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "registry_version": {
+      "type": "string"
+    },
+    "series_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "coverage_counts": {
+      "type": "object",
+      "properties": {
+        "research": {
+          "type": "integer"
+        },
+        "dpr": {
+          "type": "integer"
+        },
+        "loader": {
+          "type": "integer"
+        },
+        "processor": {
+          "type": "integer"
+        },
+        "validator": {
+          "type": "integer"
+        },
+        "chopped": {
+          "type": "integer"
+        },
+        "extenbook": {
+          "type": "integer"
+        },
+        "epr": {
+          "type": "integer"
+        }
+      }
+    },
+    "coverage_pct": {
+      "type": "object",
+      "properties": {
+        "research": {
+          "type": "number"
+        },
+        "dpr": {
+          "type": "number"
+        },
+        "loader": {
+          "type": "number"
+        },
+        "processor": {
+          "type": "number"
+        },
+        "validator": {
+          "type": "number"
+        },
+        "chopped": {
+          "type": "number"
+        },
+        "extenbook": {
+          "type": "number"
+        },
+        "epr": {
+          "type": "number"
+        }
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "patternProperties": {
+        "^[A-Z]+[0-9]+$": {
+          "type": "object",
+          "required": [
+            "research",
+            "dpr",
+            "loader",
+            "processor",
+            "validator",
+            "chopped",
+            "extenbook"
+          ],
+          "properties": {
+            "research": {
+              "type": "boolean"
+            },
+            "dpr": {
+              "type": "boolean"
+            },
+            "epr": {
+              "type": "boolean"
+            },
+            "loader": {
+              "type": "boolean"
+            },
+            "processor": {
+              "type": "boolean"
+            },
+            "validator": {
+              "type": "boolean"
+            },
+            "chopped": {
+              "type": "boolean"
+            },
+            "extenbook": {
+              "type": "boolean"
+            },
+            "stage": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 8,
+              "description": "Current pipeline stage for this series (0=inventory, 1=research, ..., 8=distribution)"
+            },
+            "status_enum": {
+              "type": "string",
+              "description": "Status per anu-ingestion v4.1 taxonomy"
+            },
+            "last_action_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "last_action_step_id": {
+              "type": "string",
+              "description": "References a step_id in STEP_LOG.jsonl"
+            },
+            "artifact_paths": {
+              "type": "object",
+              "properties": {
+                "research": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "dpr": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "epr": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "loader": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "processor": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "validator": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "chopped": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "extenbook": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "intermediate": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "final": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

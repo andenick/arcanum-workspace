@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "description": "Normalize bulk PDF library filenames with a naming grammar, a confidence gate, a dry-run default and an append-only audit log.",
+  "homepage": "https://github.com/andenick/pdf-naming-protocol",
+  "license": "MIT",
+  "name": "pdf-naming-protocol",
+  "repository": "https://github.com/andenick/pdf-naming-protocol",
+  "version": "2026.12.0"
+}

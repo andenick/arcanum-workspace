@@ -1,0 +1,7 @@
+table_id,source_page,title_ru,title_fr
+table_002_002_01,XI,"Исполненіе государственной росписи доходовъ 1906 г.","Les recettes et depenses de l'exercice 1906"
+
+section,chapter_num,chapter_name_ru,receipts_rub
+ORDINARY_REVENUE,I.1,"Налоги поземельные",60527366
+ORDINARY_REVENUE,I.2,"Промысловый налогъ",82452418
+ORDINARY_REVENUE,I_total,"Итого Отдѣлъ I",163182406

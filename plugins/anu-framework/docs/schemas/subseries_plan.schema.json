@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "subseries-plan-v1.0",
+  "title": "Subseries Construction Plan",
+  "description": "Topo-sorted construction graph derived from series_registry.json construction blocks. Written at Stage 0, mutated only on registry changes.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "project",
+    "layers",
+    "edges",
+    "series_count",
+    "subseries_count"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "subseries-plan-v1.0"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "project": {
+      "type": "string"
+    },
+    "series_count": {
+      "type": "integer"
+    },
+    "subseries_count": {
+      "type": "integer"
+    },
+    "layers": {
+      "type": "array",
+      "description": "Topological layers. Each layer is a list of subseries IDs that can be built in parallel once all prior layers are complete.",
+      "items": {
+        "type": "object",
+        "required": [
+          "layer",
+          "subseries"
+        ],
+        "properties": {
+          "layer": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "subseries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "description": "Directed dependency edges: each entry means 'target depends on source'",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "target"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Upstream subseries ID"
+          },
+          "target": {
+            "type": "string",
+            "description": "Downstream subseries ID"
+          },
+          "cross_series": {
+            "type": "boolean",
+            "description": "True if source and target belong to different parent series"
+          }
+        }
+      }
+    },
+    "parent_series_order": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Parent series IDs in topo order"
+    }
+  }
+}

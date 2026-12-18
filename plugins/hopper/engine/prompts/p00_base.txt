@@ -1,0 +1,1 @@
+Transcribe this document page to clean HTML. Preserve heading hierarchy (<h1>-<h4>), paragraphs (<p>), and render every table as <table> with <tr>/<td> (use colspan/rowspan for merged cells). Render math as LaTeX in <math> tags. Output ONLY the HTML, no commentary.

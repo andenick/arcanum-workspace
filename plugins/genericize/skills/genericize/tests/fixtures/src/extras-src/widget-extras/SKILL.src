@@ -1,0 +1,8 @@
+---
+name: widget-extras
+description: Extra widget recipes that build on widget-core.
+license: MIT
+---
+# Widget extras
+
+Needs the widget-core plugin. See [recipes](recipes.md).

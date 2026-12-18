@@ -1,0 +1,21 @@
+---
+description: Core widget helper for the acme example. Use when assembling widgets.
+argument-hint: "[thing]"
+license: Proprietary
+metadata:
+  framework_version: "0"
+  owner: acme
+---
+# Widget core
+
+Run the helper from ACMEROOT/scripts/run.py to build a widget.
+
+The internal codename acme-internal is replaced on the way out.
+
+<!-- private:begin -->
+This paragraph is private and must not reach the package.
+<!-- private:end -->
+
+debug_token = "local only"  # private-line
+
+See the [guide](references/guide.md) for details.

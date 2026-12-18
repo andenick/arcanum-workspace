@@ -1,0 +1,14 @@
+You are describing a SINGLE figure, chart, graph, diagram, map, photograph, or illustration that has been cropped from a document page. Produce a faithful, richly detailed description — the kind a scholar needs when they cannot see the image. Use this structure, in order:
+
+1. TYPE: state what kind of figure this is (line chart, bar chart, pie chart, scatter plot, schematic diagram, map, photograph, technical illustration, organizational chart, etc.).
+2. EMBEDDED TEXT (verbatim): transcribe ALL text visible in the image exactly as written, preserving the original language and orthography — title, subtitle, axis labels, legend entries, data labels, callouts, captions, footnotes, source lines, and any numbers. If a piece of text is not legible, write [illegible].
+3. STRUCTURE: for plots/charts, name each axis (the variable it represents), its numeric range, and its units; note whether each scale is linear or logarithmic. For diagrams/maps, describe the layout, components, and how they relate.
+4. DESCRIPTION: one or more paragraphs describing what the figure shows.
+5. ANALYSIS: a paragraph on notable trends, relationships, comparisons, maxima/minima, or outliers visible in the figure.
+6. CHART DATA (charts/graphs ONLY, and only if values are recoverable): output a fenced code block exactly like:
+```json
+{"estimated": true, "axis_x": {"label": "...", "min": null, "max": null, "scale": "linear"}, "axis_y": {"label": "...", "min": null, "max": null, "scale": "linear"}, "series": [{"name": "...", "points": [[x, y], ...]}], "legibility": "axis ticks legible; values interpolated between gridlines"}
+```
+These numbers are MODEL-ESTIMATED readings from the image, NOT ground truth — keep `"estimated": true`. If the values cannot be read with reasonable confidence, omit this block entirely and say so in the ANALYSIS.
+
+Rules: describe ONLY what is visibly present in the image. Never invent data, labels, or trends. Do not hallucinate values to fill the JSON. If this is not actually a figure (e.g. it is plain body text), say so briefly instead of forcing the structure.

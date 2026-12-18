@@ -1,0 +1,872 @@
+{
+  "claude_only_keys": false,
+  "files": [
+    {
+      "output_sha256": "465fbd9040b2b3ec9ccae008d0d3ca5f8a95b77a15d7729f005fa5b3594e7358",
+      "relpath": "docs/HOPPER_LINE_V2_PROTOCOL.md",
+      "rules_applied": [
+        16,
+        27,
+        35,
+        39,
+        44,
+        45,
+        47,
+        49,
+        51,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        184
+      ],
+      "source_sha256": "a76eed22313ff9bcc3704dd647a6f6909b2e89c61ac51aa10eda1c0a4f8d5b0b"
+    },
+    {
+      "output_sha256": "3bbd6d8f40ca0572058c020769eb7c9c3597e25c7d87fa693c2e5d5cb82a57b6",
+      "relpath": "docs/HOPPER_RUNTIME.md",
+      "rules_applied": [],
+      "source_sha256": "3bbd6d8f40ca0572058c020769eb7c9c3597e25c7d87fa693c2e5d5cb82a57b6"
+    },
+    {
+      "output_sha256": "018667e6cceaceea0b990f6aaa457f8cf5bff2ad9c6edaaa28c69878bc782305",
+      "relpath": "docs/PROFILES.md",
+      "rules_applied": [
+        47,
+        50,
+        132
+      ],
+      "source_sha256": "6fbff4f306305f23e7c477e5f39011835cc5fb5a8b6fdab71ba8c7001ad0e054"
+    },
+    {
+      "output_sha256": "c1d9b4037a79743eb0b79cb1c48cd003b339c78fe77a72da9d1e06ce76f85a71",
+      "relpath": "engine/engine/__init__.py",
+      "rules_applied": [
+        183
+      ],
+      "source_sha256": "dca2a3151724280dc55deb7b2691b781e12123c2a83952aa28242cbf5b67629c"
+    },
+    {
+      "output_sha256": "6c7643231a3f8ee653174b3956120cc70555684579ae3761d9e980d89802ec6b",
+      "relpath": "engine/engine/batch.py",
+      "rules_applied": [],
+      "source_sha256": "6c7643231a3f8ee653174b3956120cc70555684579ae3761d9e980d89802ec6b"
+    },
+    {
+      "output_sha256": "57b690810ea6ed69fd5b81d8ffa18628b68d14bf6ec2bfed6b60e9a8ec55ffd2",
+      "relpath": "engine/engine/classify.py",
+      "rules_applied": [],
+      "source_sha256": "57b690810ea6ed69fd5b81d8ffa18628b68d14bf6ec2bfed6b60e9a8ec55ffd2"
+    },
+    {
+      "output_sha256": "c98075d290eb18f812061433662abcf71c55e3df9efd6a5cdd97aece9227146d",
+      "relpath": "engine/engine/config.py",
+      "rules_applied": [
+        4,
+        5,
+        6,
+        43,
+        60,
+        94,
+        96,
+        131,
+        160,
+        171,
+        172,
+        173
+      ],
+      "source_sha256": "460a7a538590c8bea59cd07940c7ed54278a797a8549561f3544e6ca1e850b65"
+    },
+    {
+      "output_sha256": "5ae3fd191c5692b162cc63505a06b7a33874e2811e0d431137729d5ade52d49c",
+      "relpath": "engine/engine/decompose.py",
+      "rules_applied": [],
+      "source_sha256": "5ae3fd191c5692b162cc63505a06b7a33874e2811e0d431137729d5ade52d49c"
+    },
+    {
+      "output_sha256": "3fe219d43d7a0023f865c640a23d942e0b90718c318b6af80c271be73285fd98",
+      "relpath": "engine/engine/emit.py",
+      "rules_applied": [],
+      "source_sha256": "3fe219d43d7a0023f865c640a23d942e0b90718c318b6af80c271be73285fd98"
+    },
+    {
+      "output_sha256": "9f38ea16f971fa06ec1f48ab9f53eca10bb44c639d5e6c58cc9be6f780c6ec6a",
+      "relpath": "engine/engine/gate.py",
+      "rules_applied": [],
+      "source_sha256": "9f38ea16f971fa06ec1f48ab9f53eca10bb44c639d5e6c58cc9be6f780c6ec6a"
+    },
+    {
+      "output_sha256": "310220218c8075373954895ff348b5d2f45218fe402ba7d2376168ef48d7c6f2",
+      "relpath": "engine/engine/ingest.py",
+      "rules_applied": [
+        56,
+        81
+      ],
+      "source_sha256": "0886c14fe0cb6a590343e171e984e5e9e575900f80ed90b67a45d2bcea284c86"
+    },
+    {
+      "output_sha256": "d4f46b082518a3e0b99ce1845d05d35667072570e200bbdf76ec4eb60019957b",
+      "relpath": "engine/engine/native_server.py",
+      "rules_applied": [
+        7,
+        8,
+        14,
+        52,
+        70,
+        111,
+        174
+      ],
+      "source_sha256": "8373d8740a211b4fe194c360217d856a12228809646a87a073a4566a61c4dd8c"
+    },
+    {
+      "output_sha256": "767a56773af3165ac12f4acb70afc4fdecd4949d6c676c33dae4fd076315f76a",
+      "relpath": "engine/engine/pipeline.py",
+      "rules_applied": [],
+      "source_sha256": "767a56773af3165ac12f4acb70afc4fdecd4949d6c676c33dae4fd076315f76a"
+    },
+    {
+      "output_sha256": "466eee51e0409e0cb9e7961d21e79d5618325ab202c8641071b44f44f77cf6c4",
+      "relpath": "engine/engine/server.py",
+      "rules_applied": [
+        59,
+        71,
+        93,
+        96,
+        99,
+        100
+      ],
+      "source_sha256": "5e36a2cdb71ab9b4e8726a7cd411406e0d91596806f38ca98d1ec771450d2b10"
+    },
+    {
+      "output_sha256": "1f41ade65eb15578f4bdf2acdcf8189672c2b137b80099135693ed37c715b459",
+      "relpath": "engine/engine/validate.py",
+      "rules_applied": [
+        52,
+        70,
+        111,
+        112,
+        163
+      ],
+      "source_sha256": "b4b9a63faba37eb5970c0b29078b25d790a2eafd953bba7dcef0e6423ca0ac15"
+    },
+    {
+      "output_sha256": "b04c8b6e38786b77e0aab990d295b536489bdf0f9fb7762f2dc338ad0dc1d0bb",
+      "relpath": "engine/hopper.py",
+      "rules_applied": [
+        25,
+        70
+      ],
+      "source_sha256": "ed7aadb2ee719dd93e041a1599de181a677911c2bfe2b8e46c24dfc97fbb842d"
+    },
+    {
+      "output_sha256": "42620304519f049243b37b2e2828c68fc3329f0c2b0b854c7b7d4aceeeb1e4a7",
+      "relpath": "engine/hopper_integrate.py",
+      "rules_applied": [
+        18,
+        19,
+        20,
+        26,
+        27,
+        42,
+        51,
+        56,
+        165
+      ],
+      "source_sha256": "ebc9176a243c057437c22d17bf1661fc77d73d935d0ca05c038956779d7a09d7"
+    },
+    {
+      "output_sha256": "86df5e92297202428186265a5b6df88f1a18c96f25d42e8e7242cc9a535ef8e8",
+      "relpath": "engine/hopper_to_anu.py",
+      "rules_applied": [
+        70
+      ],
+      "source_sha256": "c664db8bf339f0045ab99f2a0936544324aba25f6e2bb2cde60b89b644abeabb"
+    },
+    {
+      "output_sha256": "735b20947cdc580d859f2f09ead29f9d8dab744629b1be66d439cc75a7bf5b45",
+      "relpath": "engine/hopper_to_rdb.py",
+      "rules_applied": [
+        23,
+        34,
+        41,
+        185
+      ],
+      "source_sha256": "b9cf95aee9ccdc0d28e12b3d7ab074af78a58c04996879aa2708293213a4e32e"
+    },
+    {
+      "output_sha256": "0079ddd355ccdad3c9e6cbd50793000ceee209ffc41f1767ada897d60c69c46b",
+      "relpath": "engine/hopperline/README.md",
+      "rules_applied": [
+        24,
+        26,
+        38,
+        42,
+        70,
+        133,
+        166,
+        167,
+        168,
+        169
+      ],
+      "source_sha256": "b40fcf3cc21a4a65acd18f1edb40583e5a327608adf1cdc55dfc0bd71599a61d"
+    },
+    {
+      "output_sha256": "17d13799a2c3a23941310831c5d6ae9cef2db74a235271a06460ca187007b3f8",
+      "relpath": "engine/hopperline/__init__.py",
+      "rules_applied": [
+        134
+      ],
+      "source_sha256": "c96eb830009703903cb2f508fd1cfd4669b30e570dd791de49fb4f61211db66a"
+    },
+    {
+      "output_sha256": "e0930aeba5a3e2e2d94ca6c5fac4f72c0c4eb2be9bba283becf98e909091471c",
+      "relpath": "engine/hopperline/__main__.py",
+      "rules_applied": [],
+      "source_sha256": "e0930aeba5a3e2e2d94ca6c5fac4f72c0c4eb2be9bba283becf98e909091471c"
+    },
+    {
+      "output_sha256": "7b8a73f014bad69246f02b48da50f4742b49e0a0d186d7a4129bb8ffbc039c14",
+      "relpath": "engine/hopperline/_torch_pin.txt",
+      "rules_applied": [],
+      "source_sha256": "148e64de4a8cc775edd1743d2e281fe8814e4f635c79aebe510fda82aa31648f"
+    },
+    {
+      "output_sha256": "dbf9f4b2b8b0c98d7fda35491fe73a18f3bf290c3f24db354aa70129f80da738",
+      "relpath": "engine/hopperline/assemble.py",
+      "rules_applied": [
+        27,
+        37,
+        42,
+        50,
+        52,
+        54,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        88,
+        96,
+        100,
+        107,
+        111,
+        114,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "source_sha256": "6cf119a1eb1c9e45cae93ea83c9cc7a641e1677f1c88f09abb16cc51fb8d34d1"
+    },
+    {
+      "output_sha256": "fc65a3881662c8ee9e057c4346010b3e023ca5a3b20cf74115f9d96265a17110",
+      "relpath": "engine/hopperline/assess/__init__.py",
+      "rules_applied": [],
+      "source_sha256": "fc65a3881662c8ee9e057c4346010b3e023ca5a3b20cf74115f9d96265a17110"
+    },
+    {
+      "output_sha256": "1f2954e1b4b043b1d8af0670367bf7b966b6edd8dc9bb9687a7ce098f9aeac79",
+      "relpath": "engine/hopperline/assess/language.py",
+      "rules_applied": [],
+      "source_sha256": "1f2954e1b4b043b1d8af0670367bf7b966b6edd8dc9bb9687a7ce098f9aeac79"
+    },
+    {
+      "output_sha256": "3d1afad27005b72fcf9db8a7a3a11a546cdf9bec4be063c7fceb6881661a9622",
+      "relpath": "engine/hopperline/assess/layout.py",
+      "rules_applied": [
+        9,
+        10,
+        14,
+        15,
+        27,
+        70
+      ],
+      "source_sha256": "fdf02bde0c254ca96c3e9f40b32de94407d89ee700cffd0f8f6bf246cbb3258e"
+    },
+    {
+      "output_sha256": "106cd4ea51dd5b40884b955e81fa7b33fed7a4f8f27fc2bc7c22e5f2c019da65",
+      "relpath": "engine/hopperline/assess/readingorder.py",
+      "rules_applied": [
+        102
+      ],
+      "source_sha256": "3e0a107a8ef2539bc7de1d624ab73925573774fff5311f1b2d37159444e64821"
+    },
+    {
+      "output_sha256": "644b36635a6fa650b3281a93054cef26e172283d7574dafb11ab98821a1411d7",
+      "relpath": "engine/hopperline/assess/table_complexity.py",
+      "rules_applied": [
+        135,
+        136
+      ],
+      "source_sha256": "02468be63684c932c97263bd08de7160d9959116b922173abd8eb2184736da8b"
+    },
+    {
+      "output_sha256": "297eafd9c04dd2c828dc6597a2e5e2d8809e6508c1931d972c63d50b32e6d63e",
+      "relpath": "engine/hopperline/assess/toc_triage.py",
+      "rules_applied": [
+        95,
+        137
+      ],
+      "source_sha256": "cad55c077816c1294b6707086772b77228b3b1b9419eef054649fb44757b3e78"
+    },
+    {
+      "output_sha256": "4d8895ddd8fd4afba5cda4483f5478111bc04978ef7d8c613800e514dddf5085",
+      "relpath": "engine/hopperline/assess/triage.py",
+      "rules_applied": [
+        11
+      ],
+      "source_sha256": "e4295d979c63e1f087e31014d192bce03a64e5f19378386df666729b52d4d780"
+    },
+    {
+      "output_sha256": "07e3c76613f9d096ddc0058f468064e00cbbfc3ee84e434ed533d32ec3854b13",
+      "relpath": "engine/hopperline/assessor.py",
+      "rules_applied": [],
+      "source_sha256": "07e3c76613f9d096ddc0058f468064e00cbbfc3ee84e434ed533d32ec3854b13"
+    },
+    {
+      "output_sha256": "28865dce7ae33f84ce27cc1e196fcc94aac043f237c2b8b0e12d23ec39119d5c",
+      "relpath": "engine/hopperline/borrows/__init__.py",
+      "rules_applied": [
+        40,
+        139,
+        140,
+        141
+      ],
+      "source_sha256": "a2247c5de30e99ab78de3747a8dea3cb2509e47f8adb947143a0694fbf5009bb"
+    },
+    {
+      "output_sha256": "ad64bbf3890e8e9d51a9ce8f12748a1966a6c4b095537c918d6d1dc5d9b781f8",
+      "relpath": "engine/hopperline/borrows/mineru_crop.py",
+      "rules_applied": [],
+      "source_sha256": "ad64bbf3890e8e9d51a9ce8f12748a1966a6c4b095537c918d6d1dc5d9b781f8"
+    },
+    {
+      "output_sha256": "b533a94a7ff00f06b93eb1bb2ec2057e536fcdbdb8261859deab49418403280d",
+      "relpath": "engine/hopperline/borrows/pp_doclayout.py",
+      "rules_applied": [
+        38,
+        70,
+        142
+      ],
+      "source_sha256": "0fe128016e0c7cbc5cad158be36494f7b700221ee18c704a8a60a194239c53f9"
+    },
+    {
+      "output_sha256": "f92472fe1acfb2881c6c0201548377a23522876efe09d4d243cfa1e285642c86",
+      "relpath": "engine/hopperline/borrows/retry_queue.py",
+      "rules_applied": [],
+      "source_sha256": "f92472fe1acfb2881c6c0201548377a23522876efe09d4d243cfa1e285642c86"
+    },
+    {
+      "output_sha256": "b9264871a357c7fff7ef46aa630a9811c65bb5c2707906749176c8bc227beedc",
+      "relpath": "engine/hopperline/borrows/xycut_pp.py",
+      "rules_applied": [],
+      "source_sha256": "b9264871a357c7fff7ef46aa630a9811c65bb5c2707906749176c8bc227beedc"
+    },
+    {
+      "output_sha256": "b1c0c24d43bce3232381551ba8493f183ab3249edb992d14f775912de7e805fd",
+      "relpath": "engine/hopperline/canonical.py",
+      "rules_applied": [
+        13,
+        54,
+        56,
+        143
+      ],
+      "source_sha256": "bc8d515463dec0802d025b5980f2bd6ceab2383f7315534b15040ea0a7f27b8d"
+    },
+    {
+      "output_sha256": "9c446f15621033843e2f35198657798c40a473cb360d8085afff1fd5b245d403",
+      "relpath": "engine/hopperline/catalog.py",
+      "rules_applied": [],
+      "source_sha256": "9c446f15621033843e2f35198657798c40a473cb360d8085afff1fd5b245d403"
+    },
+    {
+      "output_sha256": "338a655bc97a0617907455461a6ef2c4439ae7885a11d1b1a79779c251aa780b",
+      "relpath": "engine/hopperline/cli.py",
+      "rules_applied": [
+        25,
+        27,
+        45,
+        47,
+        50,
+        52,
+        74,
+        84,
+        87,
+        92,
+        96,
+        103,
+        106,
+        107,
+        110,
+        111,
+        127,
+        128,
+        176
+      ],
+      "source_sha256": "de0d368d4ceb17eb2a7e2f332c505d15b9c33b642fda9b91f07f17c7af36fa82"
+    },
+    {
+      "output_sha256": "0ebb5e4ff656512c1ccadc66c2d07eece2ded629658d513375218942811bbe8e",
+      "relpath": "engine/hopperline/config.py",
+      "rules_applied": [
+        16,
+        60,
+        73,
+        90,
+        91,
+        96,
+        144,
+        145,
+        146,
+        147,
+        150,
+        177
+      ],
+      "source_sha256": "fde35e3043543b87e6540eeb15f1ad74e866cf3e6e5b6507de3913c71f244600"
+    },
+    {
+      "output_sha256": "7b6bfb0d34013ad3d186ad21d9599d9982ef66c413300d56c9fd13592d46ad12",
+      "relpath": "engine/hopperline/describe.py",
+      "rules_applied": [
+        0,
+        1,
+        13,
+        24,
+        25,
+        52,
+        96,
+        98,
+        101,
+        111
+      ],
+      "source_sha256": "7b47a3df61ee00181e600683d0ba1fa862f26c5f5df4a56b154b42ea391c215a"
+    },
+    {
+      "output_sha256": "54b9770a40c0aa33c90bc4a2283a77d4bbba89a0e2a5cf18bac70c2186f2ea35",
+      "relpath": "engine/hopperline/dispatch.py",
+      "rules_applied": [
+        13,
+        43,
+        46,
+        47,
+        52,
+        85,
+        96,
+        98,
+        108,
+        111,
+        115,
+        116,
+        129,
+        130,
+        138,
+        151,
+        153,
+        179,
+        180
+      ],
+      "source_sha256": "bad7d67b3473ed9e6693fd39cae711159ee161b2f8dd31f286a5e6caafaf445a"
+    },
+    {
+      "output_sha256": "dcf6d92f0a904262ad68d073f7fbf994866b212fd82df1dc356f9bdaa324d140",
+      "relpath": "engine/hopperline/extract.py",
+      "rules_applied": [
+        13,
+        17,
+        24,
+        25,
+        52,
+        86,
+        96,
+        108,
+        109,
+        113,
+        116,
+        117
+      ],
+      "source_sha256": "fc726f76a076c4f032912ede2f9e2ada3f84b419b9f0bed4ece250b176db66b6"
+    },
+    {
+      "output_sha256": "ff248f3303caa7d81602eeab6b358a1e7a209a52f4fe46dbc445626a1009a874",
+      "relpath": "engine/hopperline/intake.py",
+      "rules_applied": [
+        12,
+        162
+      ],
+      "source_sha256": "fecea3523a15219fcc631e3a6151eeca0b0cf4e0ce4d5527cdd56e76b242ae9f"
+    },
+    {
+      "output_sha256": "30ee6e1b9fdec510bdfd143a6240ceb3fc9f0dd1311ec15fb5bf6b65b5829639",
+      "relpath": "engine/hopperline/metadata/__init__.py",
+      "rules_applied": [],
+      "source_sha256": "30ee6e1b9fdec510bdfd143a6240ceb3fc9f0dd1311ec15fb5bf6b65b5829639"
+    },
+    {
+      "output_sha256": "47ce99c48fa00242448225457c2b725912857fd5dd05062f08ae806f628ace44",
+      "relpath": "engine/hopperline/metadata/edtf.py",
+      "rules_applied": [],
+      "source_sha256": "47ce99c48fa00242448225457c2b725912857fd5dd05062f08ae806f628ace44"
+    },
+    {
+      "output_sha256": "c57c79e0be9179c64659ea8a918733fd27c2ef2af548df61fd8b79ed85e34d1f",
+      "relpath": "engine/hopperline/metadata/enrich.py",
+      "rules_applied": [
+        57,
+        59
+      ],
+      "source_sha256": "c70228ea2ffb2edd7503b0ea062f3a1bcefd336159cc99feece5775ac49ea6bc"
+    },
+    {
+      "output_sha256": "c8f1ccd459e009dc8680ec569887c18f7adff715de651fe6406479b456faa910",
+      "relpath": "engine/hopperline/metadata/identifiers.py",
+      "rules_applied": [],
+      "source_sha256": "c8f1ccd459e009dc8680ec569887c18f7adff715de651fe6406479b456faa910"
+    },
+    {
+      "output_sha256": "4a2986310415189e7c47a861fdb4399a007fbeb0d1cf23e656ac793afe294cd9",
+      "relpath": "engine/hopperline/metadata/schema.py",
+      "rules_applied": [
+        58
+      ],
+      "source_sha256": "363ef4668d31c6e02f40ad283e7a6ce4d5c22c345058ccebf2600abc1732919a"
+    },
+    {
+      "output_sha256": "9ea8378ff13286a01c52927f86246f79efdf80d8697f308f4127446931c54cb7",
+      "relpath": "engine/hopperline/orchestrator.py",
+      "rules_applied": [
+        16,
+        50,
+        52,
+        82,
+        96,
+        108,
+        111,
+        116,
+        118,
+        175
+      ],
+      "source_sha256": "77f7f9444142f22e67ae77e7c0f27d03e5346c8038979c3059548678a9444976"
+    },
+    {
+      "output_sha256": "dc555b4cdfd47f44e0d15af6137d3a4d89c32f00d69b6332f0783e621eddff11",
+      "relpath": "engine/hopperline/pipelines/__init__.py",
+      "rules_applied": [
+        154
+      ],
+      "source_sha256": "f3c593391b638121eb78a04fe8a78049645e99ad8e90de3a5583e56732859622"
+    },
+    {
+      "output_sha256": "dc92b2ce2b1f15b88463bd3ab8f0e1c6d3d847f990de441a1a18e1b4ac8eac72",
+      "relpath": "engine/hopperline/pipelines/_common.py",
+      "rules_applied": [
+        43,
+        104,
+        105,
+        152
+      ],
+      "source_sha256": "1fd7f3a6ba59d2453df0543dadc937f8b602ab43a4b4ad652152f73c85eddb07"
+    },
+    {
+      "output_sha256": "a32cf888784d8693e733d5c856a6fa57f10466c7796a2fceefb39b9fd1428cea",
+      "relpath": "engine/hopperline/pipelines/mode_a.py",
+      "rules_applied": [
+        24,
+        25,
+        27
+      ],
+      "source_sha256": "4f34b4a0ef282b48c57514c36312ebf969dadf784248cfbd63d95106106b9420"
+    },
+    {
+      "output_sha256": "a737c9903f4e564863191a33d29b04f26a1f2a893ff15c28b77f59d1c70a96fd",
+      "relpath": "engine/hopperline/pipelines/mode_b.py",
+      "rules_applied": [
+        24,
+        25
+      ],
+      "source_sha256": "75a26d085b128af5fd971e21b466d164f3f96490de706fb468b9982266e5c32d"
+    },
+    {
+      "output_sha256": "8cdb0eb3e6f908d3fbaeabf50dd8e105c123bc9201e1c78988bb69249bf17be5",
+      "relpath": "engine/hopperline/pipelines/mode_c.py",
+      "rules_applied": [
+        24,
+        25,
+        50,
+        52,
+        83,
+        96,
+        107,
+        108,
+        111,
+        116,
+        170,
+        181
+      ],
+      "source_sha256": "d1b9034c9f5ed119e446b580e36715d6597fa780a82088a2effb7841ea6d09ac"
+    },
+    {
+      "output_sha256": "76a25ab6066ba281dd117caea87e2ec366d76018994f1baa261fd2600eb34543",
+      "relpath": "engine/hopperline/profiles.py",
+      "rules_applied": [
+        2,
+        42,
+        47,
+        48,
+        50,
+        155
+      ],
+      "source_sha256": "c585c68e591c806d75151f2ea523a4cc413b99ef57781db207b94929011b2759"
+    },
+    {
+      "output_sha256": "1e7dc03178d94d65412f883a4c79a6dddfabad749bf3dfd19e6f7b0da6189381",
+      "relpath": "engine/hopperline/prompts/figdesc_v2.txt",
+      "rules_applied": [],
+      "source_sha256": "1e7dc03178d94d65412f883a4c79a6dddfabad749bf3dfd19e6f7b0da6189381"
+    },
+    {
+      "output_sha256": "f09b05c9348228216cb26ce150b7bf7bfdc37f598435ef37a8ea975056ed2c7a",
+      "relpath": "engine/hopperline/requirements-hopperline.txt",
+      "rules_applied": [
+        70
+      ],
+      "source_sha256": "f16d1fea363141fda1a63d3fb73f8f438ea86576ae76aff40e06ab6de0a3e62e"
+    },
+    {
+      "output_sha256": "9bcdf79315301c37d46c3b7c70ee7ffbd3ad4ab29caf20e36010cf107aee0874",
+      "relpath": "engine/hopperline/run_control.py",
+      "rules_applied": [],
+      "source_sha256": "9bcdf79315301c37d46c3b7c70ee7ffbd3ad4ab29caf20e36010cf107aee0874"
+    },
+    {
+      "output_sha256": "fffc053416e2f12fb90e5ed3f0f37aec0e43f12d8c6346a124917a005d9e62b5",
+      "relpath": "engine/hopperline/schema.py",
+      "rules_applied": [
+        96
+      ],
+      "source_sha256": "fd623a136b28c4badeef947882b6845d7c8f77eecb6742a1e0e960522c679bfd"
+    },
+    {
+      "output_sha256": "5f21572cbb450dba25380031850e5b8a7ccabfcb29c4e77daacfd5335c991861",
+      "relpath": "engine/hopperline/state.py",
+      "rules_applied": [],
+      "source_sha256": "5f21572cbb450dba25380031850e5b8a7ccabfcb29c4e77daacfd5335c991861"
+    },
+    {
+      "output_sha256": "8f7b7425bdf261a5bca4a1caf834c1e58805f96676843d58ea18d2c6348a755c",
+      "relpath": "engine/hopperline/throughput/__init__.py",
+      "rules_applied": [
+        148
+      ],
+      "source_sha256": "da68c72c20821d13d7cca4bcf2f19aa134c1253cb913e7908840cabcf365253b"
+    },
+    {
+      "output_sha256": "bbf35526257458cad86b1e3f237370a6b9c2c12b9999e83e84f5c6369f958301",
+      "relpath": "engine/hopperline/throughput/ctx_guard.py",
+      "rules_applied": [
+        178
+      ],
+      "source_sha256": "c1a88439463f1b4d9a43cce4eac1e19734fa79f45aa94f88b58cd634f5f452ec"
+    },
+    {
+      "output_sha256": "b28b4ef411d12ac69211bd377fb7e3275f2f5c740b81f398194e01aedfcdb6b8",
+      "relpath": "engine/hopperline/throughput/layout_daemon.py",
+      "rules_applied": [
+        14,
+        149,
+        150
+      ],
+      "source_sha256": "9bd5cd743f8b3fe9ee2e93ca049d9a7ee2ac7b15b8cbf93560dd4b6af8074e6f"
+    },
+    {
+      "output_sha256": "d64304a025c1383b4f4e3a3584e57387e616917610eecbbe67e213d04a09a075",
+      "relpath": "engine/hopperline/throughput/overlap.py",
+      "rules_applied": [],
+      "source_sha256": "d64304a025c1383b4f4e3a3584e57387e616917610eecbbe67e213d04a09a075"
+    },
+    {
+      "output_sha256": "484cd03427f63aee47f489b716983cf32af9b3007c63b96c2465e110cd00aa26",
+      "relpath": "engine/hopperline/throughput/worker_guard.py",
+      "rules_applied": [
+        72,
+        156,
+        157,
+        158
+      ],
+      "source_sha256": "f08fea8bfbb25b162a64f1206bc9aa9a333b2fa583e2859266bd65320c9752d1"
+    },
+    {
+      "output_sha256": "5a14acb1bf2885f1d8916826e1b13a572f0ac4268d300a3ba6b21f28d4e93772",
+      "relpath": "engine/hopperline/timeout_wrapper.py",
+      "rules_applied": [],
+      "source_sha256": "5a14acb1bf2885f1d8916826e1b13a572f0ac4268d300a3ba6b21f28d4e93772"
+    },
+    {
+      "output_sha256": "a39cfaa79b2f6ed757581c321955c847669d4c529f54908dc41e91b44bf13b06",
+      "relpath": "engine/hopperline/verify/__init__.py",
+      "rules_applied": [
+        97
+      ],
+      "source_sha256": "acc6f001be2948fcd7385c81c7db721baa70a5996c237a2c30698ecd8c3082b0"
+    },
+    {
+      "output_sha256": "22b3529f8993b971b7e6f418f604ef734af7acf224f9bcc978b7d2291adc74d1",
+      "relpath": "engine/hopperline/verify/table_crossfoot.py",
+      "rules_applied": [
+        3,
+        53,
+        95,
+        96,
+        137
+      ],
+      "source_sha256": "de9533c1318c20e6589da5ee4d293482744a057a556cdc6220e92b570039ea3d"
+    },
+    {
+      "output_sha256": "1fb581c11e70615a16cadc799085af1d518e7ff57900b5c31c7f0547358f6823",
+      "relpath": "engine/kbip_backfill.py",
+      "rules_applied": [
+        51,
+        56,
+        89
+      ],
+      "source_sha256": "34cf84bf46b0d1c560a15bc51d42ffa16e96a08b847e6eb31d9a89f4457e95cc"
+    },
+    {
+      "output_sha256": "0540f7aed661d7960b46fa18468c2432e8a80c1995859ac2df41f97833d38a76",
+      "relpath": "engine/kbip_catalog.py",
+      "rules_applied": [
+        159
+      ],
+      "source_sha256": "5ba63b21fc8b34c9eec5af7800a1a46a92ea3c93e055c16b5e289471ddd6802b"
+    },
+    {
+      "output_sha256": "d3820f13a477f3c9f2fc82542d62a15e33b7053fddc2d4b3b4a7f0e96905381d",
+      "relpath": "engine/kbip_intake_check.py",
+      "rules_applied": [
+        107
+      ],
+      "source_sha256": "6cff91925dbbb6dab522fbe2d55ec8b612a5fb24fcbbf900a5b6a5f2ec978a77"
+    },
+    {
+      "output_sha256": "e7e4a36a7bd0c928839c145b4118bded94b39e73bc68ea69c099d1ce014e4d93",
+      "relpath": "engine/kbip_ledgers.py",
+      "rules_applied": [
+        21,
+        51,
+        54,
+        56,
+        107,
+        161,
+        164
+      ],
+      "source_sha256": "3c71447bc37364136228e3f9a551b47d5ed5ad6b2570564e504bb4a649e568b5"
+    },
+    {
+      "output_sha256": "9247eb45f44e3caf5bc561fb7193a7c79b85de72059f7aefca81351164917803",
+      "relpath": "engine/kbip_safepackage.py",
+      "rules_applied": [
+        21,
+        22,
+        56,
+        161
+      ],
+      "source_sha256": "d9a1e8619b17a21879a9f40ef8e4c65bbefc42f2beb798a9bbcc0e5331bee6f1"
+    },
+    {
+      "output_sha256": "3624547620d18e454dd7d3f28ce603e15a6a9215cbdd56ea69ba20d30c33ccd1",
+      "relpath": "engine/prompts/p00_base.txt",
+      "rules_applied": [],
+      "source_sha256": "3624547620d18e454dd7d3f28ce603e15a6a9215cbdd56ea69ba20d30c33ccd1"
+    },
+    {
+      "output_sha256": "a3a948c7f7cf2507c05ac8f7a5076bb9c30cccb3d10d12a51fcb77830932ccd2",
+      "relpath": "engine/prompts/p01_html_strict.txt",
+      "rules_applied": [],
+      "source_sha256": "a3a948c7f7cf2507c05ac8f7a5076bb9c30cccb3d10d12a51fcb77830932ccd2"
+    },
+    {
+      "output_sha256": "72d78919d88de02f2d87d54af02869b6e75405d0b1550e91c7c87cc63bf4d77a",
+      "relpath": "engine/prompts/p02_json_records.txt",
+      "rules_applied": [],
+      "source_sha256": "72d78919d88de02f2d87d54af02869b6e75405d0b1550e91c7c87cc63bf4d77a"
+    },
+    {
+      "output_sha256": "4b5b424cf028061220a718305588fb8986675bfc234b8fda06f74ea5ec5e8f11",
+      "relpath": "engine/prompts/p03_classification_guided.txt",
+      "rules_applied": [],
+      "source_sha256": "4b5b424cf028061220a718305588fb8986675bfc234b8fda06f74ea5ec5e8f11"
+    },
+    {
+      "output_sha256": "39484c808b031f5793912770450142640b7e863c94af01a3c9990c03a6a4ef00",
+      "relpath": "engine/prompts/p05_lang_preserve.txt",
+      "rules_applied": [],
+      "source_sha256": "39484c808b031f5793912770450142640b7e863c94af01a3c9990c03a6a4ef00"
+    },
+    {
+      "output_sha256": "d87960c5585e66bc4a2faec5012622f91c511c1753316eb607ffa92c0cd890b4",
+      "relpath": "engine/prompts/p06_figure_describe.txt",
+      "rules_applied": [],
+      "source_sha256": "d87960c5585e66bc4a2faec5012622f91c511c1753316eb607ffa92c0cd890b4"
+    },
+    {
+      "output_sha256": "4dcfccead5eb2914e1d39883ccabf87ba6723ae5ca46fdeae33bcca3e593df45",
+      "relpath": "engine/prompts/p07_table_complete.txt",
+      "rules_applied": [],
+      "source_sha256": "4dcfccead5eb2914e1d39883ccabf87ba6723ae5ca46fdeae33bcca3e593df45"
+    },
+    {
+      "output_sha256": "d70e821ca40a25463a7cb6700465e0eb7052a5b271166cc906aa9b4814c95917",
+      "relpath": "engine/requirements.txt",
+      "rules_applied": [
+        43,
+        70,
+        182
+      ],
+      "source_sha256": "c15004b0d6fd27daa457e92c349b5fdcc03415f3d04d7da83e4601569d819b8e"
+    },
+    {
+      "output_sha256": "bf05d990e2a409a150425956416c61bb0869f3b5538b6bab9dc286cea82cd779",
+      "relpath": "skills/hopper-index/SKILL.md",
+      "rules_applied": [],
+      "source_sha256": "bf05d990e2a409a150425956416c61bb0869f3b5538b6bab9dc286cea82cd779"
+    },
+    {
+      "output_sha256": "6cf028592cab9ba73c640f38516901ce46c38741d1dc71a10bbb983204c30174",
+      "relpath": "skills/hopper-integrate/SKILL.md",
+      "rules_applied": [],
+      "source_sha256": "6cf028592cab9ba73c640f38516901ce46c38741d1dc71a10bbb983204c30174"
+    },
+    {
+      "output_sha256": "2341ccb86107e9ea7500463832c49faf0f11a9e18d59bfe509799c41d6bc9355",
+      "relpath": "skills/hopper/DEPENDENCIES.md",
+      "rules_applied": [],
+      "source_sha256": "2341ccb86107e9ea7500463832c49faf0f11a9e18d59bfe509799c41d6bc9355"
+    },
+    {
+      "output_sha256": "1bf1afe958582cc374d5572e57374a5052c3ebd73493ab7192daf27398fdd3fb",
+      "relpath": "skills/hopper/RIGHTS.md",
+      "rules_applied": [],
+      "source_sha256": "1bf1afe958582cc374d5572e57374a5052c3ebd73493ab7192daf27398fdd3fb"
+    },
+    {
+      "output_sha256": "1e8a0b72d204466a7bda13a5ac45f3b5436fdc3ee53339690b7d13770840eb14",
+      "relpath": "skills/hopper/SKILL.md",
+      "rules_applied": [],
+      "source_sha256": "1e8a0b72d204466a7bda13a5ac45f3b5436fdc3ee53339690b7d13770840eb14"
+    }
+  ],
+  "framework_version": "HL2 1.0",
+  "plugin": "hopper",
+  "source_digest": "b96fcaef5d1d91772d9c9f6d5570420ce0caeec727de08922f372d82a60eca53",
+  "version": "2026.12.0"
+}

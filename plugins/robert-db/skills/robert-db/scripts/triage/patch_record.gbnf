@@ -1,0 +1,94 @@
+# patch_record.gbnf — GBNF grammar constraining a LOCAL model's output to ONE
+# Robert Database Framework enrichment patch record (docs/PATCH_CONTRACT.md).
+#
+# PURPOSE: a local champion model (gemma-4-31B) drafts table
+# metadata locally; this grammar makes every draft *schema-valid by construction*
+# so the deterministic checker (rdb_triage_route.py) and the unchanged
+# rdb_merge_patches.py never have to repair structural garbage. "LLM proposes,
+# deterministic checker disposes" — the grammar is the first deterministic gate.
+#
+# Wiring: pass this file to llama-server as the `grammar` request field (the
+# llama.cpp GBNF dialect). The model emits exactly ONE JSON object (no prose, no
+# <think> leak — pair with reasoning_format:"none"). The harness adds the identity
+# keys (table_uid/doc_id/run_id) deterministically; the model is NOT asked to copy
+# them, eliminating the single biggest hallucination surface (wrong uid).
+#
+# SCOPE: this grammar deliberately constrains only the metadata-recovery payload
+# the local model is competent to draft. It does NOT emit table_uid / doc_id /
+# run_id (the harness injects those) and it does NOT emit `columns` (column-level
+# recovery stays an Opus-review task — see CONFIDENCE_GATE below). Enumerated
+# vocabularies are baked in so out-of-vocab values are *impossible*, not merely
+# repaired downstream.
+
+root          ::= "{" ws members ws "}"
+
+# Ordered for determinism, but llama.cpp GBNF has no "unordered set" primitive, so
+# we list the realistic emission order. Every metadata field is optional EXCEPT
+# field_basis (required whenever any metadata field is present) and
+# enrichment_confidence (required — it drives the confidence gate).
+members       ::= title-raw-kv?
+                  title-translit-kv?
+                  title-en-kv?
+                  page-kv?
+                  page-basis-kv?
+                  units-kv?
+                  footnotes-kv?
+                  period-kv?
+                  geography-kv?
+                  field-basis-kv
+                  obs-status-kv?
+                  transcription-kv?
+                  taxonomy-kv?
+                  concordance-kv?
+                  observations-kv?
+                  confidence-kv
+
+# --- metadata fields (string-or-null; null => assessed-but-not-recoverable) ---
+title-raw-kv       ::= "\"title_raw\"" ws ":" ws str-or-null ws "," ws
+title-translit-kv  ::= "\"title_translit\"" ws ":" ws str-or-null ws "," ws
+title-en-kv        ::= "\"title_en\"" ws ":" ws str-or-null ws "," ws
+page-kv            ::= "\"page\"" ws ":" ws str-or-null ws "," ws
+units-kv           ::= "\"units\"" ws ":" ws str-or-null ws "," ws
+footnotes-kv       ::= "\"footnotes\"" ws ":" ws str-or-null ws "," ws
+period-kv          ::= "\"period_coverage\"" ws ":" ws str-or-null ws "," ws
+geography-kv       ::= "\"geography\"" ws ":" ws str-or-null ws "," ws
+
+# page_basis is a QUALIFIER (rides on page; no field_basis entry of its own)
+page-basis-kv      ::= "\"page_basis\"" ws ":" ws page-basis-val ws "," ws
+page-basis-val     ::= "\"exact\"" | "\"approx\"" | "\"chunk_derived\"" | "\"not_captured\""
+
+# --- field_basis (REQUIRED) — every value forced into BASIS_VOCAB ---
+field-basis-kv     ::= "\"field_basis\"" ws ":" ws "{" ws basis-members ws "}" ws "," ws
+basis-members      ::= (basis-pair (ws "," ws basis-pair)*)?
+basis-pair         ::= basis-key ws ":" ws basis-val
+basis-key          ::= "\"title_raw\"" | "\"title_translit\"" | "\"title_en\""
+                     | "\"page\"" | "\"units\"" | "\"footnotes\""
+                     | "\"period_coverage\"" | "\"geography\""
+basis-val          ::= "\"from_source\"" | "\"agent_inferred\"" | "\"not_captured\"" | "\"unknown\""
+
+# --- two-axis quality (optional) — vocab enforced; V is NOT emittable ---
+obs-status-kv      ::= "\"obs_status\"" ws ":" ws obs-val ws "," ws
+obs-val            ::= "\"A\"" | "\"B\"" | "\"D\"" | "\"E\"" | "\"P\""
+                     | "\"U\"" | "\"I\"" | "\"O\"" | "\"M\"" | "\"L\""
+transcription-kv   ::= "\"transcription_status\"" ws ":" ws ts-val ws "," ws
+# NOTE: "V" (verified) is intentionally EXCLUDED — reserved for the formal
+# robert-db-audit spot-check; a draft model may never claim verification.
+ts-val             ::= "\"H\"" | "\"L\"" | "\"R\"" | "\"X\""
+
+# --- organization hints (optional) ---
+taxonomy-kv        ::= "\"taxonomy_suggestions\"" ws ":" ws str-array ws "," ws
+concordance-kv     ::= "\"concordance_hint\"" ws ":" ws str-or-null ws "," ws
+observations-kv    ::= "\"quality_observations\"" ws ":" ws str-array ws "," ws
+
+# --- enrichment_confidence (REQUIRED) — drives the confidence gate ---
+confidence-kv      ::= "\"enrichment_confidence\"" ws ":" ws confidence-val
+confidence-val     ::= "\"high\"" | "\"medium\"" | "\"low\""
+
+# --- primitives ---
+str-array     ::= "[" ws (string (ws "," ws string)*)? ws "]"
+str-or-null   ::= string | "null"
+string        ::= "\"" char* "\""
+char          ::= [^"\\] | "\\" escape
+escape        ::= ["\\/bfnrt] | "u" hex hex hex hex
+hex           ::= [0-9a-fA-F]
+ws            ::= [ \t\n]*

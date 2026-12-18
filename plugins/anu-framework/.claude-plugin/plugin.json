@@ -1,0 +1,17 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "description": "Anu Framework: agent skills for reproducible data construction, from research and ingestion through extension, review, replication packages and publication.",
+  "homepage": "https://github.com/andenick/anu-framework",
+  "keywords": [
+    "data-construction",
+    "reproducibility",
+    "replication",
+    "agent-skills"
+  ],
+  "license": "MIT",
+  "name": "anu-framework",
+  "repository": "https://github.com/andenick/anu-framework",
+  "version": "2026.12.0"
+}

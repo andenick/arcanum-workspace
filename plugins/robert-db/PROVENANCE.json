@@ -1,0 +1,478 @@
+{
+  "claude_only_keys": false,
+  "files": [
+    {
+      "output_sha256": "54a6e524b99a3c2c665b9f246d0e6048f3d0ef9722d342cad49bd1fc050e8edf",
+      "relpath": "skills/robert-db-audit/SKILL.md",
+      "rules_applied": [
+        6,
+        8,
+        49,
+        51,
+        61,
+        80
+      ],
+      "source_sha256": "da484e062bf4b6a87aa862c0e79a7acfa464539dfc25c22313b8c5a60c78d708"
+    },
+    {
+      "output_sha256": "976f3db626510ffc6dd7ac07a6d7087f494ab9776dd1b6eb402ae01048995a9b",
+      "relpath": "skills/robert-db-build/SKILL.md",
+      "rules_applied": [
+        4,
+        8,
+        51
+      ],
+      "source_sha256": "c6001a17947e7fdcab3249c5fd2f8fbc4461ce16bddd798a8a157bb1c0650386"
+    },
+    {
+      "output_sha256": "b0246042cec955d414b009c812e05eb2d4149e7add7218c2192d94f69aacb3a0",
+      "relpath": "skills/robert-db-enrich/SKILL.md",
+      "rules_applied": [
+        4,
+        6,
+        8,
+        44,
+        51,
+        54,
+        55,
+        80
+      ],
+      "source_sha256": "77bf6026bbb41335b82816e4964cfb552dd34efe6bf01709f7135f3adb86e2e6"
+    },
+    {
+      "output_sha256": "63867123e9b5474db89411fed40adbdf1d44cf3ce0fcc31695a6793aa28a50df",
+      "relpath": "skills/robert-db-harvest/SKILL.md",
+      "rules_applied": [
+        6,
+        8,
+        44,
+        45,
+        48,
+        49,
+        51,
+        57,
+        80
+      ],
+      "source_sha256": "d2bb5dd94e1753f6b1936a7d915f533c9388425b8f2d9f7c6605043beca3bc8d"
+    },
+    {
+      "output_sha256": "8c09225e4cedb6108ca5af1091cd046359261232bc321dbb04c2fbb8eb6624c6",
+      "relpath": "skills/robert-db-init/SKILL.md",
+      "rules_applied": [
+        6,
+        8,
+        24,
+        45,
+        48,
+        51,
+        80
+      ],
+      "source_sha256": "3b1fef47f7f0253b37c637fcdfa900e1f453d164e26bfd3086c2eb2b3607b904"
+    },
+    {
+      "output_sha256": "475ee48ecce9ef343a3ed4997248389991781211d37395a96fca839a3507e842",
+      "relpath": "skills/robert-db-organize/SKILL.md",
+      "rules_applied": [
+        4,
+        6,
+        8,
+        51,
+        80
+      ],
+      "source_sha256": "6c88baacbc9c38a2f61ed49730a9d56d82bb44096c8b12be5fa7c7253e7d6f5b"
+    },
+    {
+      "output_sha256": "568a3cc31a8e3eab388caaca39e949f58c7976ed534dac74513f657e57308829",
+      "relpath": "skills/robert-db-publish/SKILL.md",
+      "rules_applied": [
+        4,
+        6,
+        8,
+        25,
+        26,
+        27,
+        37,
+        49,
+        51,
+        80
+      ],
+      "source_sha256": "9eb1f7060cb7d41f5f146fc97253c389233d2a50dd439de8a5bf6d9e1c72f0e9"
+    },
+    {
+      "output_sha256": "efa27c866bd2e1581c672876b7eb303d7fe5d9e4a6e3e8b902160331d62bb698",
+      "relpath": "skills/robert-db/SKILL.md",
+      "rules_applied": [
+        6,
+        8,
+        21,
+        29,
+        38,
+        40,
+        52,
+        57,
+        80
+      ],
+      "source_sha256": "1e54db6d06089238d3ab0be97902fc814e54362c5b0ad689d12e8c778de94ca8"
+    },
+    {
+      "output_sha256": "3863d96085e3360ccd241a1a6c7c9db7ca34d5f5727252f6273b3d13d14e758e",
+      "relpath": "skills/robert-db/docs/CONFIG_SPEC.md",
+      "rules_applied": [
+        4,
+        17,
+        18,
+        19,
+        20,
+        41,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        54,
+        57,
+        80,
+        86,
+        87
+      ],
+      "source_sha256": "bd819cd7555b9b64e7de5632f265519329a17800ebcfc7452e18686facb2dee9"
+    },
+    {
+      "output_sha256": "c0e0ef1f73357540ce8f133025d42a4797cb5374f975ad97308d57467e246a65",
+      "relpath": "skills/robert-db/docs/ENRICH_AGENT_BRIEF.md",
+      "rules_applied": [
+        1,
+        44,
+        49,
+        81
+      ],
+      "source_sha256": "b0e30160cf2de4708fa0b9ca9b8b48f437034cd69584b1097584e9b7cc574cbd"
+    },
+    {
+      "output_sha256": "cd4c8d19aef673d1224a041abf39cb6b1a0b3dbc069624b14f38434893252581",
+      "relpath": "skills/robert-db/docs/LOCAL_TRIAGE.md",
+      "rules_applied": [],
+      "source_sha256": "cd4c8d19aef673d1224a041abf39cb6b1a0b3dbc069624b14f38434893252581"
+    },
+    {
+      "output_sha256": "ba84667c1c440f4e88ef713b643832f50d3dc01c92ab8d117b69926e1df60324",
+      "relpath": "skills/robert-db/docs/NATIVE_ENRICHMENT_CONTRACT.md",
+      "rules_applied": [
+        19,
+        39,
+        43,
+        44,
+        49,
+        75
+      ],
+      "source_sha256": "e8e407328ced8d46adc363060add849b2a6ea7fd5cdfc004bc51ba03d786b239"
+    },
+    {
+      "output_sha256": "e82168ec0aad8b89818bb25f9dcaeace5cd9b7662c172dd64c1d112584def899",
+      "relpath": "skills/robert-db/docs/PATCH_CONTRACT.md",
+      "rules_applied": [
+        40
+      ],
+      "source_sha256": "726a49815a255d6358afa3f65881fbb04f6cf2e14c6d219d6bc1b50891a7e172"
+    },
+    {
+      "output_sha256": "9e1676779d2ec6e518edc2d4c3bd269cbc4b6deb5196a434d00e4eb1bc123ab8",
+      "relpath": "skills/robert-db/schema/robertdb_schema.sql",
+      "rules_applied": [
+        22,
+        41,
+        44,
+        49,
+        57
+      ],
+      "source_sha256": "f31cd200d21ede68fb949ed47d538be08997572c11e4652f14b8e4de774ceb84"
+    },
+    {
+      "output_sha256": "e29204014096037c3ba917326c9d4578766c0586fd8c6bd9ae27463f2b8ccca5",
+      "relpath": "skills/robert-db/scripts/adapters.py",
+      "rules_applied": [
+        42,
+        44,
+        49,
+        58,
+        59,
+        60
+      ],
+      "source_sha256": "e02b64cb243f87c78161415ab0ec1481e76fac235f6c6b3904a4e210a51011ea"
+    },
+    {
+      "output_sha256": "668f33f58eaf6053a0415f9792b43c664ccc6d47aa6cb5086f0706ae03ac76ef",
+      "relpath": "skills/robert-db/scripts/rdb_audit.py",
+      "rules_applied": [
+        49,
+        62
+      ],
+      "source_sha256": "fbaa1723a0ae9dc6331bfc1bf1d5882e932160899f5046aea6780838f50ed2fd"
+    },
+    {
+      "output_sha256": "328f6507d731f91dfd301c3fb8b57d6358c10046467aa18b99d17ee96e9f7dcc",
+      "relpath": "skills/robert-db/scripts/rdb_build_queues.py",
+      "rules_applied": [],
+      "source_sha256": "328f6507d731f91dfd301c3fb8b57d6358c10046467aa18b99d17ee96e9f7dcc"
+    },
+    {
+      "output_sha256": "c945f89df1294d9f373f967c245e4e0c7e083d4e1338db718eb9d53f682f9058",
+      "relpath": "skills/robert-db/scripts/rdb_concordance_candidates.py",
+      "rules_applied": [],
+      "source_sha256": "c945f89df1294d9f373f967c245e4e0c7e083d4e1338db718eb9d53f682f9058"
+    },
+    {
+      "output_sha256": "92c2c8397dfcd0b805064a5bc4ae16d4f52850a77fb9259ac5ddef17fe0ed01c",
+      "relpath": "skills/robert-db/scripts/rdb_harvest.py",
+      "rules_applied": [
+        23,
+        32,
+        33,
+        34,
+        35,
+        36,
+        42,
+        43,
+        44,
+        49,
+        63,
+        64,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "source_sha256": "872dbeb01e78acc0e64460905539c63f0e10bf6d3a12a7d6e94f07b054cd3ea7"
+    },
+    {
+      "output_sha256": "a383ed0c22b4f49e4a87b34ba960ec81f3e8beb84cc3274a86a8c35736aec4f5",
+      "relpath": "skills/robert-db/scripts/rdb_init.py",
+      "rules_applied": [],
+      "source_sha256": "a383ed0c22b4f49e4a87b34ba960ec81f3e8beb84cc3274a86a8c35736aec4f5"
+    },
+    {
+      "output_sha256": "5ccc1096d449106074fbe483901c46f99bc3bed9f79002c279a6adb65b3683f1",
+      "relpath": "skills/robert-db/scripts/rdb_lib.py",
+      "rules_applied": [
+        6
+      ],
+      "source_sha256": "669f83869c7228e4b04659705ba8e3a9253c33ab0e0b4ef651d23af22ce06368"
+    },
+    {
+      "output_sha256": "a0f416f8a47bfc77606b3420cb4c809ca1bc3c0b359407b1d6eeaf410e03e050",
+      "relpath": "skills/robert-db/scripts/rdb_merge_patches.py",
+      "rules_applied": [
+        42,
+        49,
+        65,
+        66,
+        69,
+        74
+      ],
+      "source_sha256": "ab11a2884105221b47f59f9677c8fa34c191684662eff91aa075e5627791e5de"
+    },
+    {
+      "output_sha256": "3f229767a49204227a84379d607994152226cd6a127fe8c675942b1ec4193f00",
+      "relpath": "skills/robert-db/scripts/rdb_publish.py",
+      "rules_applied": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        76
+      ],
+      "source_sha256": "bf4ed942256107eae50d8eb582bed07b811e553716cd8c36fd314775f2233b56"
+    },
+    {
+      "output_sha256": "349cdeba84b522dbfc712e985e665d97857ecac56cfd6c8e1d945457276cc09e",
+      "relpath": "skills/robert-db/scripts/rdb_quality.py",
+      "rules_applied": [],
+      "source_sha256": "349cdeba84b522dbfc712e985e665d97857ecac56cfd6c8e1d945457276cc09e"
+    },
+    {
+      "output_sha256": "8289434c736e6c0e6e47a7e0d668d45127d25b2acf8b782dd181486c5643224d",
+      "relpath": "skills/robert-db/scripts/rdb_retier.py",
+      "rules_applied": [],
+      "source_sha256": "8289434c736e6c0e6e47a7e0d668d45127d25b2acf8b782dd181486c5643224d"
+    },
+    {
+      "output_sha256": "85374bfd9b9931905107f762fdabe0c18d1c912526db8705be7407a27d8c6ff8",
+      "relpath": "skills/robert-db/scripts/rdb_views.py",
+      "rules_applied": [
+        44,
+        57
+      ],
+      "source_sha256": "200f3cbe717ff4fe4bb859b82caddc6595793168ee3d2fa99a4ee00a7321faef"
+    },
+    {
+      "output_sha256": "dbc1df56f670aa7d3b9396d2717c7dcd7670530f77b9cb99557bf9cc0cd8e953",
+      "relpath": "skills/robert-db/scripts/triage/patch_record.gbnf",
+      "rules_applied": [],
+      "source_sha256": "dbc1df56f670aa7d3b9396d2717c7dcd7670530f77b9cb99557bf9cc0cd8e953"
+    },
+    {
+      "output_sha256": "0ad824ded6bf5437099449920e13715215253d4b259a920c69e592b70a086f5d",
+      "relpath": "skills/robert-db/scripts/triage/rdb_triage_route.py",
+      "rules_applied": [
+        52,
+        53,
+        54,
+        55,
+        82,
+        84
+      ],
+      "source_sha256": "d614faf4af1760e7d68f1f1c17a121eb0288a4ed8f221e2cbe7f2606de289b07"
+    },
+    {
+      "output_sha256": "e5c1fd7afcde9160c1f2e5938ba94e9df5f66522e22ec931c92654eb84e3d504",
+      "relpath": "skills/robert-db/tests/e2e_harvest.py",
+      "rules_applied": [
+        44,
+        49,
+        77,
+        78,
+        79
+      ],
+      "source_sha256": "e98c262424f2a23efeb522c97d4d1dd49b13a11b84f722f16adaf61a3cc34496"
+    },
+    {
+      "output_sha256": "8f2f9d3171998b274382c1e8ff4b1c6e4122cd4680e6131b83c870982d3980a5",
+      "relpath": "skills/robert-db/tests/fixtures/cp1251_plain.csv",
+      "rules_applied": [],
+      "source_sha256": "8f2f9d3171998b274382c1e8ff4b1c6e4122cd4680e6131b83c870982d3980a5"
+    },
+    {
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "relpath": "skills/robert-db/tests/fixtures/empty.csv",
+      "rules_applied": [],
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "output_sha256": "058d7bc8b278ea75fc7074135b89a2e6a0562529219ff285bf96fe948a41480c",
+      "relpath": "skills/robert-db/tests/fixtures/marker_no_tables.csv",
+      "rules_applied": [],
+      "source_sha256": "058d7bc8b278ea75fc7074135b89a2e6a0562529219ff285bf96fe948a41480c"
+    },
+    {
+      "output_sha256": "7af3e1dcd9a1e42f0f4d4af6713fd249e420753161d24f195c46832f15e70cc5",
+      "relpath": "skills/robert-db/tests/fixtures/meta_block_kv_trilingual.csv",
+      "rules_applied": [
+        44
+      ],
+      "source_sha256": "cbb1358c368ef80ef163e54285275efc87c276d56c8117cc703be696cb8d1a4f"
+    },
+    {
+      "output_sha256": "82e3975c2c1cdb11ed168478303ac722ad5714ed45a70c48da3790d33094fef9",
+      "relpath": "skills/robert-db/tests/fixtures/meta_block_rowpair_bilingual.csv",
+      "rules_applied": [],
+      "source_sha256": "82e3975c2c1cdb11ed168478303ac722ad5714ed45a70c48da3790d33094fef9"
+    },
+    {
+      "output_sha256": "07c4b2584f18fcce2c69ef9328a907dddf65059015e5ff15d6aa5334a2cc3334",
+      "relpath": "skills/robert-db/tests/fixtures/meta_block_rowpair_rufr.csv",
+      "rules_applied": [],
+      "source_sha256": "07c4b2584f18fcce2c69ef9328a907dddf65059015e5ff15d6aa5334a2cc3334"
+    },
+    {
+      "output_sha256": "d51f2e14e9c05fb55843e89576cd99f8585d1ebddc0c2a42d0510fbde09a656a",
+      "relpath": "skills/robert-db/tests/fixtures/meta_cols_embedded.csv",
+      "rules_applied": [],
+      "source_sha256": "d51f2e14e9c05fb55843e89576cd99f8585d1ebddc0c2a42d0510fbde09a656a"
+    },
+    {
+      "output_sha256": "0cb65e27dabed8b28e41dea8a05b1075018a6ba4a32011a9a9f4309c44e413ee",
+      "relpath": "skills/robert-db/tests/fixtures/meta_stub_only.csv",
+      "rules_applied": [],
+      "source_sha256": "0cb65e27dabed8b28e41dea8a05b1075018a6ba4a32011a9a9f4309c44e413ee"
+    },
+    {
+      "output_sha256": "d646a699582887755fd9ef99cf44958f104a6d57c88096d29b27748a57039464",
+      "relpath": "skills/robert-db/tests/fixtures/multirow_header.csv",
+      "rules_applied": [],
+      "source_sha256": "d646a699582887755fd9ef99cf44958f104a6d57c88096d29b27748a57039464"
+    },
+    {
+      "output_sha256": "22e5e3ac23452de35e2885c0368924f832c67e0727757c8512f6043cd4313db8",
+      "relpath": "skills/robert-db/tests/fixtures/plain_data.csv",
+      "rules_applied": [],
+      "source_sha256": "22e5e3ac23452de35e2885c0368924f832c67e0727757c8512f6043cd4313db8"
+    },
+    {
+      "output_sha256": "d51b6bde97521de1622e0e44b32a5ce038dfb0cbdc55dc6160d587c09da09d02",
+      "relpath": "skills/robert-db/tests/fixtures/preamble_source_page.csv",
+      "rules_applied": [],
+      "source_sha256": "d51b6bde97521de1622e0e44b32a5ce038dfb0cbdc55dc6160d587c09da09d02"
+    },
+    {
+      "output_sha256": "e69c25d2ba51033fd29606d638abcd6c5c1cbf4fefc5028b6b221a7210afd830",
+      "relpath": "skills/robert-db/tests/fixtures/preamble_wide_plain.csv",
+      "rules_applied": [],
+      "source_sha256": "e69c25d2ba51033fd29606d638abcd6c5c1cbf4fefc5028b6b221a7210afd830"
+    },
+    {
+      "output_sha256": "370f0304889604c7bea69550750e6912b962ce9d724ab563f4d542a3760ab8c0",
+      "relpath": "skills/robert-db/tests/fixtures/ragged_plain.csv",
+      "rules_applied": [],
+      "source_sha256": "370f0304889604c7bea69550750e6912b962ce9d724ab563f4d542a3760ab8c0"
+    },
+    {
+      "output_sha256": "00c2e3debc9a243da0e599d0bf726d2e76cfc8e7344f787b131f67c661746467",
+      "relpath": "skills/robert-db/tests/fixtures/semicolon_plain.csv",
+      "rules_applied": [],
+      "source_sha256": "00c2e3debc9a243da0e599d0bf726d2e76cfc8e7344f787b131f67c661746467"
+    },
+    {
+      "output_sha256": "994d1ff94d9f16450cbcdabad18c5f254b8a699c714dccdc52d4b527ac4a5e02",
+      "relpath": "skills/robert-db/tests/fixtures/single_col_list.csv",
+      "rules_applied": [],
+      "source_sha256": "994d1ff94d9f16450cbcdabad18c5f254b8a699c714dccdc52d4b527ac4a5e02"
+    },
+    {
+      "output_sha256": "56094fb4b20c3da1c8d2327edd82b6a2321ada8c51ef7359f2f0f7a00d6d0069",
+      "relpath": "skills/robert-db/tests/fixtures/source_page_col.csv",
+      "rules_applied": [],
+      "source_sha256": "56094fb4b20c3da1c8d2327edd82b6a2321ada8c51ef7359f2f0f7a00d6d0069"
+    },
+    {
+      "output_sha256": "39cf4dec01d6c23faf0f0e234c7db1fb485cf229e3c6d4777fb9d0b043c0377a",
+      "relpath": "skills/robert-db/tests/test_adapters.py",
+      "rules_applied": [
+        44,
+        49
+      ],
+      "source_sha256": "0e9ec0684a13c5ed8a386aeb424d2f5f3a14cde4db7fe30a3c7e1959dcce30d9"
+    },
+    {
+      "output_sha256": "4502e16d5baa77a65017d7997253ea3c26ca0d2e01f1864e73d20d0bcaa71326",
+      "relpath": "skills/robert-db/tests/test_content_digest.py",
+      "rules_applied": [],
+      "source_sha256": "4502e16d5baa77a65017d7997253ea3c26ca0d2e01f1864e73d20d0bcaa71326"
+    },
+    {
+      "output_sha256": "a092842ace14d83705960efa6c08feb40d2ede8cad03a42ff6e62f79b04070e3",
+      "relpath": "skills/robert-db/tests/test_scripts_under_pytest.py",
+      "rules_applied": [],
+      "source_sha256": "a092842ace14d83705960efa6c08feb40d2ede8cad03a42ff6e62f79b04070e3"
+    },
+    {
+      "output_sha256": "6c58e3b47d041e557488b5bc0b3182a33099b8322fdff8088cfaffa5c5359ac4",
+      "relpath": "skills/robert-db/tests/test_triage_route.py",
+      "rules_applied": [
+        85
+      ],
+      "source_sha256": "761a4c36b9af47df2bf1a22431245430f785105056be37a38241f93d429b2777"
+    }
+  ],
+  "framework_version": "1.0",
+  "plugin": "robert-db",
+  "source_digest": "804a09c8ed73dc22dfeaafc048a23196a9c5e0f8fd52b686884377bfdc0394a2",
+  "version": "2026.12.0"
+}

@@ -1,0 +1,13 @@
+# Hopper engine + benchmark harness deps (RTX 5090 / native Windows, .venv-gpu)
+# Pinned 2026-05-21. torch is the sm_120 cu128 build (install separately to match your CUDA version).
+PyMuPDF==1.27.2.3
+beautifulsoup4==4.14.3
+lxml==6.1.1
+Pillow==12.2.0
+huggingface-hub==1.15.0
+jiwer==4.0.0
+editdistance==0.8.1
+apted==1.0.3
+numpy==2.4.4
+# transformers==5.8.1            # for HF-path / vLLM tier (not required for the llama.cpp engine)
+# torch==2.12.0.dev+cu128        # sm_120 build — install via the guide, not this file

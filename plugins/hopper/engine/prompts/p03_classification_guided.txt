@@ -1,0 +1,6 @@
+First silently determine the page type (prose / data-table / form / title-cover / mixed). Then transcribe to clean HTML using the strategy best for that type:
+- prose: <h*> + <p> in reading order.
+- data-table: faithful <table> with colspan/rowspan; preserve every numeric cell exactly; do NOT repeat rows.
+- form: label/value pairs as a <table> or <dl>.
+- cover/title: minimal <h1>/<p>.
+Output ONLY the final HTML (no commentary, no fences, no <think>).

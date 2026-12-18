@@ -1,0 +1,17 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "description": "Turn private skills, commands and scripts into clean, shareable plugin packages and keep a family of generated repositories on one version with privacy, lockstep and currency checks.",
+  "homepage": "https://github.com/andenick/genericize",
+  "keywords": [
+    "publishing",
+    "privacy",
+    "plugins",
+    "release"
+  ],
+  "license": "MIT",
+  "name": "genericize",
+  "repository": "https://github.com/andenick/genericize",
+  "version": "2026.12.0"
+}

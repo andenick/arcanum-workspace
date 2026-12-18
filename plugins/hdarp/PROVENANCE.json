@@ -1,0 +1,404 @@
+{
+  "claude_only_keys": true,
+  "files": [
+    {
+      "output_sha256": "6f2f7eec85de49953994f66e2e1ddc9d642cf371db6042de0f44fee7c78a5db0",
+      "relpath": "agents/sphdarp-extract.md",
+      "rules_applied": [],
+      "source_sha256": "6f2f7eec85de49953994f66e2e1ddc9d642cf371db6042de0f44fee7c78a5db0"
+    },
+    {
+      "output_sha256": "4fd6cee8f6ff78d849eb49f4121a4f605f38e93bbd0b671ac733dcb5b0643cb5",
+      "relpath": "commands/enrichhdarp.md",
+      "rules_applied": [
+        13,
+        27,
+        41,
+        51,
+        53,
+        98,
+        111,
+        125
+      ],
+      "source_sha256": "138d069a169735023cd59dc7871a28c9cdd415b395be7c453e45c7da58246ee2"
+    },
+    {
+      "output_sha256": "4cf66240ab527309c6e1933d72f41da738ad61f3d9585bfa3f2fac0f448859b1",
+      "relpath": "commands/hdarp-cleanup.md",
+      "rules_applied": [
+        13,
+        25,
+        51,
+        53,
+        99
+      ],
+      "source_sha256": "ad3e80ab837abc2ebfdf3377215a27b5a4c698bb0f494d76d3e1a335d53d3567"
+    },
+    {
+      "output_sha256": "c39ef997a7b878f45c6ffccdeeab7658c1d89cd8608f76516978b0bee14bab92",
+      "relpath": "commands/hdarp-wrapup.md",
+      "rules_applied": [
+        13,
+        23,
+        31,
+        39,
+        42,
+        51,
+        53,
+        64,
+        65,
+        66,
+        73,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        112,
+        125,
+        126
+      ],
+      "source_sha256": "5775ba8e874fcb81c410a00e8a60217b6b73bc99e27e2a210c1a7d5af5af1e1a"
+    },
+    {
+      "output_sha256": "13ab7308d96999547ddd0335679c0f5755afc63498a0d902194e389c7a28fdf9",
+      "relpath": "commands/pdarp.md",
+      "rules_applied": [
+        13,
+        27,
+        31,
+        39,
+        41,
+        51,
+        53,
+        58,
+        59,
+        99,
+        101,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        126
+      ],
+      "source_sha256": "ec7a279ad21ec6226e0d4d306a39925160978b2053aa92be4e0d9a1356bdca7c"
+    },
+    {
+      "output_sha256": "268b800e49f92373b5ad0865b5bd6cfb262b0d1fdf10d312148a8c5c939d0ff7",
+      "relpath": "commands/phdarp.md",
+      "rules_applied": [
+        13,
+        27,
+        31,
+        39,
+        41,
+        51,
+        53,
+        57,
+        59,
+        99,
+        101,
+        102,
+        108,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        126
+      ],
+      "source_sha256": "ae4e9628dc07446fb2c179e41e00ce4acc78c5b9f2db5979d7bf11a1ce19e806"
+    },
+    {
+      "output_sha256": "c78d574f2ae6c3f638875f4a6ee9b6938fa50de819b4322bbd02b0226b9e8f79",
+      "relpath": "commands/preparehdarp.md",
+      "rules_applied": [
+        13,
+        15,
+        27,
+        31,
+        39,
+        41,
+        51,
+        53,
+        98,
+        110,
+        113,
+        121,
+        126
+      ],
+      "source_sha256": "1a6bbc0dd12b795e46af7f8685d9ea4456d0370b3f0edefaac5bca1afa7b6281"
+    },
+    {
+      "output_sha256": "63513c72a95c1e39ec7e7a354c17b63ad6c93e526210d86cdd5444295efb04a2",
+      "relpath": "commands/spdarp.md",
+      "rules_applied": [
+        13,
+        27,
+        31,
+        39,
+        41,
+        51,
+        53,
+        58,
+        59,
+        99,
+        101,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        126
+      ],
+      "source_sha256": "bb1acbeccb93a8cefa41f517a2406a643f1db3f262f94249d83640d4d0900971"
+    },
+    {
+      "output_sha256": "94ccc8f09db2bded3a2254f77ccac71217cab3d5aa294dd481236e151a31fc46",
+      "relpath": "commands/sphdarp.md",
+      "rules_applied": [
+        0,
+        1,
+        13,
+        14,
+        24,
+        27,
+        28,
+        32,
+        34,
+        39,
+        41,
+        51,
+        53,
+        54,
+        55,
+        56,
+        60,
+        61,
+        62,
+        63,
+        74,
+        75,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        98,
+        100,
+        101,
+        103,
+        104,
+        105,
+        106,
+        107,
+        109,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        122,
+        123,
+        124,
+        126,
+        127
+      ],
+      "source_sha256": "2803c6820359cf84f0e6b0fbaf0112b7f4328506f793bd3c8f78749e27ceb78c"
+    },
+    {
+      "output_sha256": "8bc81bd4c67dc543996e17e9140ff7ae88a8528c945d33974ab8ed086756df1c",
+      "relpath": "commands/sraffa-ocr.md",
+      "rules_applied": [
+        9,
+        10,
+        11,
+        13,
+        27,
+        39,
+        41,
+        51,
+        53,
+        67,
+        76,
+        79,
+        80,
+        98
+      ],
+      "source_sha256": "e2c8180c4a2bb5911d3dc751136a8b37108e0d7c45f5ed7d25dfc754aec46004"
+    },
+    {
+      "output_sha256": "48ad65e73281a28e7e5d0f7d87e9123920bfa20ae50346b1f1f4df65fa3a4104",
+      "relpath": "docs/rules/hdarp-processing.md",
+      "rules_applied": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        13,
+        20,
+        24,
+        29,
+        30,
+        32,
+        33,
+        34,
+        39,
+        41,
+        47,
+        52,
+        53,
+        68,
+        72,
+        128,
+        129,
+        130,
+        131
+      ],
+      "source_sha256": "3ea47a0c47bfe8e29d13988b675db83b385385cda937efba55a3e96f85f2382b"
+    },
+    {
+      "output_sha256": "8ef64ddc4cab62bd1c5cd293a57bc0574a139d17784da3474790c100a67f18b7",
+      "relpath": "docs/rules/sphdarp-scrounger.md",
+      "rules_applied": [
+        7,
+        13,
+        19,
+        24,
+        39,
+        42,
+        48,
+        51,
+        53,
+        69,
+        70,
+        71
+      ],
+      "source_sha256": "6fcc22d24d990103119eaec23afee56afbb2dc5780836c760e31e568014e403b"
+    },
+    {
+      "output_sha256": "ea472d9c94bc752f28900debfc63b652c452e254255d5e850b8e70042e1f71ec",
+      "relpath": "scripts/batch_state_consolidator.py",
+      "rules_applied": [
+        21,
+        27
+      ],
+      "source_sha256": "33f133b7e179e57f9beeb9a565adc034757eca37568d9fbdc722084d15c49ffb"
+    },
+    {
+      "output_sha256": "b135c634c7d35ab0a1ab1b602f4fbcdad997c9d883cae5519cd4c7fc30e57204",
+      "relpath": "scripts/consolidate_chunk_ranges.py",
+      "rules_applied": [],
+      "source_sha256": "b135c634c7d35ab0a1ab1b602f4fbcdad997c9d883cae5519cd4c7fc30e57204"
+    },
+    {
+      "output_sha256": "544350028d599296cb42e8803718b67262fe0fb972d745b44411dd1691d0c073",
+      "relpath": "scripts/pdf_splitter_orchestrator.py",
+      "rules_applied": [
+        18,
+        21,
+        22,
+        27
+      ],
+      "source_sha256": "26eb0cae4cbd938b19a235347016e82aca24eb761a48ef99c7402dac4b938ca8"
+    },
+    {
+      "output_sha256": "948f80430678ed73a29e5f36637fca2a0dc00dc6c69f47599eedda2e4aec50c2",
+      "relpath": "scripts/preparehdarp_v6_engine.py",
+      "rules_applied": [
+        21,
+        26,
+        27,
+        50,
+        97
+      ],
+      "source_sha256": "2825d63bd77f4e9d55d4a192713783208a979e2078cdfcbebbac0c2bfe25abc7"
+    },
+    {
+      "output_sha256": "d4587960b523f110e741aa0b2b2562e31f5db5c3f089f86848628d8f9009e519",
+      "relpath": "scripts/requirements.txt",
+      "rules_applied": [],
+      "source_sha256": "d4587960b523f110e741aa0b2b2562e31f5db5c3f089f86848628d8f9009e519"
+    },
+    {
+      "output_sha256": "3c0638cf648286b4c7d4be46e1786c55c3b91112a8f662e23a78cdb748f5a99d",
+      "relpath": "scripts/sraffa30_consensus.py",
+      "rules_applied": [
+        12,
+        13,
+        21,
+        27,
+        49,
+        92
+      ],
+      "source_sha256": "3e083f165a20ebbd5a38859894c2ca091f417dfe90c80a0d530bca74abbf469b"
+    },
+    {
+      "output_sha256": "1361b716a5d31c117564b615210869d3c3dd24b970d6ffd23f5fdac3b2ae4f58",
+      "relpath": "scripts/sraffa30_ocr_engines.py",
+      "rules_applied": [
+        16,
+        17,
+        21,
+        22,
+        27
+      ],
+      "source_sha256": "409524b655becb619747f6d79f9ddf841a67b59b4a352bc1b947cfae88d69012"
+    },
+    {
+      "output_sha256": "66764ad6567949f4435ae8fa42e3b441474d1236462e50909677cdc21762af4a",
+      "relpath": "scripts/sraffa30_processor.py",
+      "rules_applied": [
+        13,
+        21,
+        22,
+        27,
+        92
+      ],
+      "source_sha256": "c3bb44b97b9e53731c9b4df54d83b20e3b443eb886908c77a3761c1b07586de1"
+    },
+    {
+      "output_sha256": "d02fb291dd91437521ee73070229e2d580ffd230774d1e3729a8a32c3a4fc078",
+      "relpath": "scripts/sraffa40_processor.py",
+      "rules_applied": [
+        9,
+        13,
+        22,
+        27,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "source_sha256": "7a002e1054a283ff8e044c9cb940252aa197bb339ffc554d615b0dcd50d71bbf"
+    },
+    {
+      "output_sha256": "95927926946c003863e6f26ed761f88cabfe53e6673f08cf823b7815e73eec96",
+      "relpath": "skills/hdarp-cleanup-execute/SKILL.md",
+      "rules_applied": [],
+      "source_sha256": "95927926946c003863e6f26ed761f88cabfe53e6673f08cf823b7815e73eec96"
+    }
+  ],
+  "framework_version": "6.4",
+  "plugin": "hdarp",
+  "source_digest": "e7c82d44c0fc9118e2ace443440d67d94b4fd4fb1974172bc2566a0d5353a237",
+  "version": "2026.12.0"
+}

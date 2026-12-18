@@ -1,0 +1,111 @@
+{
+  "schema_version": "anu-build-manifest-v1.0",
+  "project": "",
+  "generated_at": "",
+  "mode": "fresh",
+  "framework_version": "v12.4",
+  "series_count": 0,
+  "subseries_count": 0,
+  "prefix_scheme": {
+    "primary": "D",
+    "additional": "AD",
+    "extensions": []
+  },
+  "cohorts": [],
+  "gates": {
+    "stage_0": {
+      "stage_label": "INVENTORY",
+      "required_artifacts": [
+        "series_registry.json",
+        "Build/ANU_BUILD_MANIFEST.json",
+        "Build/SUBSERIES_PLAN.json"
+      ],
+      "doctor_checks": [
+        "P01",
+        "P12"
+      ],
+      "review_minimum": 0
+    },
+    "stage_1": {
+      "stage_label": "RESEARCH",
+      "required_artifacts": [
+        "research/{sid}_research.json"
+      ],
+      "doctor_checks": [
+        "P03"
+      ],
+      "review_minimum": 0
+    },
+    "stage_2": {
+      "stage_label": "ADEQUACY",
+      "required_artifacts": [
+        "docs/chapters/CH{N}_ADEQUACY_REPORT.json"
+      ],
+      "doctor_checks": [],
+      "review_minimum": 80
+    },
+    "stage_3": {
+      "stage_label": "INGESTION",
+      "required_artifacts": [
+        "docs/series/{sid}_DPR.md",
+        "series_registry.json"
+      ],
+      "doctor_checks": [
+        "P01",
+        "P06",
+        "P12"
+      ],
+      "review_minimum": 0
+    },
+    "stage_4": {
+      "stage_label": "EXTENSION",
+      "required_artifacts": [
+        "docs/series/{sid}_EPR.md"
+      ],
+      "doctor_checks": [
+        "P13"
+      ],
+      "review_minimum": 0
+    },
+    "stage_5": {
+      "stage_label": "REPLICATION",
+      "required_artifacts": [
+        "code/L01_loaders/L01_{sid}_*.py",
+        "code/P02_processors/P02_{sid}_*.py",
+        "code/V03_validators/V03_{sid}_*.py"
+      ],
+      "doctor_checks": [
+        "P02",
+        "P07",
+        "P09"
+      ],
+      "review_minimum": 0
+    },
+    "stage_6": {
+      "stage_label": "OUTPUT",
+      "required_artifacts": [
+        "chopped/{sid}.csv",
+        "extenbooks/{sid}_extenbook.xlsx"
+      ],
+      "doctor_checks": [
+        "P04"
+      ],
+      "review_minimum": 0
+    },
+    "stage_7": {
+      "stage_label": "VISUALIZATION",
+      "required_artifacts": [
+        "viz/app.py"
+      ],
+      "doctor_checks": [],
+      "review_minimum": 80
+    },
+    "stage_8": {
+      "stage_label": "DISTRIBUTION",
+      "required_artifacts": [],
+      "doctor_checks": [],
+      "review_minimum": 85
+    }
+  },
+  "total_estimated_hours": 0
+}

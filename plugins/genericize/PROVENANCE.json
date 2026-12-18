@@ -1,0 +1,141 @@
+{
+  "claude_only_keys": false,
+  "files": [
+    {
+      "output_sha256": "33f1682c01b42904d93506646f1fac7cca6a729a1a0e0a9edb92c8c143a1c304",
+      "relpath": "skills/genericize/SKILL.md",
+      "rules_applied": [],
+      "source_sha256": "f1d625d93d7585e9696e785cd1faede9362e32754afe863ca00d6a949c0113e0"
+    },
+    {
+      "output_sha256": "938b9e461ffa41746ea45504b40da152d7851547b70dfceb0e4921025863ef5c",
+      "relpath": "skills/genericize/references/PACKAGE_MANIFEST.md",
+      "rules_applied": [],
+      "source_sha256": "6ef57abceb4f038dc19d92ca95cbfee38c31be4b9fc7b4783efe508dc3cdae1a"
+    },
+    {
+      "output_sha256": "78c8d16a97ba22b63135c47a1b936e4a16ce415b316d4d1e3188629fe7221bdb",
+      "relpath": "skills/genericize/references/RELEASE.md",
+      "rules_applied": [],
+      "source_sha256": "78c8d16a97ba22b63135c47a1b936e4a16ce415b316d4d1e3188629fe7221bdb"
+    },
+    {
+      "output_sha256": "24b6d35b323146741c9221d4285b1776412257fe7ee85d6f169967915c77e02e",
+      "relpath": "skills/genericize/scripts/_gcommon.py",
+      "rules_applied": [],
+      "source_sha256": "63cfac0c6bbcd88ee1504d32a8038f7092d29219c70af1c8631a8cd53dfbe64e"
+    },
+    {
+      "output_sha256": "a8771909a9efa63e581642ea72bbc12ccf96e959cda84e493fb00ff7f5691486",
+      "relpath": "skills/genericize/scripts/assemble.py",
+      "rules_applied": [],
+      "source_sha256": "a8771909a9efa63e581642ea72bbc12ccf96e959cda84e493fb00ff7f5691486"
+    },
+    {
+      "output_sha256": "add07bf63e133f132c975d94cf7fd7fe9148b33da3fdd2b907ce59c38e103987",
+      "relpath": "skills/genericize/scripts/check_release.py",
+      "rules_applied": [],
+      "source_sha256": "add07bf63e133f132c975d94cf7fd7fe9148b33da3fdd2b907ce59c38e103987"
+    },
+    {
+      "output_sha256": "a09b1d3a3b33dd58f32f3b2361512315aedae97e84683ef4faed96fa4e17e3b7",
+      "relpath": "skills/genericize/scripts/gate.py",
+      "rules_applied": [],
+      "source_sha256": "f3f9238a384048ba8751add29c29c6790936a6ce2b820c61ac4cd68a88e57983"
+    },
+    {
+      "output_sha256": "a853dfcf0b3f12e656568fa231e6a56b8a7dab1323b4f6dfa123fb23bdf3d47e",
+      "relpath": "skills/genericize/scripts/genericize.py",
+      "rules_applied": [],
+      "source_sha256": "9d152c84b05abf5f2ce4086bad4e6e76141a61837ef1e025485642da9913926e"
+    },
+    {
+      "output_sha256": "5ed619b33082f5a55f1dc94eb85bc44e8bf57ac0bae60b9926dcff49f5d22967",
+      "relpath": "skills/genericize/tests/conftest.py",
+      "rules_applied": [],
+      "source_sha256": "5ed619b33082f5a55f1dc94eb85bc44e8bf57ac0bae60b9926dcff49f5d22967"
+    },
+    {
+      "output_sha256": "fc91f9b9d61fe51afd43da71ad49b713d2ce361ec5ad2959897572725e00539b",
+      "relpath": "skills/genericize/tests/fixtures/manifests/release.toml",
+      "rules_applied": [],
+      "source_sha256": "fc91f9b9d61fe51afd43da71ad49b713d2ce361ec5ad2959897572725e00539b"
+    },
+    {
+      "output_sha256": "5ea19387b878f64d3482c337430c02e1b9debf382f3f0c08eb1e456d7a488e36",
+      "relpath": "skills/genericize/tests/fixtures/manifests/widget-core.toml",
+      "rules_applied": [],
+      "source_sha256": "5ea19387b878f64d3482c337430c02e1b9debf382f3f0c08eb1e456d7a488e36"
+    },
+    {
+      "output_sha256": "665fc6ed5e5ca3a781a57d9723d8fc58a9c5a9a6b09ca0b42eda907f90282b27",
+      "relpath": "skills/genericize/tests/fixtures/manifests/widget-extras.toml",
+      "rules_applied": [],
+      "source_sha256": "665fc6ed5e5ca3a781a57d9723d8fc58a9c5a9a6b09ca0b42eda907f90282b27"
+    },
+    {
+      "output_sha256": "59f73a37ed2bf3858b58ecf084d6d02d50774141df08ba9da875208a0615be92",
+      "relpath": "skills/genericize/tests/fixtures/overlay/widget-core/references/guide.md",
+      "rules_applied": [],
+      "source_sha256": "59f73a37ed2bf3858b58ecf084d6d02d50774141df08ba9da875208a0615be92"
+    },
+    {
+      "output_sha256": "170228f4242820504688e002b41c87b69e399205349c5d43f30e8f77b4cf67dd",
+      "relpath": "skills/genericize/tests/fixtures/src/extras-src/widget-extras/SKILL.src",
+      "rules_applied": [],
+      "source_sha256": "170228f4242820504688e002b41c87b69e399205349c5d43f30e8f77b4cf67dd"
+    },
+    {
+      "output_sha256": "b88ee92dfa067d7142ec65ccbc09e23e17e67346e29b340d53dcc8105c1924d9",
+      "relpath": "skills/genericize/tests/fixtures/src/extras-src/widget-extras/recipes.md",
+      "rules_applied": [],
+      "source_sha256": "b88ee92dfa067d7142ec65ccbc09e23e17e67346e29b340d53dcc8105c1924d9"
+    },
+    {
+      "output_sha256": "a3d8206a64dfb478d5bfb13cfdcbe5dd930149229eaa9c0f785c6eebeb628575",
+      "relpath": "skills/genericize/tests/fixtures/src/skills-src/nameless/SKILL.src",
+      "rules_applied": [],
+      "source_sha256": "a3d8206a64dfb478d5bfb13cfdcbe5dd930149229eaa9c0f785c6eebeb628575"
+    },
+    {
+      "output_sha256": "78d351e6616d8786259e72cd4e153efb4ad6e34cf30ae7cbc45d4f1d3bdec7cc",
+      "relpath": "skills/genericize/tests/fixtures/src/skills-src/widget-core/SKILL.src",
+      "rules_applied": [],
+      "source_sha256": "78d351e6616d8786259e72cd4e153efb4ad6e34cf30ae7cbc45d4f1d3bdec7cc"
+    },
+    {
+      "output_sha256": "243cee2b993ca3207b9a4cb64eb60f3f9caf5a9a913a9c134a394ef8e18149a3",
+      "relpath": "skills/genericize/tests/fixtures/src/skills-src/widget-core/references/guide.md",
+      "rules_applied": [],
+      "source_sha256": "243cee2b993ca3207b9a4cb64eb60f3f9caf5a9a913a9c134a394ef8e18149a3"
+    },
+    {
+      "output_sha256": "1542792f1538c3f88cb2dad86bc23b24e3b5691ac7f93ae5fcaa97fef44a3c91",
+      "relpath": "skills/genericize/tests/fixtures/src/skills-src/widget-core/scripts/run.py",
+      "rules_applied": [],
+      "source_sha256": "1542792f1538c3f88cb2dad86bc23b24e3b5691ac7f93ae5fcaa97fef44a3c91"
+    },
+    {
+      "output_sha256": "84101951b162eb4e2aa5b7cbbd1dcf97068bc8e256540a3a500862be855d84ef",
+      "relpath": "skills/genericize/tests/test_assemble_release.py",
+      "rules_applied": [],
+      "source_sha256": "84101951b162eb4e2aa5b7cbbd1dcf97068bc8e256540a3a500862be855d84ef"
+    },
+    {
+      "output_sha256": "67e9a5aeeaf7b1c83309b9a4319782b1260dfd0fd585fba02b39b675cd1951c2",
+      "relpath": "skills/genericize/tests/test_gate.py",
+      "rules_applied": [],
+      "source_sha256": "67e9a5aeeaf7b1c83309b9a4319782b1260dfd0fd585fba02b39b675cd1951c2"
+    },
+    {
+      "output_sha256": "c067a503a6e1a6bdf80f5db240860226f0218de5d9cc89b47ac82a8999886ee6",
+      "relpath": "skills/genericize/tests/test_genericize.py",
+      "rules_applied": [],
+      "source_sha256": "c9b96b71271ae0866ec87f2bfc071716d7d6cf782819d53589fa4ae96c6dfbbe"
+    }
+  ],
+  "framework_version": "1.0",
+  "plugin": "genericize",
+  "source_digest": "13be14634e2a3fcca86c623d4119e19febc64c92e8b7bc07beed232f73016616",
+  "version": "2026.12.0"
+}

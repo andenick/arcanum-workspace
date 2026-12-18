@@ -1,0 +1,16 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "description": "KBIP: method-agnostic knowledge-base integration pipeline that catalogs, tags, ledgers and packages extracted PDF knowledge bases, whatever engine read them.",
+  "homepage": "https://github.com/andenick/hdarp",
+  "keywords": [
+    "knowledge-base",
+    "integration",
+    "catalog"
+  ],
+  "license": "MIT",
+  "name": "kbip",
+  "repository": "https://github.com/andenick/hdarp",
+  "version": "2026.12.0"
+}

@@ -1,0 +1,182 @@
+{
+  "marketplace": "arcanum",
+  "plugins": {
+    "anu-framework": {
+      "files": 207,
+      "framework_version": "12.4",
+      "repositories": [
+        "anu-framework",
+        "arcanum-workspace"
+      ],
+      "source_digest": "13f090ccc03874a51546adc6fff3fc8bf4417643b170fbd58ea5e477f3fb1aba",
+      "tree_sha256": "f38a3e14eca94055a0486b29eafc1a09823a8a9613f35761d7a64ff892eec87f"
+    },
+    "genericize": {
+      "files": 25,
+      "framework_version": "1.0",
+      "repositories": [
+        "arcanum-workspace",
+        "genericize"
+      ],
+      "source_digest": "13be14634e2a3fcca86c623d4119e19febc64c92e8b7bc07beed232f73016616",
+      "tree_sha256": "2c3d7818e2f2334ecd920c6362d9390fd486bf795f3ece6b1dff40cda23b8e3f"
+    },
+    "hdarp": {
+      "files": 25,
+      "framework_version": "6.4",
+      "repositories": [
+        "arcanum-workspace",
+        "hdarp"
+      ],
+      "source_digest": "e7c82d44c0fc9118e2ace443440d67d94b4fd4fb1974172bc2566a0d5353a237",
+      "tree_sha256": "9fb12931816685eed754ad0b6562e0c34cb3d3ec164844215c61bf9eb370c6ef"
+    },
+    "hopper": {
+      "files": 91,
+      "framework_version": "HL2 1.0",
+      "repositories": [
+        "arcanum-workspace",
+        "hopper-line"
+      ],
+      "source_digest": "b96fcaef5d1d91772d9c9f6d5570420ce0caeec727de08922f372d82a60eca53",
+      "tree_sha256": "10183abfe1d196a04a7e1c7713123651812b7e3673eddcf27b028693bf988869"
+    },
+    "human-code": {
+      "files": 10,
+      "framework_version": "1.0",
+      "repositories": [
+        "arcanum-workspace",
+        "human-code"
+      ],
+      "source_digest": "1edd6903aa9913bd0b91299930bedbafe7863f23fb77fc26a4f738264b1be255",
+      "tree_sha256": "3652ca78340c0dfd93bc746a1906393c953af41c06721dcb75dd7659942e4d13"
+    },
+    "kbip": {
+      "files": 4,
+      "framework_version": "1.0",
+      "repositories": [
+        "arcanum-workspace",
+        "hdarp",
+        "hopper-line",
+        "robert-db"
+      ],
+      "source_digest": "b9e4f10aa010888d3a9bb96fdc680167e4a4c6746166d0182d78859dd4c8fa4d",
+      "tree_sha256": "993fd1fefc9b5676881221a0dafa941352674d863f25fb2d0ad0a30209d8d789"
+    },
+    "minimal-data-apps": {
+      "files": 8,
+      "framework_version": "1.0",
+      "repositories": [
+        "arcanum-workspace",
+        "minimal-data-apps"
+      ],
+      "source_digest": "47fdfdec2bd3d5592eb3da92b0539d523a84f87983e86f7edc3cefc8c0a081f3",
+      "tree_sha256": "25a9a0be0081fbf739c08c02ad656880b158cc49cebad01598561fd1c779d3a2"
+    },
+    "pdf-naming-protocol": {
+      "files": 7,
+      "framework_version": "1.0",
+      "repositories": [
+        "arcanum-workspace",
+        "pdf-naming-protocol"
+      ],
+      "source_digest": "2680b045579af1e196bb7c277baee6ee71d9e7cde86926d1414b41f483505290",
+      "tree_sha256": "b3f01e7d73da3abbcbf0b32e93fc79cef4297aeabc1b026d37425992110c9a73"
+    },
+    "plain-language-control": {
+      "files": 8,
+      "framework_version": "1.0",
+      "repositories": [
+        "arcanum-workspace",
+        "plain-language-control"
+      ],
+      "source_digest": "71b9221a416e30e66d25328f3ef20b35c796e020560ea1f16ebfc6b2f3dffde8",
+      "tree_sha256": "6c72c4bfe82a63903c84e451c6818bf37e8881f518b8820a52adfd3648fcf7b5"
+    },
+    "robert-db": {
+      "files": 52,
+      "framework_version": "1.0",
+      "repositories": [
+        "arcanum-workspace",
+        "robert-db"
+      ],
+      "source_digest": "804a09c8ed73dc22dfeaafc048a23196a9c5e0f8fd52b686884377bfdc0394a2",
+      "tree_sha256": "34e0e7b8f02adf4fdcd5e9acf95b31eecda39cc86adc9887a502ffd9be6a2237"
+    }
+  },
+  "repositories": {
+    "anu-framework": {
+      "plugins": [
+        "anu-framework"
+      ],
+      "url": "https://github.com/andenick/anu-framework"
+    },
+    "arcanum-workspace": {
+      "plugins": [
+        "anu-framework",
+        "genericize",
+        "hdarp",
+        "hopper",
+        "human-code",
+        "kbip",
+        "minimal-data-apps",
+        "pdf-naming-protocol",
+        "plain-language-control",
+        "robert-db"
+      ],
+      "url": "https://github.com/andenick/arcanum-workspace"
+    },
+    "genericize": {
+      "plugins": [
+        "genericize"
+      ],
+      "url": "https://github.com/andenick/genericize"
+    },
+    "hdarp": {
+      "plugins": [
+        "hdarp",
+        "kbip"
+      ],
+      "url": "https://github.com/andenick/hdarp"
+    },
+    "hopper-line": {
+      "plugins": [
+        "hopper",
+        "kbip"
+      ],
+      "url": "https://github.com/andenick/hopper-line"
+    },
+    "human-code": {
+      "plugins": [
+        "human-code"
+      ],
+      "url": "https://github.com/andenick/human-code"
+    },
+    "minimal-data-apps": {
+      "plugins": [
+        "minimal-data-apps"
+      ],
+      "url": "https://github.com/andenick/minimal-data-apps"
+    },
+    "pdf-naming-protocol": {
+      "plugins": [
+        "pdf-naming-protocol"
+      ],
+      "url": "https://github.com/andenick/pdf-naming-protocol"
+    },
+    "plain-language-control": {
+      "plugins": [
+        "plain-language-control"
+      ],
+      "url": "https://github.com/andenick/plain-language-control"
+    },
+    "robert-db": {
+      "plugins": [
+        "kbip",
+        "robert-db"
+      ],
+      "url": "https://github.com/andenick/robert-db"
+    }
+  },
+  "suite_version": "2026.12.0"
+}

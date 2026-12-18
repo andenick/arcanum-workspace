@@ -1,0 +1,51 @@
+{
+  "claude_only_keys": false,
+  "files": [
+    {
+      "output_sha256": "4d06a3ec6bbc6ef585becec198ed118155b594eea67162fa164b3dcd952cf499",
+      "relpath": "skills/human-readable-code/README.md",
+      "rules_applied": [],
+      "source_sha256": "4d06a3ec6bbc6ef585becec198ed118155b594eea67162fa164b3dcd952cf499"
+    },
+    {
+      "output_sha256": "c515a07482d2d41146aeed56fafc693128d1f9b4d21acb43006ce7279031bf79",
+      "relpath": "skills/human-readable-code/RIGHTS.md",
+      "rules_applied": [],
+      "source_sha256": "9ecc9bbd02d4a9a71e0d2ee874cfd337c5593aff80b3100e7261ea589399c9c5"
+    },
+    {
+      "output_sha256": "fa8158e6b8980083f54f60a38147001f41ded751b46b5662a54415786d710d9f",
+      "relpath": "skills/human-readable-code/SKILL.md",
+      "rules_applied": [],
+      "source_sha256": "72f276992e10d0d8032efbbebda200cca8bd2022c7bb9060a4865df209101757"
+    },
+    {
+      "output_sha256": "fcdabea0f7f958e46c9d082fcc898d7462be39b506330b7a56b4139bbaf167b4",
+      "relpath": "skills/human-readable-code/references/examples.md",
+      "rules_applied": [],
+      "source_sha256": "1cec11bcc13a4746cca5fcbe0184d06051ddf07ce87f3c043dd73e9c9b38f19a"
+    },
+    {
+      "output_sha256": "d650f12d851dbbc911426171d60ede840527136816d2acd6b71c232f1bcb3e48",
+      "relpath": "skills/human-readable-code/references/repository-writing.md",
+      "rules_applied": [],
+      "source_sha256": "8131dc5ef535c18a0a38d8af24057edf41fb4e187f4d7aa99c9e6dcfe3743e20"
+    },
+    {
+      "output_sha256": "16c900ce2a8608b79d1cb5c75de9a56f59649a9f583e341433be06b71029f72d",
+      "relpath": "skills/human-readable-code/tests/cases.csv",
+      "rules_applied": [],
+      "source_sha256": "28f3a950bfb15eba2107ecf1dbcc10de428244aea306f0e632caa33f709a83ba"
+    },
+    {
+      "output_sha256": "3563e4239d33dad3664bea9289a20e70e2f14be788bda42bd87081a6512ab86d",
+      "relpath": "skills/human-readable-code/tests/run_examples.py",
+      "rules_applied": [],
+      "source_sha256": "3563e4239d33dad3664bea9289a20e70e2f14be788bda42bd87081a6512ab86d"
+    }
+  ],
+  "framework_version": "1.0",
+  "plugin": "human-code",
+  "source_digest": "1edd6903aa9913bd0b91299930bedbafe7863f23fb77fc26a4f738264b1be255",
+  "version": "2026.12.0"
+}

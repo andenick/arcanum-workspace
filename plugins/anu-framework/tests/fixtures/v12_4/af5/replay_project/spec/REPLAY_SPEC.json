@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "project_root": "..",
+  "source_requests": "spec/SOURCE_REQUESTS.json",
+  "code": ["code/build.py"],
+  "config": ["spec/BUILD.json"],
+  "stages": [{"name": "build", "argv": ["code/build.py", "--out", "out/result.csv"]}],
+  "outputs": ["out/result.csv"],
+  "undeclared_read_probe": "spec/PROBE_NOT_DECLARED.txt",
+  "closure_audit_scope": ["code", "spec", "sources"],
+  "compare": {"provenance_columns": []}
+}

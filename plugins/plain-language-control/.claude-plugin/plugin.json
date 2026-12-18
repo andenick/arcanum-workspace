@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Arcanum suite maintainers"
+  },
+  "description": "Make agent output plain and direct: output styles, Simplified Technical English verb maps, ISO 24495 plain language, lint pipelines and rubrics.",
+  "homepage": "https://github.com/andenick/plain-language-control",
+  "license": "MIT",
+  "name": "plain-language-control",
+  "repository": "https://github.com/andenick/plain-language-control",
+  "version": "2026.12.0"
+}
