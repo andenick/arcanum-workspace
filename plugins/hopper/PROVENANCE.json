@@ -772,13 +772,14 @@
       "source_sha256": "3c71447bc37364136228e3f9a551b47d5ed5ad6b2570564e504bb4a649e568b5"
     },
     {
-      "output_sha256": "9247eb45f44e3caf5bc561fb7193a7c79b85de72059f7aefca81351164917803",
+      "output_sha256": "0bc3fc5bd39051dd627c7d50011f880d1c3e4ba81762629c8282bfebd8b28e89",
       "relpath": "engine/kbip_safepackage.py",
       "rules_applied": [
         21,
         22,
         56,
-        161
+        161,
+        186
       ],
       "source_sha256": "d9a1e8619b17a21879a9f40ef8e4c65bbefc42f2beb798a9bbcc0e5331bee6f1"
     },

@@ -4,7 +4,7 @@ Produces, for a KBIP-tagged project KB:
   - INTEGRATION_CHECK_{YYYYMMDD}.json  — the gate: per-doc 4-artifact + chunk markers + RDB_METADATA
       schema-valid + READ_METHOD present + manifest provenance complete + PENDING accounted + ledger row.
   - BACKUP_MANIFEST.json               — per-doc inventory (md5, artifacts, sizes, rdb lines, read_method).
-  - KB_HOPPER_{project}_{YYYYMMDD}.zip  — physical backup (only with --zip; routed to --dest, default <archive>).
+  - KB_HOPPER_{project}_{YYYYMMDD}.zip  — physical backup (only with --zip; routed to --dest, default <HOPPER_LEDGER_ROOT>/_kbip_packages).
 COMBINE (mark package canonical) happens ONLY if the gate PASSES. Existing packages are archived, never
 deleted. CLI: python kbip_safepackage.py <KB_root> --project example-project [--zip] [--dest DIR]
 """
