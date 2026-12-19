@@ -1,0 +1,45 @@
+# Recorded exemptions (Portable Paths Standard). Each entry names a public subject of this
+# documentation export: the author's name and the suite's own member tools and frameworks.
+
+[[allow]]
+path = "CITATION.cff"
+reason = "Author name in citation metadata; allowed in public repositories by the author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "LICENSE"
+reason = "Copyright holder name; allowed in public repositories by the author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "README.md"
+pattern = "S[h]aikh rebuilt"
+reason = "Scholarly reference to a published economist in the lineage paragraph, not a private project name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/council-tools.md"
+reason = "Every flagged line in this file lists a member tool of the documented workspace, which is this repository's subject (whole file, one reason)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/05-commands-skills/README.md"
+reason = "Names the data-library framework documented by this export"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/frameworks/auka.md"
+reason = "Names the data-library framework documented by this export"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/frameworks/robert-db.md"
+reason = "Names the data-library framework documented by this export"
+owner = "repository-maintainer"
+review_by = 2027-06-30

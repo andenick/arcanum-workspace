@@ -1,0 +1,13 @@
+# Private-path check (Portable Paths Standard). Manual only for now: the shared checker repository is
+# not public yet, so a push or pull_request trigger would fail. Once it is published, replace
+# `workflow_dispatch` with `[push, pull_request]` and pin the checker commit.
+name: path-check
+on: workflow_dispatch
+jobs:
+  path-check:
+    uses: <owner>/<checker-repo>/.github/workflows/path-check.yml@<full-commit-sha>
+    with:
+      visibility: public
+      history: true
+      checker_repository: <owner>/<checker-repo>
+      checker_ref: <full-commit-sha>

@@ -135,6 +135,15 @@ git clone https://github.com/andenick/arcanum-workspace.git
 - **For researchers:** start with the methodology in [`docs/frameworks/`](docs/frameworks/).
 - **Multi-LLM:** the protocols are platform-agnostic — Claude, Gemini, or any capable coding/vision agent.
 
+## Setup
+
+This repository is documentation, so there is nothing to install and no data to download.
+
+1. Clone it (see Getting started above).
+2. Copy `.env.example` to `.env`. It lists no variables today; add one per setting if you add scripts.
+3. Run `python scripts/check_setup.py`. It prints `OK` or `MISSING <name>: <how to fix>` for each
+   item and exits 1 if a required one is missing.
+
 ## License
 
 MIT (see [`LICENSE`](LICENSE)). Citation metadata in [`CITATION.cff`](CITATION.cff). The **published
