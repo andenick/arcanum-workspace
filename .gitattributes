@@ -1,0 +1,2 @@
+# Preserve the recorded Windows-1251 fixture exactly across Git configurations.
+plugins/robert-db/skills/robert-db/tests/fixtures/cp1251_plain.csv -text -diff

@@ -1,0 +1,21 @@
+{
+  "project": "SynPub",
+  "drive_config": {
+    "project_title": "Synthetic publish fixture",
+    "license": "CC-BY-4.0",
+    "author": {"first_name": "Test", "last_name": "Fixture"},
+    "original_work": {"title": "A synthetic book", "author": "Nobody", "year": "2000"}
+  },
+  "series": {
+    "S001": {"series_id": "S001", "display_name": "Public series", "status": "loaded",
+             "publish": true, "units": "ratio", "source_id": "SRC-PUBLIC",
+             "subseries": {
+               "S001-A": {"label": "published arm", "units": "ratio"},
+               "S001-B": {"label": "withheld arm", "units": "ratio", "publish": false}
+             }},
+    "S002": {"series_id": "S002", "display_name": "Author working-file series", "status": "loaded",
+             "publish": true, "units": "ratio", "source_id": "SRC-AUTHOR"},
+    "S003": {"series_id": "S003", "display_name": "Series with an unrostered source",
+             "status": "loaded", "publish": true, "units": "ratio", "source_id": "SRC-UNKNOWN"}
+  }
+}

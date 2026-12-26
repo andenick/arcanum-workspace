@@ -1,0 +1,9 @@
+[
+  "README.md",
+  "LICENSE",
+  "VERSION",
+  "CITATION.cff",
+  "RELEASE_MANIFEST.json",
+  "docs/05-commands-skills/README.md",
+  "plugins/anu-framework/.claude-plugin/plugin.json"
+]

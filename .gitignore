@@ -68,3 +68,25 @@ Outputs/
 
 # keep the setup template tracked (the .env.* rule above would hide it)
 !.env.example
+
+# Keep only the released Anu runtime and exact public AF5 fixtures.
+!/plugins/anu-framework/skills/anu-build/lib/
+/plugins/anu-framework/skills/anu-build/lib/*
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/
+/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/*
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/
+/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/*
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/
+/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/*
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/
+/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/*
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/
+/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/*
+!/plugins/anu-framework/skills/anu-build/lib/__init__.py
+!/plugins/anu-framework/skills/anu-build/lib/cascade.py
+!/plugins/anu-framework/skills/anu-build/lib/construction_graph.py
+!/plugins/anu-framework/skills/anu-build/lib/stage_runner.py
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S001.csv
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S002.csv
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S003.csv
+!/plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/series_registry.json

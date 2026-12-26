@@ -1,0 +1,156 @@
+{
+  "repository": "arcanum-workspace",
+  "branch": "kaizen/2026-12-26",
+  "base": "4ff2cd9bf00b460590ddc2ed951111c5a39c3acd",
+  "reference": "master",
+  "mode": "branch",
+  "entry": {
+    "status": "STATIC",
+    "command": "python -m json.tool RELEASE_MANIFEST.json >/dev/null && python -m compileall -q plugins/anu-framework/skills/anu-build/lib >/dev/null",
+    "result": "Entry check exited 0 in a disposable candidate tree. This only tests the syntax, manifest or file presence named in the command.",
+    "comparison": "No failing original product test established for this check."
+  },
+  "anchors": [
+    "README.md",
+    "LICENSE",
+    "VERSION",
+    "CITATION.cff",
+    "RELEASE_MANIFEST.json",
+    "docs/05-commands-skills/README.md",
+    "plugins/anu-framework/.claude-plugin/plugin.json"
+  ],
+  "product_paths": [
+    ".gitattributes",
+    ".gitignore",
+    "plugins/anu-framework/skills/anu-build/lib/__init__.py",
+    "plugins/anu-framework/skills/anu-build/lib/cascade.py",
+    "plugins/anu-framework/skills/anu-build/lib/construction_graph.py",
+    "plugins/anu-framework/skills/anu-build/lib/stage_runner.py",
+    "plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S001.csv",
+    "plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S002.csv",
+    "plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/ANU_REPLICATOR/data/final-data/chopped/S003.csv",
+    "plugins/anu-framework/tests/fixtures/v12_4/af5/publish_project/Technical/series_registry.json",
+    "plugins/robert-db/skills/robert-db/tests/fixtures/cp1251_plain.csv"
+  ],
+  "checkout": {
+    "status": "PASS",
+    "before": {
+      "inspected": 429,
+      "metrics": {
+        "badJson": 0,
+        "caseAliases": 0,
+        "conflictEntries": 0,
+        "duplicateJsonKeys": 0,
+        "lfsPointers": 0,
+        "missingAnchors": 0,
+        "missingInputs": 0,
+        "missingLocalLinks": 0,
+        "nonPortablePaths": 0,
+        "syntaxErrors": 1
+      },
+      "tracked": 448
+    },
+    "after": {
+      "inspected": 437,
+      "metrics": {
+        "badJson": 0,
+        "caseAliases": 0,
+        "conflictEntries": 0,
+        "duplicateJsonKeys": 0,
+        "lfsPointers": 0,
+        "missingAnchors": 0,
+        "missingInputs": 0,
+        "missingLocalLinks": 0,
+        "nonPortablePaths": 0,
+        "syntaxErrors": 1
+      },
+      "tracked": 457
+    }
+  },
+  "next": "Run the release assembler against an unpacked copy on Linux and on a Windows checkout with explicit line endings.",
+  "gate": "All recorded plugin digests match an independently staged release, zero duplicate plugin IDs",
+  "decision": "ADR-001",
+  "work": [
+    {
+      "id": "CIR-001",
+      "domain": "Reproduction",
+      "defect": "Local line ending changes can break otherwise consistent release trees.",
+      "spec": "Record the original behavior with the smallest discriminating input.",
+      "rail": "RAIL-11",
+      "wave": "W2",
+      "gate": "1 expected failure and 1 unaffected control, or document the unavailable prerequisite."
+    },
+    {
+      "id": "CIR-002",
+      "domain": "Contract",
+      "defect": "A green checkout cannot establish domain correctness.",
+      "spec": "Run the release assembler against an unpacked copy on Linux and on a Windows checkout with explicit line endings.",
+      "rail": "RAIL-11",
+      "wave": "W2",
+      "gate": "All recorded plugin digests match an independently staged release, zero duplicate plugin IDs"
+    },
+    {
+      "id": "CIR-003",
+      "domain": "Negative control",
+      "defect": "A test can ignore the wrong output.",
+      "spec": "Mutate the specific value or condition under test. Check its reason for rejection.",
+      "rail": "RAIL-12",
+      "wave": "W2",
+      "gate": "1 targeted rejection, 0 changed protected files."
+    },
+    {
+      "id": "CIR-004",
+      "domain": "Preservation",
+      "defect": "Source or state drift could mask a regression.",
+      "spec": "Treat generated archives as immutable evidence. Compare the release tree before modifying provenance.",
+      "rail": "RAIL-13",
+      "wave": "W2",
+      "gate": "0 unauthorized changes against pinned inputs."
+    },
+    {
+      "id": "CIR-005",
+      "domain": "Repeatability",
+      "defect": "A cached run may hide a missing dependency.",
+      "spec": "Repeat the entry check in two fresh roots and compare output identity and counts.",
+      "rail": "RAIL-14",
+      "wave": "W3",
+      "gate": "2 equal semantic results, 0 unexplained differences."
+    },
+    {
+      "id": "CIR-006",
+      "domain": "Performance",
+      "defect": "Runtime and working set need a reference.",
+      "spec": "Record cold cost, then five identical warm runs on one host. Log elapsed time, peak RSS, workload and versions.",
+      "rail": "RAIL-15",
+      "wave": "W3",
+      "gate": "5 samples per candidate. Triage median time or memory growth over 10% before accepting."
+    },
+    {
+      "id": "CIR-007",
+      "domain": "Independent review",
+      "defect": "Shared implementation can reproduce the same error twice.",
+      "spec": "Have a second reviewer derive the expected result from source or a scalar oracle.",
+      "rail": "RAIL-16",
+      "wave": "W3",
+      "gate": "2 independent results, 0 unresolved disagreements."
+    },
+    {
+      "id": "CIR-008",
+      "domain": "Recovery",
+      "defect": "A failed rebuild could replace the last accepted result.",
+      "spec": "Interrupt one run on a copy and rerun from the recorded parent.",
+      "rail": "RAIL-17",
+      "wave": "W3",
+      "gate": "1 forced failure, 0 changed accepted outputs, 1 clean recovery."
+    },
+    {
+      "id": "CIR-009",
+      "domain": "Handoff",
+      "defect": "A report can omit a skip, a build or its revision.",
+      "spec": "Record exact SHA, commands, dependency versions, input digests, counts and exceptions.",
+      "rail": "RAIL-18",
+      "wave": "W4",
+      "gate": "100% of claimed checks traceable, 0 unreported skips."
+    }
+  ]
+}

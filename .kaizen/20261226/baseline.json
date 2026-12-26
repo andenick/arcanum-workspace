@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0.0",
+  "wave": "W0-checkout",
+  "notes": "Checkout integrity only. Run the product suite separately.",
+  "overrides": [],
+  "metrics": {
+    "badJson": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-01",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "caseAliases": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-02",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "conflictEntries": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-03",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "duplicateJsonKeys": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-04",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "lfsPointers": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-05",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "missingAnchors": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-06",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "missingInputs": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-07",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "missingLocalLinks": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-08",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "nonPortablePaths": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 0,
+      "epsilon": 0,
+      "rail": "RAIL-09",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    },
+    "syntaxErrors": {
+      "dir": "lower",
+      "target": 0,
+      "floor": 1,
+      "epsilon": 0,
+      "rail": "RAIL-10",
+      "unit": "issues",
+      "fastSkip": false,
+      "capAtTarget": true
+    }
+  },
+  "updatedAt": "2026-12-26T22:55:22.911Z"
+}
